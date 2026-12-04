@@ -5,7 +5,7 @@ version. Changing settings needs OctoPrint's settings permission.
 
 ## General
 
-![General tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/5717a8b1111c703f18ba596864c479dd34ad58d7/assets/img/settings-general.png)
+![General tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/dc2ca7080fd83a7eba9f781f91f21b045a9f22fb/assets/img/settings-general.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ SpoolManager install is found, see [Migrating from SpoolManager](User-Guide#migr
 
 ## Temperature
 
-![Temperature tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/5717a8b1111c703f18ba596864c479dd34ad58d7/assets/img/settings-temperature.png)
+![Temperature tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/dc2ca7080fd83a7eba9f781f91f21b045a9f22fb/assets/img/settings-temperature.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ temperatures of the sliced file.
 
 ## QR-Code
 
-![QR code tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/5717a8b1111c703f18ba596864c479dd34ad58d7/assets/img/settings-qr-code.png)
+![QR code tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/dc2ca7080fd83a7eba9f781f91f21b045a9f22fb/assets/img/settings-qr-code.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ Scanning a spool's QR code with a phone opens OctoPrint and selects that spool.
 
 ## Template
 
-![Template tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/5717a8b1111c703f18ba596864c479dd34ad58d7/assets/img/settings-template.png)
+![Template tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/dc2ca7080fd83a7eba9f781f91f21b045a9f22fb/assets/img/settings-template.png)
 
 Which fields are copied when a new spool is created from a template spool: display name,
 material, vendor, density, diameter and tolerance, flow rate compensation, temperatures and
@@ -63,7 +63,7 @@ All are on by default.
 
 ## Export / Import
 
-![Export and import tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/5717a8b1111c703f18ba596864c479dd34ad58d7/assets/img/settings-export-import.png)
+![Export and import tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/dc2ca7080fd83a7eba9f781f91f21b045a9f22fb/assets/img/settings-export-import.png)
 
 - **Export** downloads all spools as a CSV file, or the local SQLite database as a `.db` file.
 - **CSV Import** appends to or replaces the database in use. The delimiter is a comma, a
@@ -77,7 +77,7 @@ if the backup fails, the import is aborted.
 
 ## Storage
 
-![Storage tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/5717a8b1111c703f18ba596864c479dd34ad58d7/assets/img/settings-storage.png)
+![Storage tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/dc2ca7080fd83a7eba9f781f91f21b045a9f22fb/assets/img/settings-storage.png)
 
 | Section | What it does |
 | --- | --- |
@@ -90,7 +90,7 @@ original SpoolManager database is found, **Migrate database from SpoolManager** 
 
 ## MQTT
 
-![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/5717a8b1111c703f18ba596864c479dd34ad58d7/assets/img/settings-mqtt.png)
+![MQTT tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/dc2ca7080fd83a7eba9f781f91f21b045a9f22fb/assets/img/settings-mqtt.png)
 
 Publishing needs the [OctoPrint-MQTT](https://plugins.octoprint.org/plugins/mqtt/) plugin,
 which holds the broker connection. The tab looks and works the same in SpoolManagerExtended,
@@ -112,7 +112,7 @@ Topics and payloads are on the [MQTT](MQTT) page.
 
 ## RFID
 
-![RFID tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/5717a8b1111c703f18ba596864c479dd34ad58d7/assets/img/settings-octoscale.png)
+![RFID tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/dc2ca7080fd83a7eba9f781f91f21b045a9f22fb/assets/img/settings-octoscale.png)
 
 ### OctoScale
 
@@ -145,7 +145,7 @@ the four channels.
 
 ## SpoolmanDB
 
-![SpoolmanDB tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/5717a8b1111c703f18ba596864c479dd34ad58d7/assets/img/settings-spoolmandb.png)
+![SpoolmanDB tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/dc2ca7080fd83a7eba9f781f91f21b045a9f22fb/assets/img/settings-spoolmandb.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -158,7 +158,7 @@ manufacturer's documentation before printing.
 
 ## Debugging
 
-![Debugging tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/5717a8b1111c703f18ba596864c479dd34ad58d7/assets/img/settings-debugging.png)
+![Debugging tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/dc2ca7080fd83a7eba9f781f91f21b045a9f22fb/assets/img/settings-debugging.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
