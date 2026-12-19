@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`0140f51`](https://github.com/Ajimaru/OctoPrint-SpoolManagerExtended/commit/0140f516ba959f8f06bb911c806b8676ce396f03)
+> Generated from the Python docstrings and JSDoc comments at commit [`6f1368e`](https://github.com/Ajimaru/OctoPrint-SpoolManagerExtended/commit/6f1368e6c859055060e2fc9163c6a990e36b2a68)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_SpoolManagerExtended.DatabaseManager`](#octoprint_spoolmanagerextendeddatabasemanager) · [`octoprint_SpoolManagerExtended.MqttManager`](#octoprint_spoolmanagerextendedmqttmanager) · [`octoprint_SpoolManagerExtended.PrinterUploadAnalysis`](#octoprint_spoolmanagerextendedprinteruploadanalysis) · [`octoprint_SpoolManagerExtended.U1RfidManager`](#octoprint_spoolmanagerextendedu1rfidmanager) · [`octoprint_SpoolManagerExtended.WrappedLoggingHandler`](#octoprint_spoolmanagerextendedwrappedlogginghandler) · [`octoprint_SpoolManagerExtended`](#octoprint_spoolmanagerextended) · [`octoprint_SpoolManagerExtended.api.SpoolManagerAPI`](#octoprint_spoolmanagerextendedapispoolmanagerapi) · [`octoprint_SpoolManagerExtended.api.Transformer`](#octoprint_spoolmanagerextendedapitransformer) · [`octoprint_SpoolManagerExtended.common.CSVExportImporter`](#octoprint_spoolmanagerextendedcommoncsvexportimporter) · [`octoprint_SpoolManagerExtended.common.ErrorMessages`](#octoprint_spoolmanagerextendedcommonerrormessages) · [`octoprint_SpoolManagerExtended.common.EventBusKeys`](#octoprint_spoolmanagerextendedcommoneventbuskeys) · [`octoprint_SpoolManagerExtended.common.FilamentDatabaseService`](#octoprint_spoolmanagerextendedcommonfilamentdatabaseservice) · [`octoprint_SpoolManagerExtended.common.FilamentTagBinary`](#octoprint_spoolmanagerextendedcommonfilamenttagbinary) · [`octoprint_SpoolManagerExtended.common.FilamentTagConstants`](#octoprint_spoolmanagerextendedcommonfilamenttagconstants) · [`octoprint_SpoolManagerExtended.common.FilamentTagKeys`](#octoprint_spoolmanagerextendedcommonfilamenttagkeys) · [`octoprint_SpoolManagerExtended.common.FilamentTagModel`](#octoprint_spoolmanagerextendedcommonfilamenttagmodel) · [`octoprint_SpoolManagerExtended.common.FilamentTagNdef`](#octoprint_spoolmanagerextendedcommonfilamenttagndef) · [`octoprint_SpoolManagerExtended.common.FilamentTagParsers`](#octoprint_spoolmanagerextendedcommonfilamenttagparsers) · [`octoprint_SpoolManagerExtended.common.FilamentTagReader`](#octoprint_spoolmanagerextendedcommonfilamenttagreader) · [`octoprint_SpoolManagerExtended.common.FilamentTagToSpool`](#octoprint_spoolmanagerextendedcommonfilamenttagtospool) · [`octoprint_SpoolManagerExtended.common.InventoryReport`](#octoprint_spoolmanagerextendedcommoninventoryreport) · [`octoprint_SpoolManagerExtended.common.NoteSanitizer`](#octoprint_spoolmanagerextendedcommonnotesanitizer) · [`octoprint_SpoolManagerExtended.common.OctoScaleFirmware`](#octoprint_spoolmanagerextendedcommonoctoscalefirmware) · [`octoprint_SpoolManagerExtended.common.OctoScaleUrl`](#octoprint_spoolmanagerextendedcommonoctoscaleurl) · [`octoprint_SpoolManagerExtended.common.OctoScaleWeight`](#octoprint_spoolmanagerextendedcommonoctoscaleweight) · [`octoprint_SpoolManagerExtended.common.OpenPrintTag`](#octoprint_spoolmanagerextendedcommonopenprinttag) · [`octoprint_SpoolManagerExtended.common.RfidKeyCollision`](#octoprint_spoolmanagerextendedcommonrfidkeycollision) · [`octoprint_SpoolManagerExtended.common.RfidTeachIn`](#octoprint_spoolmanagerextendedcommonrfidteachin) · [`octoprint_SpoolManagerExtended.common.SettingsKeys`](#octoprint_spoolmanagerextendedcommonsettingskeys) · [`octoprint_SpoolManagerExtended.common.StringUtils`](#octoprint_spoolmanagerextendedcommonstringutils) · [`octoprint_SpoolManagerExtended.common.TagFormats`](#octoprint_spoolmanagerextendedcommontagformats) · [`octoprint_SpoolManagerExtended.common.TigerTagIdService`](#octoprint_spoolmanagerextendedcommontigertagidservice) · [`octoprint_SpoolManagerExtended.common.UnverifiableSpoolId`](#octoprint_spoolmanagerextendedcommonunverifiablespoolid) · [`octoprint_SpoolManagerExtended.models.BaseModel`](#octoprint_spoolmanagerextendedmodelsbasemodel) · [`octoprint_SpoolManagerExtended.models.PluginMetaDataModel`](#octoprint_spoolmanagerextendedmodelspluginmetadatamodel) · [`octoprint_SpoolManagerExtended.models.SpoolModel`](#octoprint_spoolmanagerextendedmodelsspoolmodel) · [`octoprint_SpoolManagerExtended.mqttcore`](#octoprint_spoolmanagerextendedmqttcore) · [`octoprint_SpoolManagerExtended.newodometer`](#octoprint_spoolmanagerextendednewodometer) · [`octoprint_SpoolManagerExtended.test.test_AdminDatabaseOperations`](#octoprint_spoolmanagerextendedtesttest_admindatabaseoperations) · [`octoprint_SpoolManagerExtended.test.test_AllowedToPrintWithoutMetadata`](#octoprint_spoolmanagerextendedtesttest_allowedtoprintwithoutmetadata) · [`octoprint_SpoolManagerExtended.test.test_Bambu3mfAndOffsets`](#octoprint_spoolmanagerextendedtesttest_bambu3mfandoffsets) · [`octoprint_SpoolManagerExtended.test.test_CSVRoundTrip`](#octoprint_spoolmanagerextendedtesttest_csvroundtrip) · [`octoprint_SpoolManagerExtended.test.test_CatalogFilters`](#octoprint_spoolmanagerextendedtesttest_catalogfilters) · [`octoprint_SpoolManagerExtended.test.test_DatabaseConnectionThreads`](#octoprint_spoolmanagerextendedtesttest_databaseconnectionthreads) · [`octoprint_SpoolManagerExtended.test.test_DatabaseManager`](#octoprint_spoolmanagerextendedtesttest_databasemanager) · [`octoprint_SpoolManagerExtended.test.test_DumpImportValidation`](#octoprint_spoolmanagerextendedtesttest_dumpimportvalidation) · [`octoprint_SpoolManagerExtended.test.test_ErrorMessages`](#octoprint_spoolmanagerextendedtesttest_errormessages) · [`octoprint_SpoolManagerExtended.test.test_FilamentDatabaseService`](#octoprint_spoolmanagerextendedtesttest_filamentdatabaseservice) · [`octoprint_SpoolManagerExtended.test.test_FilamentTagParsers`](#octoprint_spoolmanagerextendedtesttest_filamenttagparsers) · [`octoprint_SpoolManagerExtended.test.test_FilamentTagToSpool`](#octoprint_spoolmanagerextendedtesttest_filamenttagtospool) · [`octoprint_SpoolManagerExtended.test.test_FirstStart`](#octoprint_spoolmanagerextendedtesttest_firststart) · [`octoprint_SpoolManagerExtended.test.test_InventoryReport`](#octoprint_spoolmanagerextendedtesttest_inventoryreport) · [`octoprint_SpoolManagerExtended.test.test_JobUsageAcrossPauses`](#octoprint_spoolmanagerextendedtesttest_jobusageacrosspauses) · [`octoprint_SpoolManagerExtended.test.test_LegacyMigration`](#octoprint_spoolmanagerextendedtesttest_legacymigration) · [`octoprint_SpoolManagerExtended.test.test_LoadSpoolsByQueryValidation`](#octoprint_spoolmanagerextendedtesttest_loadspoolsbyqueryvalidation) · [`octoprint_SpoolManagerExtended.test.test_MoonrakerFilamentMetaData`](#octoprint_spoolmanagerextendedtesttest_moonrakerfilamentmetadata) · [`octoprint_SpoolManagerExtended.test.test_MoonrakerPrintUsage`](#octoprint_spoolmanagerextendedtesttest_moonrakerprintusage) · [`octoprint_SpoolManagerExtended.test.test_MqttManager`](#octoprint_spoolmanagerextendedtesttest_mqttmanager) · [`octoprint_SpoolManagerExtended.test.test_NoteSanitizer`](#octoprint_spoolmanagerextendedtesttest_notesanitizer) · [`octoprint_SpoolManagerExtended.test.test_NumericFieldValidation`](#octoprint_spoolmanagerextendedtesttest_numericfieldvalidation) · [`octoprint_SpoolManagerExtended.test.test_OctoScaleFirmware`](#octoprint_spoolmanagerextendedtesttest_octoscalefirmware) · [`octoprint_SpoolManagerExtended.test.test_OctoScaleFirmwareCache`](#octoprint_spoolmanagerextendedtesttest_octoscalefirmwarecache) · [`octoprint_SpoolManagerExtended.test.test_OctoScaleUrl`](#octoprint_spoolmanagerextendedtesttest_octoscaleurl) · [`octoprint_SpoolManagerExtended.test.test_OpenPrintTag`](#octoprint_spoolmanagerextendedtesttest_openprinttag) · [`octoprint_SpoolManagerExtended.test.test_PauseByPrinterState`](#octoprint_spoolmanagerextendedtesttest_pausebyprinterstate) · [`octoprint_SpoolManagerExtended.test.test_PlainGcodeFilamentMetaData`](#octoprint_spoolmanagerextendedtesttest_plaingcodefilamentmetadata) · [`octoprint_SpoolManagerExtended.test.test_PrintUsageEventPayload`](#octoprint_spoolmanagerextendedtesttest_printusageeventpayload) · [`octoprint_SpoolManagerExtended.test.test_PrinterUploadAnalysis`](#octoprint_spoolmanagerextendedtesttest_printeruploadanalysis) · [`octoprint_SpoolManagerExtended.test.test_ProgressPrintUsage`](#octoprint_spoolmanagerextendedtesttest_progressprintusage) · [`octoprint_SpoolManagerExtended.test.test_QRCodeLabels`](#octoprint_spoolmanagerextendedtesttest_qrcodelabels) · [`octoprint_SpoolManagerExtended.test.test_ReadTagMatch`](#octoprint_spoolmanagerextendedtesttest_readtagmatch) · [`octoprint_SpoolManagerExtended.test.test_RequiredWeight`](#octoprint_spoolmanagerextendedtesttest_requiredweight) · [`octoprint_SpoolManagerExtended.test.test_RfidKeyCollision`](#octoprint_spoolmanagerextendedtesttest_rfidkeycollision) · [`octoprint_SpoolManagerExtended.test.test_RfidTagKeySource`](#octoprint_spoolmanagerextendedtesttest_rfidtagkeysource) · [`octoprint_SpoolManagerExtended.test.test_RfidTagUid`](#octoprint_spoolmanagerextendedtesttest_rfidtaguid) · [`octoprint_SpoolManagerExtended.test.test_RfidTeachIn`](#octoprint_spoolmanagerextendedtesttest_rfidteachin) · [`octoprint_SpoolManagerExtended.test.test_SaveSpoolRoundTrip`](#octoprint_spoolmanagerextendedtesttest_savespoolroundtrip) · [`octoprint_SpoolManagerExtended.test.test_SchemeVersionParsing`](#octoprint_spoolmanagerextendedtesttest_schemeversionparsing) · [`octoprint_SpoolManagerExtended.test.test_SdPositionPrintUsage`](#octoprint_spoolmanagerextendedtesttest_sdpositionprintusage) · [`octoprint_SpoolManagerExtended.test.test_SettingsOnlyEndpoints`](#octoprint_spoolmanagerextendedtesttest_settingsonlyendpoints) · [`octoprint_SpoolManagerExtended.test.test_ShortJobEndLog`](#octoprint_spoolmanagerextendedtesttest_shortjobendlog) · [`octoprint_SpoolManagerExtended.test.test_SpoolSelectionEvents`](#octoprint_spoolmanagerextendedtesttest_spoolselectionevents) · [`octoprint_SpoolManagerExtended.test.test_SpoolsOnUnusedTools`](#octoprint_spoolmanagerextendedtesttest_spoolsonunusedtools) · [`octoprint_SpoolManagerExtended.test.test_StringUtilsConversions`](#octoprint_spoolmanagerextendedtesttest_stringutilsconversions) · [`octoprint_SpoolManagerExtended.test.test_TableQueryFilters`](#octoprint_spoolmanagerextendedtesttest_tablequeryfilters) · [`octoprint_SpoolManagerExtended.test.test_TagFormatDates`](#octoprint_spoolmanagerextendedtesttest_tagformatdates) · [`octoprint_SpoolManagerExtended.test.test_TagFormats`](#octoprint_spoolmanagerextendedtesttest_tagformats) · [`octoprint_SpoolManagerExtended.test.test_TigerTagIdService`](#octoprint_spoolmanagerextendedtesttest_tigertagidservice) · [`octoprint_SpoolManagerExtended.test.test_U1RfidManager`](#octoprint_spoolmanagerextendedtesttest_u1rfidmanager) · [`octoprint_SpoolManagerExtended.test.test_UnslicedJobFileResponse`](#octoprint_spoolmanagerextendedtesttest_unslicedjobfileresponse) · [`octoprint_SpoolManagerExtended.test.test_UnverifiableSpoolId`](#octoprint_spoolmanagerextendedtesttest_unverifiablespoolid) · [`octoprint_SpoolManagerExtended.test.test_databaseSchemeChain`](#octoprint_spoolmanagerextendedtesttest_databaseschemechain) · [`octoprint_SpoolManagerExtended.test.test_databaseSchemeV12`](#octoprint_spoolmanagerextendedtesttest_databaseschemev12) · [`octoprint_SpoolManagerExtended.test.test_databaseSchemeV14`](#octoprint_spoolmanagerextendedtesttest_databaseschemev14) · [`octoprint_SpoolManagerExtended.test.test_loadSpoolByCode`](#octoprint_spoolmanagerextendedtesttest_loadspoolbycode) · [`octoprint_SpoolManagerExtended.test.test_loadSpoolByRfidTagKey`](#octoprint_spoolmanagerextendedtesttest_loadspoolbyrfidtagkey) · [`octoprint_SpoolManagerExtended.test.test_mqttcore`](#octoprint_spoolmanagerextendedtesttest_mqttcore)
@@ -271,8 +271,8 @@ Runs once a second: keeps the broker in step and sends held-back states.
 Bases: `io.RawIOBase`
 
 Passes a stream through unchanged and writes a copy of everything read from it to
-`copyFile`. `onEnd(complete)` is called exactly once: with True when the source ran dry,
-with False when the stream was closed before that.
+`copyFile`. `onEnd(complete)` is called exactly once: with True when the source ran
+dry, with False when the stream was closed before that.
 
 <details>
 <summary>Methods (3)</summary>
@@ -295,10 +295,10 @@ _No docstring._
 
 Remembers the filament usage of gcode files uploaded to a printer's own storage, for
 printers that cannot hand such a file back later - a serial printer's SD card: the
-serial connector has no download for it. The upload passes through OctoPrint, so a copy
-is taken on the way in (wrapUpload), run through the odometer in the background once
-FILE_ADDED says the file went to printer storage (onFileAdded), and the result is kept
-per file on the printer (filamentFor), across restarts.
+serial connector has no download for it. The upload passes through OctoPrint, so a
+copy is taken on the way in (wrapUpload), run through the odometer in the background
+once FILE_ADDED says the file went to printer storage (onFileAdded), and the result is
+kept per file on the printer (filamentFor), across restarts.
 
 The copy is compared with nothing on the printer later: OctoPrint strips comments from
 every line it streams to an SD card (serial_comm's process_gcode_line), so the file
@@ -528,11 +528,9 @@ _No docstring._
 
 **`checkRemainingFilament(forToolIndex=None, shouldWarn=True)`**
 
-Checks if all spools or single spool includes enough filament
-:param forToolIndex check only for the provided toolIndex
-@param shouldWarn: can be set to 'False' if warnings should not be sent to the user
-
-**Returns:** see
+Checks if all spools or single spool includes enough filament :param forToolIndex
+check only for the provided toolIndex :return: see @param shouldWarn: can be set
+to 'False' if warnings should not be sent to the user
 
 **`set_temp_offsets(toolIndex, spoolModel)`**
 
@@ -561,11 +559,12 @@ Returns the current extruded filament for each tool
 **`api_getLastPrintJobUsage()`**
 
 Returns a per-tool filament usage/cost snapshot of the most recently booked print
-job (success, failed or canceled - never a pause), taken inside commitOdometerData()
-before the odometer reset. Covers both odometer-tracked and sliced-metadata-fallback
-usage, so external consumers don't lose usage to either the odometer reset race or
-the fallback being invisible on api_getExtrusionAmount(). Returns None if no print
-has been booked yet in this session.
+job (success, failed or canceled - never a pause), taken inside
+commitOdometerData() before the odometer reset. Covers both odometer-tracked and
+sliced-metadata-fallback usage, so external consumers don't lose usage to either
+the odometer reset race or the fallback being invisible on
+api_getExtrusionAmount(). Returns None if no print has been booked yet in this
+session.
 
 Each tool's usage is the whole job's: what pauses and mid-print spool changes
 booked along the way is included. tools[i]["spools"] lists the spools behind
@@ -583,11 +582,10 @@ absent. Without arguments: the current job - or, once the printer has cleared it
 the job started last.
 
 It differs from the file's own analysis where that one is wrong: a printer-storage
-job on a Moonraker printer is read per extruder from Moonraker (the connector files
-every job under tool0, see _getFilamentFromMoonraker), and other printer-storage
-files are read from the file on the printer.
-
-**Returns:** dict, or None when nothing is known
+job on a Moonraker printer is read per extruder from Moonraker (the connector
+files every job under tool0, see _getFilamentFromMoonraker), and other
+printer-storage files are read from the file on the printer. :return: dict, or
+None when nothing is known
 
 **`on_after_startup()`**
 
@@ -1164,34 +1162,35 @@ _No docstring._
 Maps a database connection exception onto one of a fixed set of sentences.
 
 Used by the diagnostic endpoints (testDatabaseConnection), where a generic "it failed"
-would make the feature useless: the point of pressing "Test connection" is to learn WHY.
-The user typed the host, port and user name themselves, so they need the failure class -
-not those values read back to them together with the driver's internals.
+would make the feature useless: the point of pressing "Test connection" is to learn
+WHY. The user typed the host, port and user name themselves, so they need the failure
+class - not those values read back to them together with the driver's internals.
 
 **`userFacingError(action, hint=None)`**
 
 The default: name the operation that failed, point at the log for the detail.
 
-`action` is a short noun phrase describing what was attempted, e.g. "create the database
-backup". `hint` adds one sentence the user can act on, when there is one.
+`action` is a short noun phrase describing what was attempted, e.g. "create the
+database backup". `hint` adds one sentence the user can act on, when there is one.
 
 **`outdatedSchemeError(action, databaseKind, databaseVersion, pluginVersion, isDatabaseInUse)`**
 
 For an operation that failed on a database whose scheme is older than the plugin's.
 
 `databaseKind` is "internal" or "external". The steps depend on `isDatabaseInUse`: the
-'Upgrade database scheme' button, like the automatic upgrade at startup, only works on the
-database in use, so a database that is not in use has to be selected and saved first.
+'Upgrade database scheme' button, like the automatic upgrade at startup, only works on
+the database in use, so a database that is not in use has to be selected and saved
+first.
 
 **`classifyFetchError(exception)`**
 
 Reduces a download failure to its class, for the cache status fields.
 
 str(requests.RequestException) carries the whole urllib3 chain: the source URL, the
-resolved address, the port and the underlying OS error. The status dicts that hold this
-are returned by the SpoolmanDB and TigerTag endpoints, and the settings dialog only ever
-displays `status`, `vendor_count` and the counts - so there is nothing to lose by
-reporting the class instead, and the full exception is logged either way.
+resolved address, the port and the underlying OS error. The status dicts that hold
+this are returned by the SpoolmanDB and TigerTag endpoints, and the settings dialog
+only ever displays `status`, `vendor_count` and the counts - so there is nothing to
+lose by reporting the class instead, and the full exception is logged either way.
 
 Returns None for None, so a caller can pass an absent error straight through.
 
@@ -1261,8 +1260,8 @@ Extract a big-endian uint16, or None if out of range.
 
 Extract a big-endian 24-bit unsigned value, or None if out of range.
 
-Not part of upstream's helper set: TigerTag stores the filament quantity in three bytes,
-which struct has no format character for.
+Not part of upstream's helper set: TigerTag stores the filament quantity in three
+bytes, which struct has no format character for.
 
 **`extract_uint32_le(data, pos)`**
 
@@ -1280,9 +1279,9 @@ Extract a little-endian float, or None if out of range.
 
 Extract a little-endian float64, or None if out of range.
 
-Separate from extract_float_le: Bambu stores the filament diameter as an 8-byte double,
-and reading it with the 4-byte helper returns a plausible-looking but meaningless number
-rather than failing.
+Separate from extract_float_le: Bambu stores the filament diameter as an 8-byte
+double, and reading it with the 4-byte helper returns a plausible-looking but
+meaningless number rather than failing.
 
 **`extract_byte(data, pos)`**
 
@@ -1633,8 +1632,8 @@ Shared base for Mifare Classic parsers whose sectors are not on the factory key.
 
 Each subclass names the settings entry holding its key. Without a valid entry the
 parser disables itself and authenticationKeys() returns None, which the dispatch reads
-as "skip me" - the same self-disabling behaviour OpenRFID has, kept deliberately so the
-registry needs no filtering and the dispatch no special case.
+as "skip me" - the same self-disabling behaviour OpenRFID has, kept deliberately so
+the registry needs no filtering and the dispatch no special case.
 
 NO KEY MATERIAL IS SHIPPED. See FilamentTagKeys for the reasoning.
 
@@ -1669,10 +1668,11 @@ and a free-text message (+48). OctoScale writes the spool's remaining weight and
 display name there.
 
 Colours 2/3 (+36, +40, RGB) have no presence flag. A non-zero value counts, and so
-does an aspect that states the colour count ("Bicolor", "Tricolor", "Rainbow") - TagFormats
-writes it as the second aspect, because without it a black second colour reads as
-none. TD (+44) is stored x10, 1-1000 valid, 0 undefined. Colour 1's alpha below 255
-reads as transparent; a Rainbow aspect over three black colours as "rainbow".
+does an aspect that states the colour count ("Bicolor", "Tricolor", "Rainbow") -
+TagFormats writes it as the second aspect, because without it a black second colour
+reads as none. TD (+44) is stored x10, 1-1000 valid, 0 undefined. Colour 1's alpha
+below 255 reads as transparent; a Rainbow aspect over three black colours as
+"rainbow".
 
 <details>
 <summary>Methods (1)</summary>
@@ -1692,11 +1692,11 @@ Written against the format description in Bambu-Research-Group/RFID-Tag-Guide
 this is an independent implementation from the documented field offsets, which are
 factual interoperability information about someone else's data format.
 
-Needs a salt the user supplies; none ships with this plugin, and without one the parser
-disables itself and never claims a tag.
+Needs a salt the user supplies; none ships with this plugin, and without one the
+parser disables itself and never claims a tag.
 
-Little-endian throughout (unlike TigerTag). Two details bite otherwise: the diameter is
-an 8-byte double, not a float, and the drying time is already in hours.
+Little-endian throughout (unlike TigerTag). Two details bite otherwise: the diameter
+is an 8-byte double, not a float, and the drying time is already in hours.
 
 <details>
 <summary>Methods (2)</summary>
@@ -1705,8 +1705,8 @@ an 8-byte double, not a float, and the drying time is already in hours.
 
 Per-sector key A values, or None when no salt is configured.
 
-Key B is not derived: on these tags it is all zeroes and carries nothing, so asking
-for it would only cost a re-selection per sector after every key A failure.
+Key B is not derived: on these tags it is all zeroes and carries nothing, so
+asking for it would only cost a re-selection per sector after every key A failure.
 
 **`parseTag(scanResult, data)`**
 
@@ -1850,19 +1850,20 @@ _No docstring._
 
 Parser descriptors for one protocol class, in the order they should be tried.
 
-Order is significant, not cosmetic: a parser whose recognition is only heuristic (Qidi,
-which authenticates with the factory key every blank tag accepts) must run after the
-ones that can reject a foreign format outright, or it would claim tags that are not
-its own. Descriptors without an explicit parser_order keep their registry position.
+Order is significant, not cosmetic: a parser whose recognition is only heuristic
+(Qidi, which authenticates with the factory key every blank tag accepts) must run
+after the ones that can reject a foreign format outright, or it would claim tags that
+are not its own. Descriptors without an explicit parser_order keep their registry
+position.
 
 **`instantiateParser(descriptor, keyStore=None)`**
 
 Build a parser from its registry entry.
 
 Parsers that need a user-supplied key take the store in their constructor and disable
-themselves when it holds nothing valid; the keyless ones take no arguments at all. This
-keeps the "a parser switches itself off" behaviour in the parser rather than turning the
-dispatch into a series of special cases.
+themselves when it holds nothing valid; the keyless ones take no arguments at all.
+This keeps the "a parser switches itself off" behaviour in the parser rather than
+turning the dispatch into a series of special cases.
 
 **`parseTagData(scanResult, data, parserIds=None, keyStore=None)`**
 
@@ -1912,10 +1913,10 @@ Start a read job and poll it to completion. Returns a TagReadResult.
 Read a Classic tag whose sectors each need a different key.
 
 The firmware contract takes one key A per request, so a tag like Snapmaker - which
-derives a separate key for every sector from the tag UID - has to be read one sector
-at a time and reassembled here. The result is a full-size image with unread sectors
-left as zeroes, so parsers keep indexing absolute offsets into a 1K dump and never
-have to know how the bytes were obtained.
+derives a separate key for every sector from the tag UID - has to be read one
+sector at a time and reassembled here. The result is a full-size image with unread
+sectors left as zeroes, so parsers keep indexing absolute offsets into a 1K dump
+and never have to know how the bytes were obtained.
 
 Costly by nature (one HTTP round-trip and one re-selection per sector), so it is
 used only when the keys actually differ - see the caller.
@@ -1939,7 +1940,8 @@ stay distinguishable.
 
 **`diagnosticsFor(filament, uid=None, rfidTagKey=None)`**
 
-Everything the tag said that is not a spool field - shown read-only, never stored.
+Everything the tag said that is not a spool field - shown read-only, never
+stored.
 
 </details>
 
@@ -1956,19 +1958,19 @@ Builds a short human-readable string identifying which database the report was
 generated from - external DB: host + database name; internal DB: OctoPrint
 instance name (Appearance -&gt; Title) + the fixed internal database file name.
 
+instanceName: OctoPrint instance name from Appearance settings (may be None/empty)
 
 **Parameters**
 
-- `databaseSettings`: DatabaseManager.DatabaseSettings (or None)
-- `instanceName`: OctoPrint instance name from Appearance settings (may be None/empty)
+- `databaseSettings`: DatabaseManager.DatabaseSettings (or None) :param
 
 
 **Returns:** str
 
 **`extract_report_rows(allSpoolModels)`**
 
-Extracts the report header and rows from the given (already filtered/sorted) spool models.
-The Notes column is only included when at least one spool actually has notes.
+Extracts the report header and rows from the given (already filtered/sorted) spool
+models. The Notes column is only included when at least one spool actually has notes.
 
 
 **Parameters**
@@ -1980,15 +1982,18 @@ The Notes column is only included when at least one spool actually has notes.
 
 **`build_inventory_report_pdf(allSpoolModels, dbContextInfo='')`**
 
-Builds the inventory report as a landscape A4 PDF. Returns a BytesIO positioned at 0.
+Builds the inventory report as a landscape A4 PDF. Returns a BytesIO positioned
+at 0.
 
 **`build_inventory_report_csv(allSpoolModels, dbContextInfo='')`**
 
-Builds the inventory report as CSV (comma-delimited, all fields quoted). Returns str.
+Builds the inventory report as CSV (comma-delimited, all fields quoted). Returns
+str.
 
 **`build_inventory_report_xlsx(allSpoolModels, dbContextInfo='')`**
 
-Builds the inventory report as an .xlsx workbook. Returns a BytesIO positioned at 0.
+Builds the inventory report as an .xlsx workbook. Returns a BytesIO positioned
+at 0.
 
 </details>
 
@@ -2114,9 +2119,10 @@ _No docstring._
 
 The field map rendered so it can be serialized as JSON.
 
-Two kinds of value in this map cannot go into JSON as they are: Float32 markers, and the
-raw byte strings the spec uses for colours. Only the preview endpoint needs this - the
-encoder itself must keep receiving the original values, or the payload silently changes.
+Two kinds of value in this map cannot go into JSON as they are: Float32 markers, and
+the raw byte strings the spec uses for colours. Only the preview endpoint needs this -
+the encoder itself must keep receiving the original values, or the payload silently
+changes.
 
 **`getUnresolvedFieldNames(fields)`**
 
@@ -2188,30 +2194,33 @@ appear here either.
 
 True when more than one spool carries the key that was just looked up.
 
-DatabaseManager.loadSpoolByRfidTagKey() resolves this silently by newest-first ordering, so
-without this the caller cannot tell a single unambiguous hit from an arbitrary pick between
-several equally valid ones.
+DatabaseManager.loadSpoolByRfidTagKey() resolves this silently by newest-first
+ordering, so without this the caller cannot tell a single unambiguous hit from an
+arbitrary pick between several equally valid ones.
 
 **`isForeignTagFormat(tagFormat)`**
 
 True when a parser identified the tag as a format that carries no SpoolManager id.
 
-The read path parses the tag itself and therefore knows the format by name - a stronger
-answer than the firmware's idSource, and available on the Mifare path too. Anything
-unrecognized answers False: an unknown format is an open question, not a foreign tag.
+The read path parses the tag itself and therefore knows the format by name - a
+stronger answer than the firmware's idSource, and available on the Mifare path too.
+Anything unrecognized answers False: an unknown format is an open question, not a
+foreign tag.
 
 **`isForeignTagPayload(idSource)`**
 
 True when the tag on the reader carries a verified payload that is not ours.
 
 The OctoScale firmware reports "extendedNoId" for a tag whose format it recognized and
-verified but which holds no SpoolManager id - TigerTag and OpenPrintTag. Such a tag cannot
-legitimately belong to any spool in this database, so a spool found for it was found by
-its UID key alone and is a collision, not an identification. This is the signal that catches
-the reported case, where a foreign tag resolved to an unrelated spool.
+verified but which holds no SpoolManager id - TigerTag and OpenPrintTag. Such a tag
+cannot legitimately belong to any spool in this database, so a spool found for it was
+found by its UID key alone and is a collision, not an identification. This is the
+signal that catches the reported case, where a foreign tag resolved to an unrelated
+spool.
 
-Every other value answers False, including the empty string an unfinished read or an older
-firmware sends - an unanswered question must not read as "checked, and it is foreign".
+Every other value answers False, including the empty string an unfinished read or an
+older firmware sends - an unanswered question must not read as "checked, and it is
+foreign".
 
 **`isOwnWrite(matchedSpoolKeySource)`**
 
@@ -2223,18 +2232,20 @@ the match is not a coincidence.
 
 The caveat for one lookup result, as {"foreignTag": bool, "ambiguous": bool}.
 
-Callers supply whichever evidence they have: the read path knows the parsed format, the
-write path has only the firmware's idSource, and a lookup from a typed string has neither.
-Either source alone is enough to call a tag foreign - they answer the same question from
-two directions and never contradict each other for a tag that is genuinely ours.
+Callers supply whichever evidence they have: the read path knows the parsed format,
+the write path has only the firmware's idSource, and a lookup from a typed string has
+neither. Either source alone is enough to call a tag foreign - they answer the same
+question from two directions and never contradict each other for a tag that is
+genuinely ours.
 
-matchedSpoolKeySource is SpoolModel.rfidTagKeySource of the spool that was found: a key
-the plugin taught in after writing the tag itself (isOwnWrite) makes a foreign-format
-tag a legitimate match - the plugin writes TigerTag and OpenPrintTag too. Ambiguity is
-untouched by it: a second spool sharing the key is still a second spool.
+matchedSpoolKeySource is SpoolModel.rfidTagKeySource of the spool that was found: a
+key the plugin taught in after writing the tag itself (isOwnWrite) makes a
+foreign-format tag a legitimate match - the plugin writes TigerTag and OpenPrintTag
+too. Ambiguity is untouched by it: a second spool sharing the key is still a second
+spool.
 
-Both flags default to False, which is also what a caller on an older code path produces -
-so a missing answer never reads as "this match is fine".
+Both flags default to False, which is also what a caller on an older code path
+produces - so a missing answer never reads as "this match is fine".
 
 </details>
 
@@ -2262,8 +2273,8 @@ Decides whether a derived rfidTagKey should be saved onto the target spool.
 newKey: the rfidTagKey derived from the just-written tag's UID (may be None if the UID
     was absent/too short - see U1RfidManager.deriveRfidTagKey()).
 existingKeyOnTargetSpool: the target spool's current rfidTagKey value, if any.
-conflictingSpoolId: databaseId of whatever spool loadSpoolByRfidTagKey(newKey) currently
-    resolves to, or None if nothing does.
+conflictingSpoolId: databaseId of whatever spool loadSpoolByRfidTagKey(newKey)
+    currently resolves to, or None if nothing does.
 targetSpoolId: databaseId of the spool the tag was just written for.
 force: True to override an existing-key-differs or collision block.
 
@@ -2411,15 +2422,16 @@ matches - callers must treat that as "field omitted", not an error.
 Decides whether the spool id read off a tag should be treated as unverifiable.
 
 spoolId: the id the firmware parsed off the tag, or None when it reported none.
-occupancy: the firmware's occupancy verdict ("empty" | "foreign" | "", older firmware omits
-    it and the caller passes "").
-hasExtendedData: True when the tag carries a self-describing OctoScale payload - that payload
-    is magic- and CRC-checked, so an id read from it is trustworthy regardless of occupancy.
+occupancy: the firmware's occupancy verdict ("empty" | "foreign" | "", older firmware
+    omits it and the caller passes "").
+hasExtendedData: True when the tag carries a self-describing OctoScale payload - that
+    payload is magic- and CRC-checked, so an id read from it is trustworthy regardless
+    of occupancy.
 spoolExistsInDatabase: True when spoolId resolves to a spool here.
 
 Returns True only when all of: an id was reported, the firmware saw data it could not
-identify, the tag carries no verified extended payload, and the id matches no spool in this
-database. Any of those failing means the normal (unchanged) handling applies.
+identify, the tag carries no verified extended payload, and the id matches no spool in
+this database. Any of those failing means the normal (unchanged) handling applies.
 
 </details>
 
@@ -5099,7 +5111,8 @@ _No docstring._
 
 ### `octoprint_SpoolManagerExtended.test.test_InventoryReport`
 
-The inventory report of the spools tab: shared rows and the CSV, XLSX and PDF output.
+The inventory report of the spools tab: shared rows and the CSV, XLSX and PDF
+output.
 
 #### class `FakeSettings`
 
