@@ -1,10 +1,10 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`6f1368e`](https://github.com/Ajimaru/OctoPrint-SpoolManagerExtended/commit/6f1368e6c859055060e2fc9163c6a990e36b2a68)
+> Generated from the Python docstrings and JSDoc comments at commit [`4b9e73a`](https://github.com/Ajimaru/OctoPrint-SpoolManagerExtended/commit/4b9e73a3c687084fc87797eb7ff4350bb3c4d403)
 > on every wiki sync. Edit the source code, not this page.
 
-**Python:** [`octoprint_SpoolManagerExtended.DatabaseManager`](#octoprint_spoolmanagerextendeddatabasemanager) · [`octoprint_SpoolManagerExtended.MqttManager`](#octoprint_spoolmanagerextendedmqttmanager) · [`octoprint_SpoolManagerExtended.PrinterUploadAnalysis`](#octoprint_spoolmanagerextendedprinteruploadanalysis) · [`octoprint_SpoolManagerExtended.U1RfidManager`](#octoprint_spoolmanagerextendedu1rfidmanager) · [`octoprint_SpoolManagerExtended.WrappedLoggingHandler`](#octoprint_spoolmanagerextendedwrappedlogginghandler) · [`octoprint_SpoolManagerExtended`](#octoprint_spoolmanagerextended) · [`octoprint_SpoolManagerExtended.api.SpoolManagerAPI`](#octoprint_spoolmanagerextendedapispoolmanagerapi) · [`octoprint_SpoolManagerExtended.api.Transformer`](#octoprint_spoolmanagerextendedapitransformer) · [`octoprint_SpoolManagerExtended.common.CSVExportImporter`](#octoprint_spoolmanagerextendedcommoncsvexportimporter) · [`octoprint_SpoolManagerExtended.common.ErrorMessages`](#octoprint_spoolmanagerextendedcommonerrormessages) · [`octoprint_SpoolManagerExtended.common.EventBusKeys`](#octoprint_spoolmanagerextendedcommoneventbuskeys) · [`octoprint_SpoolManagerExtended.common.FilamentDatabaseService`](#octoprint_spoolmanagerextendedcommonfilamentdatabaseservice) · [`octoprint_SpoolManagerExtended.common.FilamentTagBinary`](#octoprint_spoolmanagerextendedcommonfilamenttagbinary) · [`octoprint_SpoolManagerExtended.common.FilamentTagConstants`](#octoprint_spoolmanagerextendedcommonfilamenttagconstants) · [`octoprint_SpoolManagerExtended.common.FilamentTagKeys`](#octoprint_spoolmanagerextendedcommonfilamenttagkeys) · [`octoprint_SpoolManagerExtended.common.FilamentTagModel`](#octoprint_spoolmanagerextendedcommonfilamenttagmodel) · [`octoprint_SpoolManagerExtended.common.FilamentTagNdef`](#octoprint_spoolmanagerextendedcommonfilamenttagndef) · [`octoprint_SpoolManagerExtended.common.FilamentTagParsers`](#octoprint_spoolmanagerextendedcommonfilamenttagparsers) · [`octoprint_SpoolManagerExtended.common.FilamentTagReader`](#octoprint_spoolmanagerextendedcommonfilamenttagreader) · [`octoprint_SpoolManagerExtended.common.FilamentTagToSpool`](#octoprint_spoolmanagerextendedcommonfilamenttagtospool) · [`octoprint_SpoolManagerExtended.common.InventoryReport`](#octoprint_spoolmanagerextendedcommoninventoryreport) · [`octoprint_SpoolManagerExtended.common.NoteSanitizer`](#octoprint_spoolmanagerextendedcommonnotesanitizer) · [`octoprint_SpoolManagerExtended.common.OctoScaleFirmware`](#octoprint_spoolmanagerextendedcommonoctoscalefirmware) · [`octoprint_SpoolManagerExtended.common.OctoScaleUrl`](#octoprint_spoolmanagerextendedcommonoctoscaleurl) · [`octoprint_SpoolManagerExtended.common.OctoScaleWeight`](#octoprint_spoolmanagerextendedcommonoctoscaleweight) · [`octoprint_SpoolManagerExtended.common.OpenPrintTag`](#octoprint_spoolmanagerextendedcommonopenprinttag) · [`octoprint_SpoolManagerExtended.common.RfidKeyCollision`](#octoprint_spoolmanagerextendedcommonrfidkeycollision) · [`octoprint_SpoolManagerExtended.common.RfidTeachIn`](#octoprint_spoolmanagerextendedcommonrfidteachin) · [`octoprint_SpoolManagerExtended.common.SettingsKeys`](#octoprint_spoolmanagerextendedcommonsettingskeys) · [`octoprint_SpoolManagerExtended.common.StringUtils`](#octoprint_spoolmanagerextendedcommonstringutils) · [`octoprint_SpoolManagerExtended.common.TagFormats`](#octoprint_spoolmanagerextendedcommontagformats) · [`octoprint_SpoolManagerExtended.common.TigerTagIdService`](#octoprint_spoolmanagerextendedcommontigertagidservice) · [`octoprint_SpoolManagerExtended.common.UnverifiableSpoolId`](#octoprint_spoolmanagerextendedcommonunverifiablespoolid) · [`octoprint_SpoolManagerExtended.models.BaseModel`](#octoprint_spoolmanagerextendedmodelsbasemodel) · [`octoprint_SpoolManagerExtended.models.PluginMetaDataModel`](#octoprint_spoolmanagerextendedmodelspluginmetadatamodel) · [`octoprint_SpoolManagerExtended.models.SpoolModel`](#octoprint_spoolmanagerextendedmodelsspoolmodel) · [`octoprint_SpoolManagerExtended.mqttcore`](#octoprint_spoolmanagerextendedmqttcore) · [`octoprint_SpoolManagerExtended.newodometer`](#octoprint_spoolmanagerextendednewodometer) · [`octoprint_SpoolManagerExtended.test.test_AdminDatabaseOperations`](#octoprint_spoolmanagerextendedtesttest_admindatabaseoperations) · [`octoprint_SpoolManagerExtended.test.test_AllowedToPrintWithoutMetadata`](#octoprint_spoolmanagerextendedtesttest_allowedtoprintwithoutmetadata) · [`octoprint_SpoolManagerExtended.test.test_Bambu3mfAndOffsets`](#octoprint_spoolmanagerextendedtesttest_bambu3mfandoffsets) · [`octoprint_SpoolManagerExtended.test.test_CSVRoundTrip`](#octoprint_spoolmanagerextendedtesttest_csvroundtrip) · [`octoprint_SpoolManagerExtended.test.test_CatalogFilters`](#octoprint_spoolmanagerextendedtesttest_catalogfilters) · [`octoprint_SpoolManagerExtended.test.test_DatabaseConnectionThreads`](#octoprint_spoolmanagerextendedtesttest_databaseconnectionthreads) · [`octoprint_SpoolManagerExtended.test.test_DatabaseManager`](#octoprint_spoolmanagerextendedtesttest_databasemanager) · [`octoprint_SpoolManagerExtended.test.test_DumpImportValidation`](#octoprint_spoolmanagerextendedtesttest_dumpimportvalidation) · [`octoprint_SpoolManagerExtended.test.test_ErrorMessages`](#octoprint_spoolmanagerextendedtesttest_errormessages) · [`octoprint_SpoolManagerExtended.test.test_FilamentDatabaseService`](#octoprint_spoolmanagerextendedtesttest_filamentdatabaseservice) · [`octoprint_SpoolManagerExtended.test.test_FilamentTagParsers`](#octoprint_spoolmanagerextendedtesttest_filamenttagparsers) · [`octoprint_SpoolManagerExtended.test.test_FilamentTagToSpool`](#octoprint_spoolmanagerextendedtesttest_filamenttagtospool) · [`octoprint_SpoolManagerExtended.test.test_FirstStart`](#octoprint_spoolmanagerextendedtesttest_firststart) · [`octoprint_SpoolManagerExtended.test.test_InventoryReport`](#octoprint_spoolmanagerextendedtesttest_inventoryreport) · [`octoprint_SpoolManagerExtended.test.test_JobUsageAcrossPauses`](#octoprint_spoolmanagerextendedtesttest_jobusageacrosspauses) · [`octoprint_SpoolManagerExtended.test.test_LegacyMigration`](#octoprint_spoolmanagerextendedtesttest_legacymigration) · [`octoprint_SpoolManagerExtended.test.test_LoadSpoolsByQueryValidation`](#octoprint_spoolmanagerextendedtesttest_loadspoolsbyqueryvalidation) · [`octoprint_SpoolManagerExtended.test.test_MoonrakerFilamentMetaData`](#octoprint_spoolmanagerextendedtesttest_moonrakerfilamentmetadata) · [`octoprint_SpoolManagerExtended.test.test_MoonrakerPrintUsage`](#octoprint_spoolmanagerextendedtesttest_moonrakerprintusage) · [`octoprint_SpoolManagerExtended.test.test_MqttManager`](#octoprint_spoolmanagerextendedtesttest_mqttmanager) · [`octoprint_SpoolManagerExtended.test.test_NoteSanitizer`](#octoprint_spoolmanagerextendedtesttest_notesanitizer) · [`octoprint_SpoolManagerExtended.test.test_NumericFieldValidation`](#octoprint_spoolmanagerextendedtesttest_numericfieldvalidation) · [`octoprint_SpoolManagerExtended.test.test_OctoScaleFirmware`](#octoprint_spoolmanagerextendedtesttest_octoscalefirmware) · [`octoprint_SpoolManagerExtended.test.test_OctoScaleFirmwareCache`](#octoprint_spoolmanagerextendedtesttest_octoscalefirmwarecache) · [`octoprint_SpoolManagerExtended.test.test_OctoScaleUrl`](#octoprint_spoolmanagerextendedtesttest_octoscaleurl) · [`octoprint_SpoolManagerExtended.test.test_OpenPrintTag`](#octoprint_spoolmanagerextendedtesttest_openprinttag) · [`octoprint_SpoolManagerExtended.test.test_PauseByPrinterState`](#octoprint_spoolmanagerextendedtesttest_pausebyprinterstate) · [`octoprint_SpoolManagerExtended.test.test_PlainGcodeFilamentMetaData`](#octoprint_spoolmanagerextendedtesttest_plaingcodefilamentmetadata) · [`octoprint_SpoolManagerExtended.test.test_PrintUsageEventPayload`](#octoprint_spoolmanagerextendedtesttest_printusageeventpayload) · [`octoprint_SpoolManagerExtended.test.test_PrinterUploadAnalysis`](#octoprint_spoolmanagerextendedtesttest_printeruploadanalysis) · [`octoprint_SpoolManagerExtended.test.test_ProgressPrintUsage`](#octoprint_spoolmanagerextendedtesttest_progressprintusage) · [`octoprint_SpoolManagerExtended.test.test_QRCodeLabels`](#octoprint_spoolmanagerextendedtesttest_qrcodelabels) · [`octoprint_SpoolManagerExtended.test.test_ReadTagMatch`](#octoprint_spoolmanagerextendedtesttest_readtagmatch) · [`octoprint_SpoolManagerExtended.test.test_RequiredWeight`](#octoprint_spoolmanagerextendedtesttest_requiredweight) · [`octoprint_SpoolManagerExtended.test.test_RfidKeyCollision`](#octoprint_spoolmanagerextendedtesttest_rfidkeycollision) · [`octoprint_SpoolManagerExtended.test.test_RfidTagKeySource`](#octoprint_spoolmanagerextendedtesttest_rfidtagkeysource) · [`octoprint_SpoolManagerExtended.test.test_RfidTagUid`](#octoprint_spoolmanagerextendedtesttest_rfidtaguid) · [`octoprint_SpoolManagerExtended.test.test_RfidTeachIn`](#octoprint_spoolmanagerextendedtesttest_rfidteachin) · [`octoprint_SpoolManagerExtended.test.test_SaveSpoolRoundTrip`](#octoprint_spoolmanagerextendedtesttest_savespoolroundtrip) · [`octoprint_SpoolManagerExtended.test.test_SchemeVersionParsing`](#octoprint_spoolmanagerextendedtesttest_schemeversionparsing) · [`octoprint_SpoolManagerExtended.test.test_SdPositionPrintUsage`](#octoprint_spoolmanagerextendedtesttest_sdpositionprintusage) · [`octoprint_SpoolManagerExtended.test.test_SettingsOnlyEndpoints`](#octoprint_spoolmanagerextendedtesttest_settingsonlyendpoints) · [`octoprint_SpoolManagerExtended.test.test_ShortJobEndLog`](#octoprint_spoolmanagerextendedtesttest_shortjobendlog) · [`octoprint_SpoolManagerExtended.test.test_SpoolSelectionEvents`](#octoprint_spoolmanagerextendedtesttest_spoolselectionevents) · [`octoprint_SpoolManagerExtended.test.test_SpoolsOnUnusedTools`](#octoprint_spoolmanagerextendedtesttest_spoolsonunusedtools) · [`octoprint_SpoolManagerExtended.test.test_StringUtilsConversions`](#octoprint_spoolmanagerextendedtesttest_stringutilsconversions) · [`octoprint_SpoolManagerExtended.test.test_TableQueryFilters`](#octoprint_spoolmanagerextendedtesttest_tablequeryfilters) · [`octoprint_SpoolManagerExtended.test.test_TagFormatDates`](#octoprint_spoolmanagerextendedtesttest_tagformatdates) · [`octoprint_SpoolManagerExtended.test.test_TagFormats`](#octoprint_spoolmanagerextendedtesttest_tagformats) · [`octoprint_SpoolManagerExtended.test.test_TigerTagIdService`](#octoprint_spoolmanagerextendedtesttest_tigertagidservice) · [`octoprint_SpoolManagerExtended.test.test_U1RfidManager`](#octoprint_spoolmanagerextendedtesttest_u1rfidmanager) · [`octoprint_SpoolManagerExtended.test.test_UnslicedJobFileResponse`](#octoprint_spoolmanagerextendedtesttest_unslicedjobfileresponse) · [`octoprint_SpoolManagerExtended.test.test_UnverifiableSpoolId`](#octoprint_spoolmanagerextendedtesttest_unverifiablespoolid) · [`octoprint_SpoolManagerExtended.test.test_databaseSchemeChain`](#octoprint_spoolmanagerextendedtesttest_databaseschemechain) · [`octoprint_SpoolManagerExtended.test.test_databaseSchemeV12`](#octoprint_spoolmanagerextendedtesttest_databaseschemev12) · [`octoprint_SpoolManagerExtended.test.test_databaseSchemeV14`](#octoprint_spoolmanagerextendedtesttest_databaseschemev14) · [`octoprint_SpoolManagerExtended.test.test_loadSpoolByCode`](#octoprint_spoolmanagerextendedtesttest_loadspoolbycode) · [`octoprint_SpoolManagerExtended.test.test_loadSpoolByRfidTagKey`](#octoprint_spoolmanagerextendedtesttest_loadspoolbyrfidtagkey) · [`octoprint_SpoolManagerExtended.test.test_mqttcore`](#octoprint_spoolmanagerextendedtesttest_mqttcore)
+**Python:** [`octoprint_SpoolManagerExtended.DatabaseManager`](#octoprint_spoolmanagerextendeddatabasemanager) · [`octoprint_SpoolManagerExtended.MqttManager`](#octoprint_spoolmanagerextendedmqttmanager) · [`octoprint_SpoolManagerExtended.PrinterUploadAnalysis`](#octoprint_spoolmanagerextendedprinteruploadanalysis) · [`octoprint_SpoolManagerExtended.U1RfidManager`](#octoprint_spoolmanagerextendedu1rfidmanager) · [`octoprint_SpoolManagerExtended.WrappedLoggingHandler`](#octoprint_spoolmanagerextendedwrappedlogginghandler) · [`octoprint_SpoolManagerExtended`](#octoprint_spoolmanagerextended) · [`octoprint_SpoolManagerExtended.api.SpoolManagerAPI`](#octoprint_spoolmanagerextendedapispoolmanagerapi) · [`octoprint_SpoolManagerExtended.api.Transformer`](#octoprint_spoolmanagerextendedapitransformer) · [`octoprint_SpoolManagerExtended.api`](#octoprint_spoolmanagerextendedapi) · [`octoprint_SpoolManagerExtended.common.CSVExportImporter`](#octoprint_spoolmanagerextendedcommoncsvexportimporter) · [`octoprint_SpoolManagerExtended.common.ErrorMessages`](#octoprint_spoolmanagerextendedcommonerrormessages) · [`octoprint_SpoolManagerExtended.common.EventBusKeys`](#octoprint_spoolmanagerextendedcommoneventbuskeys) · [`octoprint_SpoolManagerExtended.common.FilamentDatabaseService`](#octoprint_spoolmanagerextendedcommonfilamentdatabaseservice) · [`octoprint_SpoolManagerExtended.common.FilamentTagBinary`](#octoprint_spoolmanagerextendedcommonfilamenttagbinary) · [`octoprint_SpoolManagerExtended.common.FilamentTagConstants`](#octoprint_spoolmanagerextendedcommonfilamenttagconstants) · [`octoprint_SpoolManagerExtended.common.FilamentTagKeys`](#octoprint_spoolmanagerextendedcommonfilamenttagkeys) · [`octoprint_SpoolManagerExtended.common.FilamentTagModel`](#octoprint_spoolmanagerextendedcommonfilamenttagmodel) · [`octoprint_SpoolManagerExtended.common.FilamentTagNdef`](#octoprint_spoolmanagerextendedcommonfilamenttagndef) · [`octoprint_SpoolManagerExtended.common.FilamentTagParsers`](#octoprint_spoolmanagerextendedcommonfilamenttagparsers) · [`octoprint_SpoolManagerExtended.common.FilamentTagReader`](#octoprint_spoolmanagerextendedcommonfilamenttagreader) · [`octoprint_SpoolManagerExtended.common.FilamentTagToSpool`](#octoprint_spoolmanagerextendedcommonfilamenttagtospool) · [`octoprint_SpoolManagerExtended.common.InventoryReport`](#octoprint_spoolmanagerextendedcommoninventoryreport) · [`octoprint_SpoolManagerExtended.common.NoteSanitizer`](#octoprint_spoolmanagerextendedcommonnotesanitizer) · [`octoprint_SpoolManagerExtended.common.OctoScaleFirmware`](#octoprint_spoolmanagerextendedcommonoctoscalefirmware) · [`octoprint_SpoolManagerExtended.common.OctoScaleUrl`](#octoprint_spoolmanagerextendedcommonoctoscaleurl) · [`octoprint_SpoolManagerExtended.common.OctoScaleWeight`](#octoprint_spoolmanagerextendedcommonoctoscaleweight) · [`octoprint_SpoolManagerExtended.common.OpenPrintTag`](#octoprint_spoolmanagerextendedcommonopenprinttag) · [`octoprint_SpoolManagerExtended.common.RfidKeyCollision`](#octoprint_spoolmanagerextendedcommonrfidkeycollision) · [`octoprint_SpoolManagerExtended.common.RfidTeachIn`](#octoprint_spoolmanagerextendedcommonrfidteachin) · [`octoprint_SpoolManagerExtended.common.SettingsKeys`](#octoprint_spoolmanagerextendedcommonsettingskeys) · [`octoprint_SpoolManagerExtended.common.StringUtils`](#octoprint_spoolmanagerextendedcommonstringutils) · [`octoprint_SpoolManagerExtended.common.TagFormats`](#octoprint_spoolmanagerextendedcommontagformats) · [`octoprint_SpoolManagerExtended.common.TigerTagIdService`](#octoprint_spoolmanagerextendedcommontigertagidservice) · [`octoprint_SpoolManagerExtended.common.UnverifiableSpoolId`](#octoprint_spoolmanagerextendedcommonunverifiablespoolid) · [`octoprint_SpoolManagerExtended.common`](#octoprint_spoolmanagerextendedcommon) · [`octoprint_SpoolManagerExtended.models.BaseModel`](#octoprint_spoolmanagerextendedmodelsbasemodel) · [`octoprint_SpoolManagerExtended.models.PluginMetaDataModel`](#octoprint_spoolmanagerextendedmodelspluginmetadatamodel) · [`octoprint_SpoolManagerExtended.models.SpoolModel`](#octoprint_spoolmanagerextendedmodelsspoolmodel) · [`octoprint_SpoolManagerExtended.models`](#octoprint_spoolmanagerextendedmodels) · [`octoprint_SpoolManagerExtended.mqttcore`](#octoprint_spoolmanagerextendedmqttcore) · [`octoprint_SpoolManagerExtended.newodometer`](#octoprint_spoolmanagerextendednewodometer)
 
 **JavaScript:** [`octoprint_SpoolManagerExtended/static/js/ComponentFactory.js`](#octoprint_spoolmanagerextendedstaticjscomponentfactoryjs) · [`octoprint_SpoolManagerExtended/static/js/ResetSettingsUtilV3.js`](#octoprint_spoolmanagerextendedstaticjsresetsettingsutilv3js) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-APIClient.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-apiclientjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-AddSpoolWizard.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-addspoolwizardjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-DatabaseConnectionProblemDialog.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-databaseconnectionproblemdialogjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-EditSpoolDialog.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-editspooldialogjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-ImportDialog.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-importdialogjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-OctoScale.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-octoscalejs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-SpoolItem.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-spoolitemjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-SpoolSelectionTableComp.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-spoolselectiontablecompjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-mqtt.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-mqttjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanagerjs) · [`octoprint_SpoolManagerExtended/static/js/TableItemHelper.js`](#octoprint_spoolmanagerextendedstaticjstableitemhelperjs) · [`octoprint_SpoolManagerExtended/static/js/common/colorPicker.js`](#octoprint_spoolmanagerextendedstaticjscommoncolorpickerjs) · [`octoprint_SpoolManagerExtended/static/js/common/constants.js`](#octoprint_spoolmanagerextendedstaticjscommonconstantsjs) · [`octoprint_SpoolManagerExtended/static/js/common/dialogs.js`](#octoprint_spoolmanagerextendedstaticjscommondialogsjs) · [`octoprint_SpoolManagerExtended/static/js/common/utils.js`](#octoprint_spoolmanagerextendedstaticjscommonutilsjs)
 
@@ -12,219 +12,247 @@
 
 ### `octoprint_SpoolManagerExtended.DatabaseManager`
 
+Database access of the plugin: local SQLite or external MySQL.
+
 #### class `DatabaseManager`
+
+Open the spool database, upgrade its schema and run all spool queries.
 
 <details>
 <summary>Methods (45)</summary>
 
 **`readSchemeVersion(databaseSettings)`**
 
-_No docstring._
+Return the schema version of the given database, or None if unreadable.
 
 _staticmethod_ **`buildDefaultDatabaseFileLocation(pluginDataBaseFolder)`**
 
-_No docstring._
+Return the default path of the local database file.
 
 **`initDatabase(databaseSettings, sendMessageToClient)`**
 
-_No docstring._
+Open the database and create or upgrade its schema.
+
+**Parameters**
+
+- `databaseSettings`: Connection settings.
+- `sendMessageToClient`: Callback that shows messages in the UI.
 
 **`assignNewDatabaseSettings(databaseSettings)`**
 
-_No docstring._
+Use new database settings; they apply on the next connect.
 
 **`getDatabaseSettings()`**
 
-_No docstring._
+Return a copy of the database settings, or None.
 
 **`getLocalDatabaseSettings()`**
 
-_No docstring._
+Return a copy of the settings pointing to the local SQLite database.
 
 **`isActiveDatabase(databaseSettings)`**
 
-_No docstring._
+Return whether the settings point to the database in use.
 
 **`testDatabaseConnection(databaseSettings=None)`**
 
-_No docstring._
+Try to connect with the given settings and return any error.
 
 **`getCurrentErrorMessageDict()`**
 
-_No docstring._
+Return the current database error message, or None.
 
 **`connectoToDatabase(withMetaCheck=False, sendErrorPopUp=True)`**
 
-_No docstring._
+Connect to the database, optionally checking its metadata.
+
+**Returns:** Whether the connection succeeded.
 
 **`closeDatabase()`**
 
-_No docstring._
+Close the database connection.
 
 **`isConnected()`**
 
-_No docstring._
+Return whether the database is connected.
 
 **`isSchemeUpgradeNeeded()`**
 
-_No docstring._
+Return whether the database schema needs an upgrade.
 
 **`recheckSchemeUpgradeNeeded(withReusedConnection=False)`**
 
-_No docstring._
+Read the schema version again and update the upgrade flag.
 
 **`showSQLLogging(enabled)`**
 
-_No docstring._
+Switch the logging of peewee's SQL statements on or off.
 
 **`backupDatabaseFile(databaseSettings=None)`**
 
-_No docstring._
+Copy the local database file to the backup folder; not for external ones.
 
 **`readLocalDatabaseSnapshot()`**
 
-_No docstring._
+Return a consistent copy of the local database file, or None.
 
 **`reCreateDatabase(databaseSettings=None)`**
 
-_No docstring._
+Drop all tables and create them again.
 
 **`insertSpools(spoolModels, databaseSettings, onProgress=None)`**
 
-_No docstring._
+Insert spools with their ids into the given database.
 
 **`copySpoolData(databaseSettings=None)`**
 
-_No docstring._
+Copy all local spools into the external database, replacing what is there.
 
 **`restoreFromSQLiteFile(uploadedDbPath, mode)`**
 
-_No docstring._
+Replace the local spools with those of an uploaded SQLite file.
+
+**Returns:** A dict with ``success``, ``importedSpoolCount`` and ``errorMessage``.
 
 **`exportMySQLDatabaseDump()`**
 
-_No docstring._
+Return a dump of the external MySQL database, if one is in use.
 
 **`createLocalDatabaseBackup()`**
 
-_No docstring._
+Back up the local SQLite database file.
+
+**Returns:** A dict with ``success``, ``backupFilePath`` and ``errorMessage``.
 
 **`upgradeExternalDatabaseScheme(createBackupFile=True, useExternal=None)`**
 
-_No docstring._
+Upgrade the schema of the local or external database on user request.
+
+An external database needs a dump backup first; a local one a file copy.
 
 **`importMySQLDatabaseDump(dumpText, importMode)`**
 
-_No docstring._
+Run the statements of a dump against the external MySQL database.
 
 **`loadDatabaseMetaInformations(databaseSettings=None)`**
 
-_No docstring._
+Return metadata of the local and external database: schema and spool count.
 
 **`loadFirstSingleSpool(withReusedConnection=False)`**
 
-_No docstring._
+Return the first spool.
 
 **`loadSpool(databaseId, withReusedConnection=False)`**
 
-_No docstring._
+Return a spool by id, or None.
 
 **`loadSpoolByCode(code, withReusedConnection=False)`**
 
-_No docstring._
+Return the spool with the given code (such as an RFID tag UID), or None.
 
 **`loadSpoolByRfidTagKey(rfidTagKey, withReusedConnection=False)`**
 
-_No docstring._
+Return the newest spool with the given RFID tag key, or None.
 
 **`loadOwnWriteSpoolByRfidTagKey(rfidTagKey, withReusedConnection=False)`**
 
-_No docstring._
+Return the spool whose tag key the plugin taught in after writing the tag.
+
+Only spools with the source ``ownWrite`` count; returns None if there is none.
 
 **`markRfidTagKeySource(databaseId, rfidTagKey, rfidTagKeySource, withReusedConnection=False)`**
 
-_No docstring._
+Record where a spool's RFID tag key came from, without a spool version bump.
 
 **`countSpoolsByRfidTagKey(rfidTagKey, withReusedConnection=False)`**
 
-_No docstring._
+Return the number of spools with the given RFID tag key.
 
 **`loadSpoolTemplates(withReusedConnection=False)`**
 
-_No docstring._
+Return the spools marked as templates.
 
 **`getMaxSpoolDatabaseId(withReusedConnection=False)`**
 
-_No docstring._
+Return the highest spool id, or None if there are no spools.
 
 **`loadAllSpoolsByQuery(tableQuery=None, withReusedConnection=False, databaseSettings=None)`**
 
-_No docstring._
+Return the spools matching the table query (filter, sort and page).
 
 **`saveSpool(spoolModel, withReusedConnection=False, suppressConflictMessage=False)`**
 
-_No docstring._
+Insert or update a spool, detecting concurrent edits by its version.
+
+The outcome is available afterwards from ``getLastSaveOutcome``.
 
 **`getLastSaveOutcome()`**
 
-_No docstring._
+Return the outcome of this thread's last ``saveSpool`` call.
 
 **`countSpoolsByQuery(tableQuery=None, withReusedConnection=False)`**
 
-_No docstring._
+Return the number of spools matching the table query filters.
 
 **`countAllSpools(withReusedConnection=False)`**
 
-_No docstring._
+Return the number of spools.
 
 **`loadCatalogVendors(withReusedConnection=False)`**
 
-_No docstring._
+Return the vendors used by the spools.
 
 **`loadCatalogMaterials(withReusedConnection=False)`**
 
-_No docstring._
+Return the materials used by the spools.
 
 **`loadCatalogLabels(tableQuery, withReusedConnection=False)`**
 
-_No docstring._
+Return the labels used by the spools.
 
 **`loadCatalogColors(withReusedConnection=False)`**
 
-_No docstring._
+Return the colors and color names used by the spools.
 
 **`deleteSpool(databaseId, withReusedConnection=False)`**
 
-_No docstring._
+Delete a spool.
+
+**Returns:** The id of the deleted spool, or None on failure.
 
 </details>
 
 ### `octoprint_SpoolManagerExtended.MqttManager`
 
+Publish the selected spool per tool via MQTT, with optional Home Assistant
+discovery. Read-only: the plugin takes no commands over MQTT.
+
 #### class `MqttManager`
+
+Publish the selected spools and their state via OctoPrint-MQTT.
 
 <details>
 <summary>Methods (14)</summary>
 
 **`isOperational()`**
 
-_No docstring._
+Return whether OctoPrint-MQTT is available and publishing is enabled.
 
 **`isMqttPluginAvailable()`**
 
-_No docstring._
+Return whether the OctoPrint-MQTT plugin is available.
 
 **`instanceName()`**
 
-_No docstring._
+Return the configured MQTT instance name, or the default.
 
 **`ensureInstanceName()`**
 
-_No docstring._
+Store the default instance name once, so topics survive a later rename.
 
 **`identity()`**
 
-_No docstring._
+Return the MQTT identity (topics, instance name) built from the settings.
 
 **`initialize()`**
 
@@ -236,11 +264,11 @@ Takes changed settings; the next tick moves the topics.
 
 **`shutdown()`**
 
-_No docstring._
+Stop the timer and publishing.
 
 **`statusInfo()`**
 
-_No docstring._
+Return the MQTT connection status for the settings dialog.
 
 **`desiredConfigs(identity)`**
 
@@ -252,11 +280,11 @@ Publishes a tool's state; within the minimum interval only the latest waits.
 
 **`publishAllStates(force=False)`**
 
-_No docstring._
+Publish the state of every tool's spool.
 
 **`handleEvent(eventKey, eventPayload)`**
 
-_No docstring._
+Publish the changed spool after selection or weight events.
 
 **`tick()`**
 
@@ -265,6 +293,8 @@ Runs once a second: keeps the broker in step and sends held-back states.
 </details>
 
 ### `octoprint_SpoolManagerExtended.PrinterUploadAnalysis`
+
+Remember the filament use of G-code files uploaded to a printer's own storage.
 
 #### class `TeeStream`
 
@@ -279,15 +309,17 @@ dry, with False when the stream was closed before that.
 
 **`readable()`**
 
-_No docstring._
+Return True: the stream can be read.
 
 **`readinto(buffer)`**
 
-_No docstring._
+Read into ``buffer`` and write a copy of the data to the copy file.
+
+**Returns:** The number of bytes read; 0 at the end of the source.
 
 **`close()`**
 
-_No docstring._
+Close the source and end the copy as incomplete, if not ended yet.
 
 </details>
 
@@ -336,7 +368,7 @@ running; _analyseAndStore() checks for that.
 
 **`onFileRemoved(storage, path)`**
 
-_No docstring._
+Forget the analysis of a file removed from the printer.
 
 **`filamentFor(path)`**
 
@@ -375,18 +407,22 @@ on the printer when a position is looked up.
 
 ### `octoprint_SpoolManagerExtended.U1RfidManager`
 
+Use the Snapmaker U1 as RFID reader: match the tags it reports to spools.
+
 #### class `U1RfidManager`
+
+Follow the Snapmaker U1's RFID reports via Moonraker and select matching spools.
 
 <details>
 <summary>Methods (9)</summary>
 
 **`initialize()`**
 
-_No docstring._
+Start the background connection, if websocket-client is installed.
 
 **`shutdown()`**
 
-_No docstring._
+Stop the background connection.
 
 **`refresh()`**
 
@@ -408,19 +444,19 @@ detection is the only option available.
 
 **`isSupported()`**
 
-_No docstring._
+Return whether the printer reports RFID filament detection.
 
 **`isOperational()`**
 
-_No docstring._
+Return whether U1 RFID support is enabled and supported.
 
 **`getStatus()`**
 
-_No docstring._
+Return the connection chain and per-channel tag state for the settings.
 
 **`getUnknownTags()`**
 
-_No docstring._
+Return the tags read per channel that match no spool.
 
 **`testConnection()`**
 
@@ -500,31 +536,42 @@ the firmware uses as "unset" so they never end up prefilled.
 
 ### `octoprint_SpoolManagerExtended.WrappedLoggingHandler`
 
+Logging handler that forwards records to another logger (SQL logging).
+
 #### class `WrappedLoggingHandler`
 
 Bases: `StreamHandler`
+
+Stream handler that logs every record as debug message to a wrapped logger.
 
 <details>
 <summary>Methods (1)</summary>
 
 **`emit(record)`**
 
-_No docstring._
+Log the formatted record to the wrapped logger at debug level.
 
 </details>
 
 ### `octoprint_SpoolManagerExtended`
 
+OctoPrint-SpoolManagerExtended: manage filament spools and track their use.
+
+Keeps spools in a database, books the filament each print uses, warns before a
+print without enough filament and reads or writes spool RFID/NFC tags.
+
 #### class `SpoolmanagerPlugin`
 
 Bases: `SpoolManagerAPI`, `octoprint.plugin.SimpleApiPlugin`, `octoprint.plugin.SettingsPlugin`, `octoprint.plugin.AssetPlugin`, `octoprint.plugin.TemplatePlugin`, `octoprint.plugin.StartupPlugin`, `octoprint.plugin.ShutdownPlugin`, `octoprint.plugin.EventHandlerPlugin`
+
+OctoPrint plugin that manages filament spools.
 
 <details>
 <summary>Methods (26)</summary>
 
 **`initialize()`**
 
-_No docstring._
+Set up the database, odometer, tag services and managers after injection.
 
 **`checkRemainingFilament(forToolIndex=None, shouldWarn=True)`**
 
@@ -534,15 +581,28 @@ to 'False' if warnings should not be sent to the user
 
 **`set_temp_offsets(toolIndex, spoolModel)`**
 
-_No docstring._
+Apply the temperature offsets of a spool to its tool, bed and enclosure.
+
+**Parameters**
+
+- `toolIndex`: Tool index.
+- `spoolModel`: Selected spool.
 
 **`clear_temp_offsets()`**
 
-_No docstring._
+Reset the temperature offsets a spool applied to its tool, bed and
+enclosure.
 
 **`commitOdometerData(printStatus=None, printDuration=None)`**
 
-_No docstring._
+Book the filament used by the print to the selected spools.
+
+Uses the sliced lengths when they are plausible, else the measured extrusion.
+
+**Parameters**
+
+- `printStatus`: Final print status.
+- `printDuration`: Print duration in seconds.
 
 **`api_getSelectedSpoolInformations()`**
 
@@ -589,466 +649,504 @@ None when nothing is known
 
 **`on_after_startup()`**
 
-_No docstring._
+Announce the selected spools and start the managers after startup.
 
 **`on_shutdown()`**
 
-_No docstring._
+Stop the U1 RFID and MQTT managers.
 
 **`get_sorting_key(context=None)`**
 
-_No docstring._
+Shut down before OctoPrint-MQTT, so the offline status still goes out.
 
 **`on_filePreprocessor(path, file_object, links=None, printer_profile=None, allow_overwrite=True, *args, **kwargs)`**
 
-_No docstring._
+File preprocessor hook: analyse uploads to the printer for filament use.
+
+**Returns:** The file object, wrapped for the analysis where applicable.
 
 **`on_sentGCodeHook(comm_instance, phase, cmd, cmd_type, gcode, *args, **kwargs)`**
 
-_No docstring._
+G-code sent hook: feed the command to the filament odometer.
 
 **`on_receivedGCodeHook(comm_instance, line, *args, **kwargs)`**
 
-_No docstring._
+G-code received hook: track the SD print progress from status reports.
+
+**Returns:** The unchanged line.
 
 **`on_event(event, payload)`**
 
-_No docstring._
+Track prints, clients and files from OctoPrint events.
 
 **`get_settings_restricted_paths()`**
 
-_No docstring._
+Restrict the database password and the tag keys in the settings to admins.
 
 **`on_settings_save(data)`**
 
-_No docstring._
+Save the settings and apply changed offsets, database and MQTT settings.
 
 **`is_api_protected()`**
 
-_No docstring._
+Restrict the simple API to logged-in users.
 
 **`on_api_get(request)`**
 
-_No docstring._
+Return the default settings or additional settings values; requires settings
+permission.
 
 **`get_settings_defaults()`**
 
-_No docstring._
+Return the default plugin settings.
 
 **`get_template_configs()`**
 
-_No docstring._
+Register the plugin's tab, settings and sidebar templates.
 
 **`is_template_autoescaped()`**
 
-_No docstring._
+Enable autoescaping for the plugin's templates.
 
 **`get_assets()`**
 
-_No docstring._
+Return the plugin's JavaScript and CSS assets.
 
 **`get_update_information()`**
 
-_No docstring._
+Provide the softwareupdate check configuration for this plugin.
 
 **`register_custom_events(*args, **kwargs)`**
 
-_No docstring._
+Register the plugin's custom events.
 
 </details>
 
 ### `octoprint_SpoolManagerExtended.api.SpoolManagerAPI`
 
+Blueprint API mixin: spools, selection, database, import/export, OctoScale,
+RFID/NFC tags, QR codes and the legacy migration.
+
 #### class `SpoolManagerAPI`
 
 Bases: `octoprint.plugin.BlueprintPlugin`
+
+Blueprint routes of the plugin, mixed into the plugin class.
 
 <details>
 <summary>Methods (65)</summary>
 
 **`is_blueprint_csrf_protected()`**
 
-_No docstring._
+Enable CSRF protection for the blueprint routes.
 
 **`spoolmanDbVendors()`**
 
 Route: `GET /spoolmanDbVendors`
 
-_No docstring._
+Return the vendors of the SpoolmanDB filament database.
 
 **`spoolmanDbMaterials()`**
 
 Route: `GET /spoolmanDbMaterials`
 
-_No docstring._
+Return the materials of a vendor in the SpoolmanDB filament database.
 
 **`spoolmanDbProducts()`**
 
 Route: `GET /spoolmanDbProducts`
 
-_No docstring._
+Return the products of a vendor and material in the SpoolmanDB database.
 
 **`spoolmanDbRefresh()`**
 
 Route: `POST /spoolmanDbRefresh`
 
-_No docstring._
+Download the SpoolmanDB filament database again.
 
 **`tigerTagIdsStatus()`**
 
 Route: `GET /tigerTagIdsStatus`
 
-_No docstring._
+Return the status of the cached TigerTag id lists.
 
 **`tigerTagIdsRefresh()`**
 
 Route: `POST /tigerTagIdsRefresh`
 
-_No docstring._
+Download the TigerTag id lists again.
 
 **`loadSelectedSpools()`**
 
-_No docstring._
+Return the spool models selected per tool, None for tools without a spool.
 
 **`sampleCSV()`**
 
 Route: `GET /sampleCSV`
 
-_No docstring._
+Download a sample CSV file for the spool import.
 
 **`allowed_to_print()`**
 
 Route: `GET /allowedToPrint`
 
-_No docstring._
+Check whether the print may start with the selected spools.
+
+Reports tools without a spool, too little filament, spools on unused tools and
+selection reminders, so the UI can warn before the print starts.
 
 **`start_print_confirmed()`**
 
 Route: `GET /startPrintConfirmed`
 
-_No docstring._
+Apply the temperature offsets of the selected spools once the start is
+confirmed.
 
 **`select_spool()`**
 
 Route: `PUT /selectSpool`
 
-_No docstring._
+Select a spool for a tool, or clear the tool's selection.
 
 **`getSpoolById(databaseId)`**
 
 Route: `GET /spool/<int:databaseId>`
 
-_No docstring._
+Return a spool by database id; 404 if it does not exist.
 
 **`getSpoolByCode(code)`**
 
 Route: `GET /spool/byCode/<string:code>`
 
-_No docstring._
+Return a spool by its code or RFID tag key; 404 if none matches.
 
 **`updateMeasuredWeight(databaseId)`**
 
 Route: `PUT /spool/<int:databaseId>/measuredWeight`
 
-_No docstring._
+Set the measured weight of a spool and update its remaining filament.
 
 **`createSpool()`**
 
 Route: `POST /spool`
 
-_No docstring._
+Create a spool from the request body.
 
 **`invalidateOctoScaleFirmwareCache()`**
 
-_No docstring._
+Forget the cached OctoScale firmware check.
 
 **`getOctoScaleFirmwareVerdict(baseUrl, forceRecheck=False)`**
 
-_No docstring._
+Return whether the OctoScale firmware is supported, cached unless rechecked.
 
 **`testOctoScaleConnection()`**
 
 Route: `PUT /octoscale/testConnection`
 
-_No docstring._
+Test the connection to an OctoScale at the given or configured URL.
 
 **`getOctoScaleFirmwareStatus()`**
 
 Route: `GET /octoscale/firmwareStatus`
 
-_No docstring._
+Return the OctoScale firmware status; \`\`recheck\`\` forces a new
+check.
 
 **`getOctoScaleWeight()`**
 
 Route: `GET /octoscale/weight`
 
-_No docstring._
+Return the current weight measured by the OctoScale.
 
 **`tareOctoScale()`**
 
 Route: `POST /octoscale/tare`
 
-_No docstring._
+Tare the OctoScale.
 
 **`getOctoScaleNfcStatus()`**
 
 Route: `GET /octoscale/nfc`
 
-_No docstring._
+Return the NFC reader status of the OctoScale.
 
 **`writeOctoScaleTag()`**
 
 Route: `POST /octoscale/writeTag`
 
-_No docstring._
+Write a spool's data to the NFC tag on the OctoScale.
 
 **`getOctoScaleWriteStatus()`**
 
 Route: `GET /octoscale/writeStatus`
 
-_No docstring._
+Return the status of a running OctoScale tag write.
 
 **`getOctoScaleTagKeyStatus()`**
 
 Route: `GET /octoscale/tagKeyStatus`
 
-_No docstring._
+Return which RFID tag keys are configured for the OctoScale.
 
 **`readOctoScaleTag()`**
 
 Route: `POST /octoscale/readTag`
 
-_No docstring._
+Read the NFC tag on the OctoScale and match it to a spool.
 
 **`teachOctoScaleRfidTagKey()`**
 
 Route: `POST /octoscale/teachRfidTagKey`
 
-_No docstring._
+Assign the RFID tag key read by the OctoScale to a spool.
 
 **`getOpenPrintTagPayload(databaseId)`**
 
 Route: `GET /spool/<int:databaseId>/openPrintTagPayload`
 
-_No docstring._
+Return the OpenPrintTag payload of a spool.
 
 **`getTigerTagResolution(databaseId)`**
 
 Route: `GET /spool/<int:databaseId>/tigerTagResolution`
 
-_No docstring._
+Return how the spool's data map to TigerTag ids.
 
 **`getU1RfidStatus()`**
 
 Route: `GET /u1Rfid/status`
 
-_No docstring._
+Return the status of the Snapmaker U1 RFID integration.
 
 **`testU1RfidConnection()`**
 
 Route: `POST /u1Rfid/test`
 
-_No docstring._
+Test the connection to the Snapmaker U1 RFID readers.
 
 **`getU1RfidUnknownTags()`**
 
 Route: `GET /u1Rfid/unknownTags`
 
-_No docstring._
+Return the RFID tags the U1 read that match no spool.
 
 **`selectSpoolForTool(toolIndex, databaseId, source='request')`**
 
-_No docstring._
+Select a spool for a tool and send the change to the clients.
+
+**Parameters**
+
+- `databaseId`: Id of the spool, or None to clear the tool.
+- `toolIndex`: Tool index.
 
 **`selectSpoolByQRCode(databaseId)`**
 
 Route: `GET /selectSpoolByQRCode/<string:databaseId>`
 
-_No docstring._
+Select the spool of a scanned QR code and redirect to the plugin page.
 
 **`generateSpoolQRCode(databaseId)`**
 
 Route: `GET /generateQRCode/<string:databaseId>`
 
-_No docstring._
+Return the QR code image of a spool.
 
 **`generateSpoolQRCodeHTMLView(databaseId)`**
 
 Route: `GET /generateQRCodeView/<string:databaseId>`
 
-_No docstring._
+Return an HTML page with the QR code of a spool, for printing.
 
 **`importSpoolData()`**
 
 Route: `POST /importCSV`
 
-_No docstring._
+Import spools from an uploaded CSV file.
 
 **`downloadDatabase()`**
 
 Route: `GET /downloadDatabase`
 
-_No docstring._
+Download a consistent snapshot of the local SQLite database.
 
 **`createDatabaseBackup()`**
 
 Route: `PUT /createDatabaseBackup`
 
-_No docstring._
+Create a backup of the local database.
 
 **`downloadDatabaseBackup()`**
 
 Route: `GET /downloadDatabaseBackup`
 
-_No docstring._
+Download a database backup file.
 
 **`createImportBackup()`**
 
 Route: `PUT /createImportBackup`
 
-_No docstring._
+Back up the database before an import.
 
 **`exportDatabaseDump()`**
 
 Route: `GET /exportDatabaseDump`
 
-_No docstring._
+Download a dump of the external MySQL database.
 
 **`importDatabaseDump()`**
 
 Route: `POST /importDatabaseDump`
 
-_No docstring._
+Import a dump into the external MySQL database.
 
 **`importDatabaseFile()`**
 
 Route: `POST /importDatabaseFile`
 
-_No docstring._
+Replace the local SQLite database with an uploaded file.
 
 **`deleteDatabase(databaseType)`**
 
 Route: `POST /deleteDatabase/<string:databaseType>`
 
-_No docstring._
+Delete all data by recreating the local or external database.
+
+**Parameters**
+
+- `databaseType`: \`\`local\`\` or \`\`external\`\`.
 
 **`copyDatabase()`**
 
 Route: `POST /copyDatabase`
 
-_No docstring._
+Copy the spool data to the database given in the request.
 
 **`loadDatabaseMetaData()`**
 
 Route: `GET /loadDatabaseMetaData`
 
-_No docstring._
+Return the database metadata such as schema version and spool count.
 
 **`getDatabaseInfo()`**
 
 Route: `GET /databaseInfo`
 
-_No docstring._
+Return whether an external database is in use and its identity.
 
 **`upgradeDatabaseScheme()`**
 
 Route: `PUT /upgradeDatabaseScheme`
 
-_No docstring._
+Upgrade the database schema to the current version.
 
 **`migrateFromLegacySpoolManager()`**
 
 Route: `PUT /migrateFromLegacySpoolManager`
 
-_No docstring._
+Adopt the data of a previous SpoolManager install, on user request only.
 
 **`legacyDatabasePreview()`**
 
 Route: `GET /legacyDatabasePreview`
 
-_No docstring._
+Return what the previous SpoolManager install holds.
 
 **`legacySettingsComparison()`**
 
 Route: `GET /legacySettingsComparison`
 
-_No docstring._
+Compare the previous SpoolManager settings with the current ones.
 
 **`applyLegacySettings()`**
 
 Route: `PUT /applyLegacySettings`
 
-_No docstring._
+Apply the selected settings of the previous SpoolManager install.
 
 **`dismissLegacyMigration()`**
 
 Route: `PUT /dismissLegacyMigration`
 
-_No docstring._
+Stop offering the migration from the previous SpoolManager.
 
 **`undoLegacyMigration(undoKind)`**
 
 Route: `PUT /undoLegacyMigration/<string:undoKind>`
 
-_No docstring._
+Undo the legacy migration of the database or the settings.
+
+**Parameters**
+
+- `undoKind`: \`\`database\`\` or \`\`settings\`\`.
 
 **`testDatabaseConnection()`**
 
 Route: `PUT /testDatabaseConnection`
 
-_No docstring._
+Test the given database connection settings.
 
 **`confirmDatabaseConnectionProblem()`**
 
 Route: `PUT /confirmDatabaseProblemMessage`
 
-_No docstring._
+Remember that the user saw the database connection problem.
 
 **`exportSpoolsData(exportType)`**
 
 Route: `GET /exportSpools/<string:exportType>`
 
-_No docstring._
+Export all spools as file.
+
+**Parameters**
+
+- `exportType`: Export format such as \`\`CSV\`\`.
 
 **`exportInventoryReport()`**
 
 Route: `GET /exportInventoryReport`
 
-_No docstring._
+Download the spool inventory report as PDF, CSV or XLSX (``format``).
 
 **`loadAllSpoolsByQuery()`**
 
 Route: `GET /loadSpoolsByQuery`
 
-_No docstring._
+Return a page of spools matching the filter and sort query parameters.
 
 **`getSelectedSpools()`**
 
 Route: `GET /loadSelectedSpools`
 
-_No docstring._
+Return the spools selected per tool.
 
 **`loadNextSpoolId()`**
 
 Route: `GET /nextSpoolId`
 
-_No docstring._
+Return the id the next new spool will get.
 
 **`saveSpool()`**
 
 Route: `PUT /saveSpool`
 
-_No docstring._
+Validate and save a spool from the request body.
 
 **`deleteSpool(databaseId)`**
 
 Route: `DELETE /deleteSpool/<int:databaseId>`
 
-_No docstring._
+Delete a spool.
+
+**Parameters**
+
+- `databaseId`: Id of the spool.
 
 </details>
 
 ### `octoprint_SpoolManagerExtended.api.Transformer`
+
+Convert spool models to JSON-ready dicts for the UI.
 
 #### Functions
 
@@ -1057,77 +1155,97 @@ _No docstring._
 
 **`calculateRemainingWeight(usedWeight, totalWeight)`**
 
-_No docstring._
+Return total minus used weight, or None if either is missing or no number.
 
 **`transformSpoolModelToDict(spoolModel)`**
 
-_No docstring._
+Return a spool model as JSON-ready dict with formatted dates and weights.
 
 **`transformAllSpoolModelsToDict(allSpoolModels)`**
 
-_No docstring._
+Return a list of spool models as JSON-ready dicts.
 
 </details>
 
+### `octoprint_SpoolManagerExtended.api`
+
+Blueprint API of the plugin and the JSON transformations it uses.
+
 ### `octoprint_SpoolManagerExtended.common.CSVExportImporter`
 
+Export spools to CSV and import them back.
+
 #### class `CSVColumn`
+
+A CSV column: model field, label, description and its formatter/parser.
 
 <details>
 <summary>Methods (2)</summary>
 
 **`getCSV(spoolModel)`**
 
-_No docstring._
+Return the column value of a spool as CSV text.
 
 **`parseAndAssignFieldValue(fieldValue, printJobModel, errorCollection, lineNumber)`**
 
-_No docstring._
+Parse a CSV value and assign it to the spool; errors go to the collection.
 
 </details>
 
 #### class `DefaultCSVFormattorParser`
 
+Formatter/parser for plain text fields.
+
 <details>
 <summary>Methods (2)</summary>
 
 **`formatValue(printJob, fieldName)`**
 
-_No docstring._
+Return the field of a spool as CSV text, or "-" if it is missing.
 
 **`parseAndAssignFieldValue(fieldLabel, fieldName, fieldValue, printJobModel, errorCollection, lineNumber)`**
 
-_No docstring._
+Parse a CSV value and set the field of the spool.
+
+Parse errors are added to ``errorCollection`` with the line number.
 
 </details>
 
 #### class `DateTimeCSVFormattorParser`
 
+Formatter/parser for date and time fields.
+
 <details>
 <summary>Methods (2)</summary>
 
 **`formatValue(printJob, fieldName)`**
 
-_No docstring._
+Return the field of a spool as CSV text, or "-" if it is missing.
 
 **`parseAndAssignFieldValue(fieldLabel, fieldName, fieldValue, printJobModel, errorCollection, lineNumber)`**
 
-_No docstring._
+Parse a CSV value and set the field of the spool.
+
+Parse errors are added to ``errorCollection`` with the line number.
 
 </details>
 
 #### class `NumberCSVFormattorParser`
 
+Formatter/parser for number fields.
+
 <details>
 <summary>Methods (2)</summary>
 
 **`formatValue(printJob, fieldName)`**
 
-_No docstring._
+Return the field of a spool as CSV text, or "-" if it is missing.
 
 **`parseAndAssignFieldValue(fieldLabel, fieldName, fieldValue, spoolModel, errorCollection, lineNumber)`**
 
-_No docstring._
+Parse a CSV value and set the field of the spool.
+
+Parse errors are added to ``errorCollection`` with the line number.
 
 </details>
 
@@ -1138,19 +1256,27 @@ _No docstring._
 
 **`transform2CSV(allJobs)`**
 
-_No docstring._
+Return the given spools as CSV text, header line first.
 
 **`parseCSV(csvFile4Import, updateParsingStatus, errorCollection, logger, deleteAfterParsing=True)`**
 
-_No docstring._
+Parse a CSV file into spool models.
+
+**Parameters**
+
+- `csvFile4Import`: Path of the CSV file.
+- `updateParsingStatus`: Callback that reports the progress.
+- `errorCollection`: List that collects parse errors.
 
 **`createSampleSpoolModel()`**
 
-_No docstring._
+Return a sample spool for the sample CSV file.
 
 </details>
 
 ### `octoprint_SpoolManagerExtended.common.ErrorMessages`
+
+Turn caught exceptions into messages that are safe to show in the browser.
 
 #### Functions
 
@@ -1198,38 +1324,57 @@ Returns None for None, so a caller can pass an absent error straight through.
 
 ### `octoprint_SpoolManagerExtended.common.EventBusKeys`
 
+Names of the plugin's custom OctoPrint events.
+
 #### class `EventBusKeys`
+
+Names of the plugin's custom events.
 
 ### `octoprint_SpoolManagerExtended.common.FilamentDatabaseService`
 
+Download and cache the SpoolmanDB community filament database.
+
 #### class `FilamentDatabaseService`
+
+Download, index and cache the SpoolmanDB community filament database.
 
 <details>
 <summary>Methods (5)</summary>
 
 **`build_index(records)`**
 
-_No docstring._
+Build the vendor/material/product index from the downloaded records.
+
+**Raises**
+
+- `ValueError`: The records are not a list.
 
 **`ensure_index(ttl_days=1, force=False)`**
 
-_No docstring._
+Return the cached index and its status, refreshing it when it is outdated.
+
+**Parameters**
+
+- `ttl_days`: Days until the cache counts as outdated.
+- `force`: Refresh even if the cache is fresh.
 
 **`vendors(ttl_days=1)`**
 
-_No docstring._
+Return the sorted vendors and the cache status.
 
 **`materials(vendor, ttl_days=1)`**
 
-_No docstring._
+Return the sorted materials of a vendor and the cache status.
 
 **`products(vendor, material, ttl_days=1)`**
 
-_No docstring._
+Return the products of a vendor and material and the cache status.
 
 </details>
 
 ### `octoprint_SpoolManagerExtended.common.FilamentTagBinary`
+
+Binary helpers for reading tag data (ported from OpenRFID).
 
 #### Functions
 
@@ -1309,6 +1454,8 @@ the (nonexistent) checksums every vendor format here otherwise lacks.
 
 ### `octoprint_SpoolManagerExtended.common.FilamentTagConstants`
 
+Lookup tables for the vendor tag parsers.
+
 #### Functions
 
 <details>
@@ -1364,6 +1511,8 @@ non-mass unit returns None and leaves the weight unset instead of guessing.
 
 ### `octoprint_SpoolManagerExtended.common.FilamentTagKeys`
 
+Keys for vendor tags whose sectors are not protected by the factory key.
+
 #### class `FilamentTagKeyStore`
 
 Validated vendor keys, built from the plugin settings.
@@ -1382,7 +1531,7 @@ Validated key bytes, or None when unset/invalid.
 
 **`has(name)`**
 
-_No docstring._
+Return whether a valid key with this name is configured.
 
 **`statuses()`**
 
@@ -1420,20 +1569,27 @@ not entered one - the caller then skips the parser.
 
 ### `octoprint_SpoolManagerExtended.common.FilamentTagModel`
 
+Tag types, scan results and the generic filament model of the tag parsers
+(ported from OpenRFID).
+
 #### class `TagType`
 
+Tag type codes, as reported by the reader (SAK values and NFC-V).
+
 #### class `ScanResult`
+
+Result of a tag scan: tag type, UID and anticollision data.
 
 <details>
 <summary>Methods (2)</summary>
 
 _property_ **`uidHex()`**
 
-_No docstring._
+The UID as upper-case hex string, or None.
 
 **`to_dict()`**
 
-_No docstring._
+Return the scan result as dict.
 
 </details>
 
@@ -1446,15 +1602,15 @@ One filament as read off a tag, normalized across all vendor formats.
 
 _property_ **`rgba()`**
 
-_No docstring._
+The first color as 0xRRGGBBAA, or 0 without colors.
 
 **`to_dict()`**
 
-_No docstring._
+Return the filament as dict.
 
 _staticmethod_ **`generate_unique_id(*args)`**
 
-_No docstring._
+Return a SHA-256 hex id built from the given values.
 
 </details>
 
@@ -1465,11 +1621,11 @@ _No docstring._
 
 **`tagTypeFromOctoScale(tagTypeString)`**
 
-_No docstring._
+Return the tag type of an OctoScale tag type name, or UNKNOWN.
 
 **`tagTypeFromSak(sak)`**
 
-_No docstring._
+Return the tag type of a SAK value, or UNKNOWN.
 
 **`to_rgba(argb)`**
 
@@ -1479,7 +1635,11 @@ _No docstring._
 
 ### `octoprint_SpoolManagerExtended.common.FilamentTagNdef`
 
+Parse NDEF records from raw tag data (ported from OpenRFID).
+
 #### class `NdefRecord`
+
+An NDEF record: TNF, type, MIME type and payload.
 
 <details>
 <summary>Methods (1)</summary>
@@ -1503,6 +1663,8 @@ Decoded URI for a well-known URI record, else None.
 
 ### `octoprint_SpoolManagerExtended.common.FilamentTagParsers`
 
+Vendor filament tag parsers and the dispatch that runs them.
+
 #### class `OpenSpoolTagParser`
 
 OpenSpool's NDEF/JSON record - the open format this plugin also writes.
@@ -1518,7 +1680,7 @@ differs per subclass.
 
 **`parseTag(scanResult, data)`**
 
-_No docstring._
+Parse raw tag data into a filament, or None if the tag is not this format.
 
 </details>
 
@@ -1555,7 +1717,7 @@ OpenPrintTag.UNMAPPED_FIELD_NAMES for the authoritative list.
 
 **`parseTag(scanResult, data)`**
 
-_No docstring._
+Parse raw tag data into a filament, or None if the tag is not this format.
 
 </details>
 
@@ -1568,7 +1730,7 @@ SpoolEase encodes the spool into a tag.spoolease.io URL in an NDEF URI record.
 
 **`parseTag(scanResult, data)`**
 
-_No docstring._
+Parse raw tag data into a filament, or None if the tag is not this format.
 
 </details>
 
@@ -1584,7 +1746,7 @@ https://github.com/DnG-Crafts/ACE-RFID.
 
 **`parseTag(scanResult, data)`**
 
-_No docstring._
+Parse raw tag data into a filament, or None if the tag is not this format.
 
 </details>
 
@@ -1599,7 +1761,7 @@ Ported from src/tag/elegoo/processor.py.
 
 **`parseTag(scanResult, data)`**
 
-_No docstring._
+Parse raw tag data into a filament, or None if the tag is not this format.
 
 </details>
 
@@ -1622,7 +1784,7 @@ and must be rejected, not read as "PLA, black, 0 g".
 
 **`parseTag(scanResult, data)`**
 
-_No docstring._
+Parse raw tag data into a filament, or None if the tag is not this format.
 
 </details>
 
@@ -1679,7 +1841,7 @@ below 255 reads as transparent; a Rainbow aspect over three black colours as
 
 **`parseTag(scanResult, data)`**
 
-_No docstring._
+Parse raw tag data into a filament, or None if the tag is not this format.
 
 </details>
 
@@ -1710,7 +1872,9 @@ asking for it would only cost a re-selection per sector after every key A failur
 
 **`parseTag(scanResult, data)`**
 
-_No docstring._
+Parse raw tag data into a filament, or None if the tag is not this format.
+
+Only active when the Bambu key is configured.
 
 </details>
 
@@ -1740,7 +1904,7 @@ Per-sector key A values for this tag, as 16 hex strings.
 
 **`parseTag(scanResult, data)`**
 
-_No docstring._
+Parse raw tag data into a filament, or None if the tag is not this format.
 
 </details>
 
@@ -1769,7 +1933,7 @@ to come entirely from the magic bytes and the CRC, not from having authenticated
 
 **`parseTag(scanResult, data)`**
 
-_No docstring._
+Parse raw tag data into a filament, or None if the tag is not this format.
 
 </details>
 
@@ -1800,7 +1964,7 @@ otherwise happily misclaim it.
 
 **`parseTag(scanResult, data)`**
 
-_No docstring._
+Parse raw tag data into a filament, or None if the tag is not this format.
 
 </details>
 
@@ -1833,7 +1997,7 @@ second-guessed against capacityBytes.
 
 **`parseTag(scanResult, data)`**
 
-_No docstring._
+Parse raw tag data into a filament, or None if the tag is not this format.
 
 </details>
 
@@ -1844,7 +2008,7 @@ _No docstring._
 
 **`getParser(parserId)`**
 
-_No docstring._
+Return the parser with the given id, or None.
 
 **`parsersForTagClass(tagClass)`**
 
@@ -1873,6 +2037,8 @@ First parser that recognizes the data wins. Returns (filament, diagnostics).
 
 ### `octoprint_SpoolManagerExtended.common.FilamentTagReader`
 
+Read raw tag bytes from an OctoScale and hand them to the parsers.
+
 #### class `TagReadResult`
 
 Outcome of one raw read.
@@ -1887,15 +2053,17 @@ strings are diagnostics only - they are not part of the contract and may be rewo
 
 _property_ **`ok()`**
 
-_No docstring._
+Whether the read returned data.
 
 **`toDiagnostics()`**
 
-_No docstring._
+Return the read outcome for the diagnostics view.
 
 </details>
 
 #### class `OctoScaleTagReader`
+
+Read the raw bytes of the tag on an OctoScale, retrying where useful.
 
 <details>
 <summary>Methods (3)</summary>
@@ -1925,6 +2093,8 @@ used only when the keys actually differ - see the caller.
 
 ### `octoprint_SpoolManagerExtended.common.FilamentTagToSpool`
 
+Map a filament read from a tag onto the spool fields.
+
 #### Functions
 
 <details>
@@ -1946,6 +2116,8 @@ stored.
 </details>
 
 ### `octoprint_SpoolManagerExtended.common.InventoryReport`
+
+Build the spool inventory report as PDF, CSV or XLSX.
 
 #### Functions
 
@@ -2022,6 +2194,8 @@ The note HTML with only the editor's formatting; None stays None.
 
 ### `octoprint_SpoolManagerExtended.common.OctoScaleFirmware`
 
+Parse the OctoScale firmware version and check it against the minimum.
+
 #### Functions
 
 <details>
@@ -2029,27 +2203,33 @@ The note HTML with only the editor's formatting; None stays None.
 
 **`formatVersion(numbers, suffix=None)`**
 
-_No docstring._
+Format version numbers and suffix as ``v1.2.3-suffix``.
 
 **`parseVersionBody(body)`**
 
-_No docstring._
+Parse the body of the device's GET /version.
+
+**Returns:** ``(version, error)``; exactly one of them is None.
 
 **`compareToMinimum(version)`**
 
-_No docstring._
+Return STATUS_OK, STATUS_TOO_OLD or STATUS_UNKNOWN for a parsed version.
 
 **`evaluateVersionBody(body)`**
 
-_No docstring._
+Evaluate a /version body into a cacheable result for the frontend.
+
+**Returns:** A dict with ``status``, ``firmwareVersion``, ``requiredVersion``, ``raw`` and ``message``.
 
 **`evaluateUnreachable(errorMessage)`**
 
-_No docstring._
+Return the result for an OctoScale that could not be reached.
 
 </details>
 
 ### `octoprint_SpoolManagerExtended.common.OctoScaleUrl`
+
+Normalize the OctoScale device address.
 
 #### Functions
 
@@ -2058,11 +2238,13 @@ _No docstring._
 
 **`normalizeOctoScaleUrl(baseUrl)`**
 
-_No docstring._
+Return the OctoScale address as base URL without trailing slash, or None.
 
 </details>
 
 ### `octoprint_SpoolManagerExtended.common.OctoScaleWeight`
+
+Parse the weight reported by the OctoScale.
 
 #### Functions
 
@@ -2071,17 +2253,25 @@ _No docstring._
 
 **`parseWeightBody(body)`**
 
-_No docstring._
+Parse the body of the device's GET /weight.
+
+**Returns:** ``(weight, error)``; exactly one of them is None.
 
 </details>
 
 ### `octoprint_SpoolManagerExtended.common.OpenPrintTag`
 
+Encode spools as OpenPrintTag NFC payloads (CBOR in an NDEF message).
+
 #### class `UnresolvedFieldKeyError`
 
 Bases: `Exception`
 
+A field has no key in the OpenPrintTag field map.
+
 #### class `Float32`
+
+Marks a value to be encoded as 32-bit CBOR float.
 
 #### Functions
 
@@ -2090,7 +2280,7 @@ Bases: `Exception`
 
 **`encodeCBOR(value)`**
 
-_No docstring._
+Encode a value as CBOR bytes.
 
 **`decodeCBOR(data, offset=0)`**
 
@@ -2101,19 +2291,19 @@ caller treats like any other "not a valid tag" outcome.
 
 **`buildNDEFMessage(payload, mimeType=OPENPRINTTAG_MIME_TYPE)`**
 
-_No docstring._
+Wrap a payload into a single-record NDEF message with the given MIME type.
 
 **`isOverUtf8ByteLimit(value, maxBytes)`**
 
-_No docstring._
+Return whether a text is longer than ``maxBytes`` in UTF-8.
 
 **`materialTypeIndex(material)`**
 
-_No docstring._
+Return the OpenPrintTag material type index of a material, or None.
 
 **`spoolModelToFields(spoolModel)`**
 
-_No docstring._
+Map a spool onto the OpenPrintTag main and aux section fields.
 
 **`fieldsForJson(fields)`**
 
@@ -2126,31 +2316,35 @@ changes.
 
 **`getUnresolvedFieldNames(fields)`**
 
-_No docstring._
+Return the fields that have no key in the field map.
 
 **`getDroppedFieldNames(spoolModel)`**
 
-_No docstring._
+Return the spool fields that OpenPrintTag cannot hold.
 
 **`getTruncatedFieldNames(spoolModel)`**
 
-_No docstring._
+Return the spool fields that are cut to fit the tag.
 
 **`isEncodingComplete(fields)`**
 
-_No docstring._
+Return whether every field has a key in the field map.
 
 **`encodeSection(sectionName, sectionFields)`**
 
-_No docstring._
+Encode the fields of one section as CBOR map.
+
+**Raises**
+
+- `UnresolvedFieldKeyError`: A field has no key.
 
 **`encodeFields(fields)`**
 
-_No docstring._
+Encode the main and aux sections into the tag payload.
 
 **`buildTagPayload(spoolModel)`**
 
-_No docstring._
+Return the complete OpenPrintTag NDEF message for a spool.
 
 **`decodeMainRegion(mainEncoded)`**
 
@@ -2184,6 +2378,8 @@ appear here either.
 </details>
 
 ### `octoprint_SpoolManagerExtended.common.RfidKeyCollision`
+
+Decide whether a spool found by RFID key is the tag's spool or only shares the key.
 
 #### Functions
 
@@ -2251,6 +2447,8 @@ produces - so a missing answer never reads as "this match is fine".
 
 ### `octoprint_SpoolManagerExtended.common.RfidTeachIn`
 
+Decide whether to teach a spool its RFID tag key after an OpenPrintTag write.
+
 #### Functions
 
 <details>
@@ -2289,9 +2487,15 @@ does not block: it is replaced without force, and reported as "taught".
 
 ### `octoprint_SpoolManagerExtended.common.SettingsKeys`
 
+Keys of the plugin settings and their fixed values.
+
 #### class `SettingsKeys`
 
+Constants for the plugin's settings keys and values.
+
 ### `octoprint_SpoolManagerExtended.common.StringUtils`
+
+String, number, date and duration conversion helpers.
 
 #### Functions
 
@@ -2300,51 +2504,56 @@ does not block: it is replaced without force, and reported as "taught".
 
 **`multiple_replace(text, adict)`**
 
-_No docstring._
+Replace every key of ``adict`` found in ``text`` with its value in one pass.
 
 **`secondsToText(secs)`**
 
-_No docstring._
+Return a number of seconds as compact days, hours, minutes and seconds.
 
 **`formatTimeDelta(tdelta, fmt='{D:02}d {H:02}h {M:02}m {S:02}s', inputtype='timedelta')`**
 
-_No docstring._
+Format a timedelta with the ``{D}``, ``{H}``, ``{M}`` and ``{S}`` fields of
+``fmt``.
+
+Returns an empty string if ``tdelta`` is not a timedelta.
 
 **`compactTimeDeltaFormatter(tdelta, inputtype='timedelta')`**
 
-_No docstring._
+Format a timedelta compactly, leaving out leading zero units.
+
+Returns an empty string if ``tdelta`` is not a timedelta.
 
 **`formatSave(pattern, value, defaultString)`**
 
-_No docstring._
+Format a value with ``pattern``; ``defaultString`` for None.
 
 **`formatDateTime(dateTimeValue)`**
 
-_No docstring._
+Format a datetime as ``dd.mm.yyyy HH:MM`` or a date as ``dd.mm.yyyy``.
 
 **`formatFloat(floatValue)`**
 
-_No docstring._
+Format a number with one decimal; empty for None or invalid values.
 
 **`formatInt(intValue)`**
 
-_No docstring._
+Format a number without decimals; empty for None or invalid values.
 
 **`transformToDateTimeOrNone(dateTimeString)`**
 
-_No docstring._
+Parse ``dd.mm.yyyy`` or ``dd.mm.yyyy HH:MM`` into a datetime, or None if empty.
 
 **`transformFromIsoToDateTimeOrNone(dateTimeString)`**
 
-_No docstring._
+Parse an ISO date or date-time into a datetime, or None if empty.
 
 **`isEmpty(value)`**
 
-_No docstring._
+Return whether a value is None or only whitespace.
 
 **`isNotEmpty(value)`**
 
-_No docstring._
+Return whether a value has non-whitespace content.
 
 **`to_bytes(s_or_u, encoding='utf-8', errors='strict')`**
 
@@ -2362,6 +2571,8 @@ Make sure ``s_or_u`` is a 'str'.
 
 ### `octoprint_SpoolManagerExtended.common.TagFormats`
 
+Choose and build the payload written onto an NFC tag.
+
 #### Functions
 
 <details>
@@ -2369,25 +2580,32 @@ Make sure ``s_or_u`` is a 'str'.
 
 **`resolveTemperatureRange(spoolModel)`**
 
-_No docstring._
+Return the spool's min/max temperature; a missing end falls back to the target.
 
 **`getTagFormat(formatId)`**
 
-_No docstring._
+Return the tag format with the given id, or None.
 
 **`isSupported(formatId)`**
 
-_No docstring._
+Return whether a tag format can be written by the firmware.
 
 **`formatForTagType(tagType, nfcvFormatSetting=None, ntagFormatSetting=None)`**
 
-_No docstring._
+Return the tag format to write for a tag type and the format settings.
+
+Unsupported preferences fall back to the default, so the result is always
+something the firmware can write.
 
 </details>
 
 ### `octoprint_SpoolManagerExtended.common.TigerTagIdService`
 
+Download and cache TigerTag's id-to-label tables.
+
 #### class `TigerTagIdService`
+
+Download and cache TigerTag's id tables, falling back to the shipped snapshot.
 
 <details>
 <summary>Methods (3)</summary>
@@ -2401,7 +2619,7 @@ losing lookups entirely because of a network hiccup.
 
 **`label(section, identifier, ttl_days=7)`**
 
-_No docstring._
+Return the label of a TigerTag id, or None.
 
 **`id_for_label(section, label, ttl_days=7)`**
 
@@ -2411,6 +2629,8 @@ matches - callers must treat that as "field omitted", not an error.
 </details>
 
 ### `octoprint_SpoolManagerExtended.common.UnverifiableSpoolId`
+
+Decide whether a spool id read from a tag can be trusted.
 
 #### Functions
 
@@ -2435,11 +2655,19 @@ this database. Any of those failing means the normal (unchanged) handling applie
 
 </details>
 
+### `octoprint_SpoolManagerExtended.common`
+
+Shared helpers: tags, CSV, reports, formatting and settings keys.
+
 ### `octoprint_SpoolManagerExtended.models.BaseModel`
+
+Base class of the plugin's database models.
 
 #### class `BaseModel`
 
 Bases: `Model`
+
+Base model with an auto id and a creation time; tables get the ``spo_`` prefix.
 
 #### Functions
 
@@ -2448,21 +2676,34 @@ Bases: `Model`
 
 **`make_table_name(model_class)`**
 
-_No docstring._
+Return the table name of a model: ``spo_`` plus the lower-case class name.
 
 </details>
 
 ### `octoprint_SpoolManagerExtended.models.PluginMetaDataModel`
 
+Database model of the plugin's metadata, such as the schema version.
+
 #### class `PluginMetaDataModel`
 
 Bases: `BaseModel`
 
+A key/value pair of plugin metadata, such as plugin and schema version.
+
 ### `octoprint_SpoolManagerExtended.models.SpoolModel`
+
+Database model of a spool.
 
 #### class `SpoolModel`
 
 Bases: `BaseModel`
+
+A filament spool: material, vendor, color, weights, costs, temperatures and tag
+data.
+
+### `octoprint_SpoolManagerExtended.models`
+
+Peewee database models of the plugin.
 
 ### `octoprint_SpoolManagerExtended.mqttcore`
 
@@ -2486,27 +2727,27 @@ The state topic; the other topics of the instance sit below it.
 
 _property_ **`statusTopic()`**
 
-_No docstring._
+Availability topic of this instance (``&lt;topic&gt;/status``).
 
 _property_ **`deviceId()`**
 
-_No docstring._
+Home Assistant device id built from node and slug.
 
 _property_ **`birthTopic()`**
 
-_No docstring._
+Home Assistant birth/status topic (``&lt;prefix&gt;/status``).
 
 _property_ **`configWildcard()`**
 
-_No docstring._
+Subscription pattern matching all discovery configs of this device.
 
 **`configTopic(component, objectId)`**
 
-_No docstring._
+Return the discovery config topic for a component and object id.
 
 **`isConfigTopic(topic)`**
 
-_No docstring._
+Return whether ``topic`` is a discovery config topic of this device.
 
 **`device(product, model, version)`**
 
@@ -2539,11 +2780,11 @@ The identity in use; a reconfigure takes effect with the next tick.
 
 _property_ **`enabled()`**
 
-_No docstring._
+Whether publishing is currently enabled.
 
 _property_ **`available()`**
 
-_No docstring._
+Whether the OctoPrint-MQTT publish helper is available.
 
 **`publish(topic, payload, retained=None)`**
 
@@ -2599,7715 +2840,38 @@ OctoPrint-MQTT's last-will topic, or None when it publishes none.
 
 ### `octoprint_SpoolManagerExtended.newodometer`
 
+Measure the extruded filament per tool from the G-code sent to the printer.
+
 #### class `NewFilamentOdometer`
+
+Count the extruded filament per tool from G-code lines.
 
 <details>
 <summary>Methods (6)</summary>
 
 **`set_g90_extruder(flag=False)`**
 
-_No docstring._
+Set whether G90/G91 also switch the extruder between absolute and relative.
 
 **`reset()`**
 
-_No docstring._
+Reset position and extrusion of all tools.
 
 **`reset_extruded_length()`**
 
-_No docstring._
+Reset the extruded length of all tools.
 
 **`processGCodeLine(line)`**
 
-_No docstring._
+Update the extrusion from one G-code line.
 
 **`getCurrentTool()`**
 
-_No docstring._
+Return the index of the active tool.
 
 **`getExtrusionAmount()`**
 
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_AdminDatabaseOperations`
-
-#### class `TestExport`
-
-Bases: `_TwoDatabasesTestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_exportReadsTheOtherDatabaseWithoutSwitching()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestFailedExport`
-
-Bases: `_TwoDatabasesTestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_failedExportLeavesTheActiveDatabaseAlone()`**
-
-_No docstring._
-
-**`test_outdatedSchemeIsNamedWithTheSwitchToIt()`**
-
-_No docstring._
-
-**`test_failureOnACurrentSchemeKeepsTheGenericMessage()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOutdatedActiveDatabaseExport`
-
-Bases: `_TwoDatabasesTestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_outdatedSchemeOfTheDatabaseInUsePointsAtTheButtonOnly()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestCsvImport`
-
-Bases: `_TwoDatabasesTestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_importIntoTheOtherDatabaseWithoutSwitching()`**
-
-_No docstring._
-
-**`test_replacingTheOtherDatabaseKeepsTheSelection()`**
-
-_No docstring._
-
-**`test_replacingTheActiveDatabaseResetsTheSelection()`**
-
-_No docstring._
-
-**`test_failedImportStoresNothingAndSaysSo()`**
-
-_No docstring._
-
-**`test_insertSpoolsIsAllOrNothing()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestDelete`
-
-Bases: `_TwoDatabasesTestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_deleteExternalWithoutSwitching()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestDeleteInternalWithExternalActive`
-
-Bases: `_TwoDatabasesTestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_deleteInternalEmptiesTheLocalFileNotTheActiveDatabase()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestCopy`
-
-Bases: `_TwoDatabasesTestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_copyWithoutSwitching()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestRestore`
-
-Bases: `_TwoDatabasesTestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_replaceRestoreWaitsForAnotherConnectionsTransaction()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestCopiesOfTheLocalFile`
-
-Bases: `_TwoDatabasesTestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_backupIsACompleteCopy()`**
-
-_No docstring._
-
-**`test_downloadIsACompleteCopy()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestSchemeUpgradeWithExternalActive`
-
-Bases: `_SchemeUpgradeTestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_localSelectionDoesNotUpgradeTheExternalDatabase()`**
-
-_No docstring._
-
-**`test_metadataNamesTheDatabaseInUseNotTheSelection()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestSchemeUpgradeWithLocalActive`
-
-Bases: `_SchemeUpgradeTestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_externalSelectionDoesNotUpgradeTheLocalDatabase()`**
-
-_No docstring._
-
-**`test_matchingSelectionUpgradesTheDatabaseInUse()`**
-
-_No docstring._
-
-**`test_withoutSelectionTheDatabaseInUseIsUpgraded()`**
-
-_No docstring._
-
-**`test_metadataNamesTheDatabaseInUse()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_AllowedToPrintWithoutMetadata`
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`get(keys)`**
-
-_No docstring._
-
-**`get_boolean(keys)`**
-
-_No docstring._
-
-**`set(keys, value)`**
-
-_No docstring._
-
-**`save()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePrinterProfileManager`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get_current_or_default()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePlugin`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`checkRemainingFilament(forToolIndex=None, shouldWarn=True)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestAllowedToPrintWithoutMetadata`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_toolWithASpoolIsNotReportedAsWithout()`**
-
-_No docstring._
-
-**`test_toolWithoutASpoolIsStillReported()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_Bambu3mfAndOffsets`
-
-Filament usage from Bambu .gcode.3mf files, and the spool temperature offsets.
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get_boolean(path, *args, **kwargs)`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (12)</summary>
-
-**`plugin()`**
-
-_No docstring._
-
-**`three_mf(entries)`**
-
-_No docstring._
-
-**`test_first_plate_by_default(plugin)`**
-
-_No docstring._
-
-**`test_selected_plate_and_tool_numbering(plugin)`**
-
-_No docstring._
-
-**`test_invalid_plate_falls_back_to_the_first(plugin)`**
-
-_No docstring._
-
-**`test_plate_without_index_is_used(plugin)`**
-
-_No docstring._
-
-**`test_files_without_usage_give_nothing(plugin, archive)`**
-
-_No docstring._
-
-**`spool_with_offsets(tool=5, bed=-3, enclosure=2)`**
-
-_No docstring._
-
-**`test_spool_offsets_are_applied(plugin)`**
-
-_No docstring._
-
-**`test_only_enabled_and_known_offsets_are_applied(plugin)`**
-
-_No docstring._
-
-**`test_offsets_are_cleared_for_every_tool(plugin)`**
-
-_No docstring._
-
-**`test_nothing_to_clear_without_enabled_offsets(plugin)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_CSVRoundTrip`
-
-CSV export of spools and the import that reads it back, including its error reports.
-
-#### Functions
-
-<details>
-<summary>Functions (15)</summary>
-
-**`write_csv(path, spools)`**
-
-_No docstring._
-
-**`parse(path, delete=False)`**
-
-_No docstring._
-
-**`test_exported_sample_spool_reads_back(tmp_path)`**
-
-_No docstring._
-
-**`test_header_only_file_imports_nothing(tmp_path)`**
-
-_No docstring._
-
-**`test_date_only_values_and_numbers_are_parsed(tmp_path)`**
-
-_No docstring._
-
-**`test_unknown_files_are_rejected(tmp_path)`**
-
-_No docstring._
-
-**`test_missing_mandatory_column(tmp_path)`**
-
-_No docstring._
-
-**`test_missing_mandatory_value(tmp_path)`**
-
-_No docstring._
-
-**`test_bad_numbers_are_reported_escaped(tmp_path)`**
-
-_No docstring._
-
-**`test_unreadable_file_is_reported(tmp_path)`**
-
-_No docstring._
-
-**`test_uploaded_file_is_removed_after_parsing(tmp_path)`**
-
-_No docstring._
-
-**`test_removing_a_vanished_upload_is_ignored(tmp_path)`**
-
-_No docstring._
-
-**`test_value_formatting(parser)`**
-
-_No docstring._
-
-**`test_date_formatting()`**
-
-_No docstring._
-
-**`test_placeholder_values_are_not_assigned(parser)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_CatalogFilters`
-
-#### class `TestCatalogFilters`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_filterMaterialsOnlyContainsMaterialsInDatabase()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_DatabaseConnectionThreads`
-
-#### class `TestConnectionStatePerThread`
-
-Bases: `_DatabaseManagerTestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`test_otherThreadsCloseDoesNotDisconnectThisThread()`**
-
-_No docstring._
-
-**`test_otherThreadsCallDoesNotRebindTheModels()`**
-
-_No docstring._
-
-**`test_nestedConnectInTheSameThreadKeepsTheConnection()`**
-
-_No docstring._
-
-**`test_leftoverConnectionIsReplacedOnConnect()`**
-
-_No docstring._
-
-**`test_changedSettingsBindANewDatabase()`**
-
-_No docstring._
-
-**`test_settingsChangedInPlaceAreNoticed()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestMetaInformations`
-
-Bases: `_DatabaseManagerTestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_metaInformationsLeaveLiveSettingsAndBindingAlone()`**
-
-_No docstring._
-
-**`test_metaInformationsForTheActiveLocalDatabase()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestUpdatedTimestamp`
-
-Bases: `_DatabaseManagerTestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_saving_a_spool_refreshes_updated()`**
-
-_No docstring._
-
-**`test_a_refused_save_leaves_updated_alone()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestSaveOutcome`
-
-Bases: `_DatabaseManagerTestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_versionConflict()`**
-
-_No docstring._
-
-**`test_deletedSpool()`**
-
-_No docstring._
-
-**`test_noConnectionIsADatabaseError()`**
-
-_No docstring._
-
-**`test_failedWriteIsNotReportedAsSaved()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestErrorMessagePerThread`
-
-Bases: `_DatabaseManagerTestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_otherThreadsConnectDoesNotClearThisThreadsError()`**
-
-_No docstring._
-
-**`test_otherThreadsErrorDoesNotReplaceThisThreadsError()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_DatabaseManager`
-
-#### class `TestLoadSpool`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_existingSpoolIsLoadedById()`**
-
-_No docstring._
-
-**`test_unknownDatabaseIdReturnsNoneWithoutError()`**
-
-_No docstring._
-
-**`test_databaseIdMayBeAString()`**
-
-_No docstring._
-
-**`test_deletedSpoolReturnsNone()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestDatabase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`init_database()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_DumpImportValidation`
-
-#### class `TestDumpImportValidation`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (24)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_splitRealisticDump()`**
-
-_No docstring._
-
-**`test_ignoredStatements()`**
-
-_No docstring._
-
-**`test_parseSimpleInsert()`**
-
-_No docstring._
-
-**`test_parseNullAndNumbers()`**
-
-_No docstring._
-
-**`test_parseEscapedQuotes()`**
-
-_No docstring._
-
-**`test_parseBackslashSequences()`**
-
-_No docstring._
-
-**`test_parseDatetimeAndEmoji()`**
-
-_No docstring._
-
-**`test_injectionPayloadInsideLiteralStaysData()`**
-
-_No docstring._
-
-**`test_parseMetaTableInsert()`**
-
-_No docstring._
-
-**`test_rejectSubquery()`**
-
-_No docstring._
-
-**`test_rejectFunctionCall()`**
-
-_No docstring._
-
-**`test_rejectOnDuplicateKeyTail()`**
-
-_No docstring._
-
-**`test_rejectStackedStatement()`**
-
-_No docstring._
-
-**`test_rejectComments()`**
-
-_No docstring._
-
-**`test_rejectUnknownTable()`**
-
-_No docstring._
-
-**`test_rejectUnknownColumn()`**
-
-_No docstring._
-
-**`test_rejectDuplicateColumn()`**
-
-_No docstring._
-
-**`test_rejectColumnValueCountMismatch()`**
-
-_No docstring._
-
-**`test_rejectMissingLeadingDatabaseId()`**
-
-_No docstring._
-
-**`test_rejectMalformedValues()`**
-
-_No docstring._
-
-**`test_safeIdentifierAccepted()`**
-
-_No docstring._
-
-**`test_unsafeIdentifierRejected()`**
-
-_No docstring._
-
-**`test_unescapeRoundtrip()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_ErrorMessages`
-
-#### class `TestClassifyConnectionError`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (7)</summary>
-
-**`test_access_denied_is_reported_as_credentials()`**
-
-_No docstring._
-
-**`test_unknown_database_is_reported_as_database_name()`**
-
-_No docstring._
-
-**`test_unreachable_server_is_reported_as_host()`**
-
-_No docstring._
-
-**`test_timeout_is_reported_separately()`**
-
-_No docstring._
-
-**`test_unrecognized_error_falls_back_to_generic_message()`**
-
-_No docstring._
-
-**`test_no_connection_detail_survives_classification()`**
-
-_No docstring._
-
-**`test_classification_is_case_insensitive()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestUserFacingError`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_names_the_action_and_points_at_the_log()`**
-
-_No docstring._
-
-**`test_hint_is_appended()`**
-
-_No docstring._
-
-**`test_exception_text_is_never_part_of_the_message()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestClassifyFetchError`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (9)</summary>
-
-**`test_none_stays_none()`**
-
-_No docstring._
-
-**`test_timeout()`**
-
-_No docstring._
-
-**`test_dns_failure()`**
-
-_No docstring._
-
-**`test_connection_refused()`**
-
-_No docstring._
-
-**`test_http_status_is_kept()`**
-
-_No docstring._
-
-**`test_parse_failure()`**
-
-_No docstring._
-
-**`test_size_limit()`**
-
-_No docstring._
-
-**`test_unknown_falls_back_to_error()`**
-
-_No docstring._
-
-**`test_no_url_or_host_survives_classification()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_FilamentDatabaseService`
-
-#### class `FakeResponse`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`raise_for_status()`**
-
-_No docstring._
-
-**`iter_content(chunk_size)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeSession`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get(url, **kwargs)`**
-
-_No docstring._
-
-</details>
-
-#### class `FilamentDatabaseServiceTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (10)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_status_uses_requested_ttl_for_next_refresh()`**
-
-_No docstring._
-
-**`test_retry_on_transient_network_error_then_success()`**
-
-_No docstring._
-
-**`test_build_index_deduplicates_ranges_and_marks_conflicts_ambiguous()`**
-
-_No docstring._
-
-**`test_fetch_writes_cache_and_reuses_it_before_refresh_slot()`**
-
-_No docstring._
-
-**`test_build_index_keeps_unique_document_links_and_discards_conflicts()`**
-
-_No docstring._
-
-**`test_build_index_infers_color_name_and_finish_from_product_name()`**
-
-_No docstring._
-
-**`test_build_index_preserves_up_to_three_structured_colors()`**
-
-_No docstring._
-
-**`test_build_index_identifies_tinted_and_untinted_transparent_products()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_FilamentTagParsers`
-
-#### class `TestBinaryHelpers`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_reads_within_range()`**
-
-_No docstring._
-
-**`test_out_of_range_returns_none_instead_of_raising()`**
-
-_No docstring._
-
-**`test_string_stops_at_null()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestGenericFilament`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_cf_modifier_folds_into_type()`**
-
-_No docstring._
-
-**`test_unknown_material_is_kept_not_rejected()`**
-
-_No docstring._
-
-**`test_rgba_conversion_moves_alpha_to_the_end()`**
-
-_No docstring._
-
-**`test_unique_id_is_stable_and_ignores_argument_types()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestTagTypeMapping`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_octoscale_strings()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestNdefParsing`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_finds_mime_record_after_page_zero_header()`**
-
-_No docstring._
-
-**`test_uri_record_prefix_is_expanded()`**
-
-_No docstring._
-
-**`test_tag_without_capability_container_is_rejected()`**
-
-_No docstring._
-
-**`test_empty_and_garbage_input_do_not_raise()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOpenSpoolParser`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (23)</summary>
-
-**`buildTag(**overrides)`**
-
-_No docstring._
-
-**`test_parses_a_well_formed_tag()`**
-
-_No docstring._
-
-**`test_eight_digit_color_hex_keeps_only_the_first_six_as_rgb()`**
-
-_No docstring._
-
-**`test_eight_digit_color_hex_with_hash_prefix()`**
-
-_No docstring._
-
-**`test_defaults_apply_when_fields_are_absent()`**
-
-_No docstring._
-
-**`test_bed_temperature_from_the_tag_wins_over_the_material_table()`**
-
-_No docstring._
-
-**`test_bed_min_temp_alone_is_used()`**
-
-_No docstring._
-
-**`test_material_table_fills_in_when_the_tag_carries_no_bed_temperature()`**
-
-_No docstring._
-
-**`test_sentinel_bed_temperature_falls_back_to_the_table()`**
-
-_No docstring._
-
-**`test_bed_range_reaches_the_spool_fields()`**
-
-_No docstring._
-
-**`test_one_bed_value_still_fills_both_ends()`**
-
-_No docstring._
-
-**`test_foreign_protocol_is_rejected()`**
-
-_No docstring._
-
-**`test_inverted_temperature_range_is_rejected()`**
-
-_No docstring._
-
-**`test_wrong_tag_type_returns_none_rather_than_raising()`**
-
-_No docstring._
-
-**`test_truncated_tag_does_not_raise()`**
-
-_No docstring._
-
-**`test_additional_color_hexes_are_read()`**
-
-_No docstring._
-
-**`test_single_color_tag_keeps_its_unique_id()`**
-
-_No docstring._
-
-**`test_at_most_four_additional_colors_are_read()`**
-
-_No docstring._
-
-**`test_invalid_additional_entries_are_skipped_not_read_as_white()`**
-
-_No docstring._
-
-**`test_only_the_first_four_entries_count_even_if_invalid()`**
-
-_No docstring._
-
-**`test_additional_color_hexes_that_is_not_a_list_is_ignored()`**
-
-_No docstring._
-
-**`test_additional_color_with_hash_prefix()`**
-
-_No docstring._
-
-**`test_additional_colors_share_the_tags_alpha()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestSpoolEaseParser`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (8)</summary>
-
-**`buildTag(query='M=PLA&B=SpoolEase&CC=FF0000&NN=200&NX=220&WL=750')`**
-
-_No docstring._
-
-**`test_parses_a_well_formed_tag()`**
-
-_No docstring._
-
-**`test_material_alias_is_resolved()`**
-
-_No docstring._
-
-**`test_multi_color_field_is_split()`**
-
-_No docstring._
-
-**`test_rgba_alpha_is_taken_from_an_eight_digit_value()`**
-
-_No docstring._
-
-**`test_missing_required_temperature_is_rejected()`**
-
-_No docstring._
-
-**`test_foreign_host_is_rejected()`**
-
-_No docstring._
-
-**`test_truncated_tag_does_not_raise()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestAnycubicParser`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`test_parses_a_well_formed_tag()`**
-
-_No docstring._
-
-**`test_length_resolves_to_a_spool_weight()`**
-
-_No docstring._
-
-**`test_unknown_length_falls_back_to_one_kilo()`**
-
-_No docstring._
-
-**`test_cf_suffix_folds_into_the_type_name()`**
-
-_No docstring._
-
-**`test_missing_magic_is_rejected()`**
-
-_No docstring._
-
-**`test_truncated_tag_does_not_raise()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestElegooParser`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`test_parses_a_well_formed_tag()`**
-
-_No docstring._
-
-**`test_digit_modifier_folds_into_the_type_name()`**
-
-_No docstring._
-
-**`test_cf_modifier_folds_via_generic_filament()`**
-
-_No docstring._
-
-**`test_unknown_material_pair_is_rejected()`**
-
-_No docstring._
-
-**`test_missing_magic_is_rejected()`**
-
-_No docstring._
-
-**`test_truncated_tag_does_not_raise()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestParsersRejectEachOthersTags`
-
-Bases: `unittest.TestCase`
-
-Every parser must reject every other vendor's tag - that is what makes the
-first-match-wins dispatch safe.
-
-<details>
-<summary>Methods (2)</summary>
-
-**`buildOpenSpoolTag()`**
-
-_No docstring._
-
-**`test_each_tag_is_claimed_by_exactly_one_parser()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestDispatch`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_picks_the_parser_that_recognizes_the_tag()`**
-
-_No docstring._
-
-**`test_unrecognized_tag_reports_which_parsers_were_tried()`**
-
-_No docstring._
-
-**`test_a_raising_parser_does_not_abort_the_dispatch()`**
-
-_No docstring._
-
-**`test_classic_tag_does_not_reach_ultralight_parsers()`**
-
-_No docstring._
-
-**`test_qidi_runs_after_the_keyed_classic_parsers()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestParserRegistry`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`test_every_entry_is_complete()`**
-
-_No docstring._
-
-**`test_lookup_of_unknown_id()`**
-
-_No docstring._
-
-**`test_every_keyed_parser_names_its_key_and_stays_off_without_it()`**
-
-_No docstring._
-
-**`test_keyless_parsers_take_no_constructor_argument()`**
-
-_No docstring._
-
-**`test_no_parser_asks_for_key_b_without_needing_it()`**
-
-_No docstring._
-
-**`test_ultralight_parsers_do_not_request_sectors()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestSnapmakerTagParser`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (14)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_parses_a_valid_tag()`**
-
-_No docstring._
-
-**`test_drying_time_is_hours_not_minutes()`**
-
-_No docstring._
-
-**`test_alpha_is_inverted()`**
-
-_No docstring._
-
-**`test_reads_multiple_colours()`**
-
-_No docstring._
-
-**`test_rejects_blank_and_implausible_tags()`**
-
-_No docstring._
-
-**`test_reads_the_main_types_completed_from_snapmakers_decoder()`**
-
-_No docstring._
-
-**`test_reads_the_sub_types_completed_from_snapmakers_decoder()`**
-
-_No docstring._
-
-**`test_an_unknown_sub_type_only_drops_the_modifier()`**
-
-_No docstring._
-
-**`test_peba_and_tpe_are_recognized_materials()`**
-
-_No docstring._
-
-**`test_every_snapmaker_main_type_is_a_known_base_material()`**
-
-_No docstring._
-
-**`test_rejects_wrong_tag_class()`**
-
-_No docstring._
-
-**`test_derives_sixteen_distinct_per_sector_keys()`**
-
-_No docstring._
-
-**`test_keys_depend_on_the_tag_uid()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestQidiTagParser`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_parses_a_valid_tag()`**
-
-_No docstring._
-
-**`test_rejects_a_blank_tag()`**
-
-_No docstring._
-
-**`test_rejects_implausible_temperatures()`**
-
-_No docstring._
-
-**`test_rejects_truncated_input()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestSnapmakerRealTagFields`
-
-Bases: `unittest.TestCase`
-
-Fields verified against a physical Snapmaker spool.
-
-<details>
-<summary>Methods (5)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_keeps_the_rebadged_producer()`**
-
-_No docstring._
-
-**`test_producer_equal_to_vendor_is_not_duplicated()`**
-
-_No docstring._
-
-**`test_manufacturing_date_becomes_iso()`**
-
-_No docstring._
-
-**`test_missing_date_falls_back_to_the_sentinel()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestTigerTagParser`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (44)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_alpha_below_255_is_transparent()`**
-
-_No docstring._
-
-**`test_alpha_255_is_opaque()`**
-
-_No docstring._
-
-**`test_rainbow_over_three_black_colours_is_spoolmanagers_rainbow()`**
-
-_No docstring._
-
-**`test_rainbow_stands_alone_without_transparency()`**
-
-_No docstring._
-
-**`test_a_rainbow_that_names_its_colours_keeps_them()`**
-
-_No docstring._
-
-**`test_reads_transparent_and_rainbow_frames_written_by_the_firmware()`**
-
-_No docstring._
-
-**`test_reads_colours_two_and_three()`**
-
-_No docstring._
-
-**`test_a_black_second_colour_needs_the_colour_count_aspect()`**
-
-_No docstring._
-
-**`test_rainbow_states_three_colours()`**
-
-_No docstring._
-
-**`test_aspect_two_is_asked_first_like_the_sdk()`**
-
-_No docstring._
-
-**`test_a_single_colour_aspect_two_falls_back_to_aspect_one()`**
-
-_No docstring._
-
-**`test_a_black_third_colour_with_tricolor()`**
-
-_No docstring._
-
-**`test_a_third_colour_alone_makes_the_second_black()`**
-
-_No docstring._
-
-**`test_the_colour_count_may_be_the_first_aspect()`**
-
-_No docstring._
-
-**`test_the_finish_stays_in_the_first_aspect()`**
-
-_No docstring._
-
-**`test_reads_td()`**
-
-_No docstring._
-
-**`test_a_single_colour_keeps_its_product_id()`**
-
-_No docstring._
-
-**`test_reads_a_three_colour_frame_written_by_the_octoscale_firmware()`**
-
-_No docstring._
-
-**`test_reads_the_remaining_amount()`**
-
-_No docstring._
-
-**`test_zero_remaining_is_not_set()`**
-
-_No docstring._
-
-**`test_remaining_above_the_nominal_amount_is_not_taken()`**
-
-_No docstring._
-
-**`test_remaining_uses_the_same_unit_as_the_nominal_amount()`**
-
-_No docstring._
-
-**`test_remaining_without_a_nominal_amount_is_kept()`**
-
-_No docstring._
-
-**`test_reads_the_message_as_display_name()`**
-
-_No docstring._
-
-**`test_empty_message_is_no_display_name()`**
-
-_No docstring._
-
-**`test_a_full_28_byte_message_needs_no_terminator()`**
-
-_No docstring._
-
-**`test_half_a_character_at_the_end_is_dropped()`**
-
-_No docstring._
-
-**`test_invalid_bytes_inside_the_message_are_replaced()`**
-
-_No docstring._
-
-**`test_remaining_and_message_do_not_change_the_product_id()`**
-
-_No docstring._
-
-**`test_reads_a_frame_written_by_the_octoscale_firmware()`**
-
-_No docstring._
-
-**`test_parses_a_valid_tag()`**
-
-_No docstring._
-
-**`test_bed_min_and_max_are_kept_separate_not_collapsed()`**
-
-_No docstring._
-
-**`test_bed_min_equal_to_max_still_reports_both()`**
-
-_No docstring._
-
-**`test_offsets_are_relative_to_user_memory()`**
-
-_No docstring._
-
-**`test_weight_unit_is_honoured()`**
-
-_No docstring._
-
-**`test_length_unit_leaves_the_weight_unset()`**
-
-_No docstring._
-
-**`test_rejects_foreign_and_blank_tags()`**
-
-_No docstring._
-
-**`test_rejects_truncated_and_implausible_input()`**
-
-_No docstring._
-
-**`test_unknown_material_id_degrades_instead_of_failing()`**
-
-_No docstring._
-
-**`test_aspect_comes_back_as_the_spools_finish()`**
-
-_No docstring._
-
-**`test_aspect_and_filament_type_are_not_a_material_characteristic()`**
-
-_No docstring._
-
-**`test_a_type_other_than_filament_stays_visible()`**
-
-_No docstring._
-
-**`test_every_predefined_finish_survives_a_round_trip()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestBambuTagParser`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (7)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_disables_itself_without_a_key()`**
-
-_No docstring._
-
-**`test_parses_a_valid_tag()`**
-
-_No docstring._
-
-**`test_diameter_is_read_as_a_double()`**
-
-_No docstring._
-
-**`test_drying_time_stays_in_hours()`**
-
-_No docstring._
-
-**`test_derives_sixteen_per_sector_keys()`**
-
-_No docstring._
-
-**`test_rejects_implausible_content()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOctoScaleExtendedTagParser`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (19)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_parses_a_valid_v3_tag_with_every_field()`**
-
-_No docstring._
-
-**`test_v1_tag_has_no_v3_fields()`**
-
-_No docstring._
-
-**`test_v2_tag_has_bed_range_but_no_v3_fields()`**
-
-_No docstring._
-
-**`test_crc_mismatch_is_rejected()`**
-
-_No docstring._
-
-**`test_v3_tag_with_only_v2_crc_coverage_is_rejected()`**
-
-_No docstring._
-
-**`test_rejects_a_blank_tag()`**
-
-_No docstring._
-
-**`test_rejects_an_unknown_future_version()`**
-
-_No docstring._
-
-**`test_rejects_truncated_input()`**
-
-_No docstring._
-
-**`test_rejects_wrong_magic()`**
-
-_No docstring._
-
-**`test_sentinels_read_as_none_not_65535()`**
-
-_No docstring._
-
-**`test_minute_of_day_above_1439_reads_as_not_set()`**
-
-_No docstring._
-
-**`test_minute_of_day_zero_is_midnight_not_an_error()`**
-
-_No docstring._
-
-**`test_negative_offset_bytes_are_signed()`**
-
-_No docstring._
-
-**`test_strings_after_empty_slots_are_not_dropped()`**
-
-_No docstring._
-
-**`test_color_all_zero_below_v4_gate_is_ambiguous()`**
-
-_No docstring._
-
-**`test_color_all_zero_at_or_above_v4_gate_is_black()`**
-
-_No docstring._
-
-**`test_buffer2_ignored_without_block36_marker_even_with_plausible_bytes()`**
-
-_No docstring._
-
-**`test_buffer1_ignored_without_flag_bit()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOctoScaleExtendedNtagTagParser`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (9)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_parses_the_real_dump_with_every_verified_field()`**
-
-_No docstring._
-
-**`test_crc_mismatch_over_the_fixed_36_bytes_is_rejected()`**
-
-_No docstring._
-
-**`test_used_length_splits_correctly_across_the_page_boundary()`**
-
-_No docstring._
-
-**`test_all_eight_string_slots_are_read_past_empty_ones()`**
-
-_No docstring._
-
-**`test_page4_byte3_flags_are_ignored_not_read_as_strings_present()`**
-
-_No docstring._
-
-**`test_our_own_tag_is_claimed_before_openspool_despite_leftover_ndef_garbage()`**
-
-_No docstring._
-
-**`test_marker_position_is_scanned_not_hardcoded()`**
-
-_No docstring._
-
-**`test_rejects_a_blank_tag()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOctoScaleExtendedNfcvTagParser`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (7)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_parses_the_written_tag_fields()`**
-
-_No docstring._
-
-**`test_fields_this_carrier_structurally_lacks_are_absent_not_sentinels()`**
-
-_No docstring._
-
-**`test_rejects_an_empty_tag_with_the_real_leftover_ndef_bytes()`**
-
-_No docstring._
-
-**`test_rejects_an_unknown_version()`**
-
-_No docstring._
-
-**`test_rejects_wrong_magic()`**
-
-_No docstring._
-
-**`test_strings_absent_when_flag_bit_clear()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOctoScaleExtendedClassicSectorCoverage`
-
-Bases: `unittest.TestCase`
-
-Two related bugs caught live on hardware (a real Mifare Classic tag):
-
-1. The registered sector list must cover every block the parser reads - an earlier
-   version named [2,3,4,5,6,7,8,9] (confusing *block* numbers 8,9,10,16 with *sector*
-   numbers), which happened to still cover every needed block by luck, but:
-
-2. Sector 0 MUST be requested even though this format writes nothing there. The
-   firmware's /nfcreadstart returns only the requested sectors, concatenated with NO
-   padding for the ones skipped - a sector list starting at 1 (not 0) makes the
-   response begin at block 4, shifting every absolute offset this parser uses by 64
-   bytes. The read itself succeeded (all sectors authenticated, legacy id "110"
-   readable at byte 0 of the *response*), but parseTag() rejected the shifted data on
-   a magic mismatch it never should have hit. The *reported* API error
-   ("authentication failed") was a red herring from Qidi, which runs after this parser
-   in the same dispatch loop and overwrites the shared lastError on its own unrelated
-   rejection - a trap for future debugging of this dispatch, not just this bug.
-
-Every fixture above this class builds a full 1024-byte image with real offsets
-already correct, so none of them could catch either bug - they never simulate what
-the firmware actually sends back for a sector-scoped read.
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_sector_zero_is_registered()`**
-
-_No docstring._
-
-**`test_registered_sectors_cover_every_block_the_parser_reads()`**
-
-_No docstring._
-
-**`test_parses_the_real_sector_scoped_read_response()`**
-
-_No docstring._
-
-**`test_a_sector_list_missing_sector_zero_shifts_offsets_and_is_rejected()`**
-
-_No docstring._
-
-**`test_parses_when_only_the_registered_sectors_are_populated_and_padded()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOctoScaleExtendedCrossCarrier`
-
-Bases: `unittest.TestCase`
-
-Registry-level guarantees that must hold across all three carriers together.
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_classic_runs_before_qidi_but_after_keyed_parsers()`**
-
-_No docstring._
-
-**`test_ntag_extended_runs_before_every_ndef_parser()`**
-
-_No docstring._
-
-**`test_nfcv_registry_entry_requests_no_sectors()`**
-
-_No docstring._
-
-**`test_classic_and_nfcv_share_magic_but_not_position()`**
-
-_No docstring._
-
-**`test_each_carrier_rejects_the_others_fixture()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOctoscaleColorFlagsHelpers`
-
-Bases: `unittest.TestCase`
-
-Direct tests of the shared flags-byte/color-grammar helpers used by all three v4/
-v3/v2 extended parsers, independent of any single carrier's byte layout.
-
-<details>
-<summary>Methods (8)</summary>
-
-**`test_parses_all_flag_bits()`**
-
-_No docstring._
-
-**`test_zero_flags_means_no_color_information()`**
-
-_No docstring._
-
-**`test_none_flags_treated_same_as_zero()`**
-
-_No docstring._
-
-**`test_compose_rainbow_ignores_everything_else()`**
-
-_No docstring._
-
-**`test_compose_transparent_with_three_colors()`**
-
-_No docstring._
-
-**`test_compose_untinted_transparent_with_no_colors()`**
-
-_No docstring._
-
-**`test_compose_opaque_single_color_no_prefix()`**
-
-_No docstring._
-
-**`test_compose_nothing_returns_none()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOctoScaleExtendedClassicMultiColorV4`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (7)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_three_transparent_colors_round_trip()`**
-
-_No docstring._
-
-**`test_two_opaque_colors_round_trip()`**
-
-_No docstring._
-
-**`test_rainbow_flag_produces_rainbow_string_regardless_of_rgb_bytes()`**
-
-_No docstring._
-
-**`test_v3_tag_composes_a_single_color_not_a_guessed_multi_color()`**
-
-_No docstring._
-
-**`test_v4_crc_uses_the_extended_56_byte_coverage()`**
-
-_No docstring._
-
-**`test_unknown_version_six_is_rejected()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOctoScaleExtendedNtagMultiColorV2`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_three_transparent_colors_round_trip()`**
-
-_No docstring._
-
-**`test_string_buffer_starts_at_page_21_on_v2_not_19()`**
-
-_No docstring._
-
-**`test_v1_tag_still_reads_strings_from_page_19()`**
-
-_No docstring._
-
-**`test_unknown_version_four_is_rejected()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOctoScaleExtendedNfcvMultiColorV3`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_primary_color_is_now_read_on_a_plain_v2_tag()`**
-
-_No docstring._
-
-**`test_three_transparent_colors_round_trip_on_v3()`**
-
-_No docstring._
-
-**`test_v2_tag_composes_a_single_color_not_a_guessed_multi_color()`**
-
-_No docstring._
-
-**`test_unknown_version_five_is_rejected()`**
-
-_No docstring._
-
-**`test_version_one_is_rejected_minimum_is_two()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOpenSpoolNfcvParser`
-
-Bases: `unittest.TestCase`
-
-nfcvOpenSpool: same NDEF/JSON format as NTAG OpenSpool, different carrier framing
-(CC at block 0, NDEF at block 1 - see buildNfcvDump). The payload parsing itself is
-shared with OpenSpoolTagParser (inheritance), so these tests only cover what differs:
-carrier acceptance/rejection and that the shared TLV scan finds the NFC-V framing.
-
-<details>
-<summary>Methods (8)</summary>
-
-**`buildTag(**overrides)`**
-
-_No docstring._
-
-**`test_parses_a_well_formed_nfcv_tag()`**
-
-_No docstring._
-
-**`test_wrong_tag_type_returns_none()`**
-
-_No docstring._
-
-**`test_ntag_parser_rejects_nfcv_scan()`**
-
-_No docstring._
-
-**`test_blank_tag_is_rejected()`**
-
-_No docstring._
-
-**`test_registered_under_the_nfcv_tag_class()`**
-
-_No docstring._
-
-**`test_bed_range_is_read()`**
-
-_No docstring._
-
-**`test_additional_color_hexes_are_read()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOpenPrintTagParser`
-
-Bases: `unittest.TestCase`
-
-openPrintTag (NFC-V only): CBOR-in-NDEF, see common/OpenPrintTag.py for the format
-and FilamentTagParsers.OpenPrintTagParser for the read side. Round-trips through the
-real encoder (OpenPrintTagModule.buildTagPayload) rather than hand-built CBOR bytes,
-so these tests exercise the same code path a real write would produce.
-
-<details>
-<summary>Methods (9)</summary>
-
-**`buildTag(spoolModel=None)`**
-
-_No docstring._
-
-**`test_parses_a_well_formed_tag_round_tripped_through_the_real_encoder()`**
-
-_No docstring._
-
-**`test_material_type_enum_round_trips_through_the_index_not_just_free_text()`**
-
-_No docstring._
-
-**`test_unmapped_fields_are_absent_not_guessed()`**
-
-_No docstring._
-
-**`test_wrong_tag_type_returns_none()`**
-
-_No docstring._
-
-**`test_blank_tag_is_rejected()`**
-
-_No docstring._
-
-**`test_octoscale_extended_magic_is_not_misread_as_cbor()`**
-
-_No docstring._
-
-**`test_truncated_tag_does_not_raise()`**
-
-_No docstring._
-
-**`test_registered_under_the_nfcv_tag_class()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOpenPrintTagCBORCodec`
-
-Bases: `unittest.TestCase`
-
-Direct tests of OpenPrintTag.py's decodeCBOR/decodePayload, independent of the
-FilamentTagParsers dispatch - isolates codec bugs from parser/registry bugs.
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_decodes_every_major_type_encodeCBOR_can_produce()`**
-
-_No docstring._
-
-**`test_float32_marker_decodes_to_a_plain_float()`**
-
-_No docstring._
-
-**`test_decode_payload_rejects_out_of_bounds_main_region()`**
-
-_No docstring._
-
-**`test_decode_main_region_skips_unknown_keys()`**
-
-_No docstring._
-
-**`test_drying_time_minutes_round_trips_to_hours()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOctoScaleExtendedClassicDryingV5`
-
-Bases: `unittest.TestCase`
-
-v5 on Mifare Classic: dryingTemperature/dryingTime/td in block 17's free tail.
-
-<details>
-<summary>Methods (8)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_all_three_fields_round_trip()`**
-
-_No docstring._
-
-**`test_drying_time_is_hours_not_minutes()`**
-
-_No docstring._
-
-**`test_sentinels_are_absent_not_zero()`**
-
-_No docstring._
-
-**`test_v4_tag_still_parses_without_the_new_fields()`**
-
-_No docstring._
-
-**`test_truncated_v5_tag_degrades_to_absent()`**
-
-_No docstring._
-
-**`test_v5_crc_coverage_is_unchanged_from_v4()`**
-
-_No docstring._
-
-**`test_td_rounding_covers_the_documented_range()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOctoScaleExtendedNtagDryingV3`
-
-Bases: `unittest.TestCase`
-
-v3 on NTAG: drying/td at pages 21-22, string buffer pushed on to page 23.
-
-<details>
-<summary>Methods (7)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_all_three_fields_round_trip()`**
-
-_No docstring._
-
-**`test_drying_time_is_hours_not_minutes()`**
-
-_No docstring._
-
-**`test_string_buffer_starts_at_page_23_on_v3()`**
-
-_No docstring._
-
-**`test_v2_tag_still_reads_strings_from_page_21()`**
-
-_No docstring._
-
-**`test_short_v3_read_is_rejected_rather_than_parsed_with_a_v2_string_start()`**
-
-_No docstring._
-
-**`test_sentinels_are_absent_not_zero()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOctoScaleExtendedNfcvDryingV4`
-
-Bases: `unittest.TestCase`
-
-v4 on NFC-V: drying/td at blocks 26-27, after the v3 colors.
-
-<details>
-<summary>Methods (7)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_all_three_fields_round_trip()`**
-
-_No docstring._
-
-**`test_drying_time_is_hours_not_minutes()`**
-
-_No docstring._
-
-**`test_strings_are_unaffected_by_the_new_fields()`**
-
-_No docstring._
-
-**`test_v3_tag_still_parses_without_the_new_fields()`**
-
-_No docstring._
-
-**`test_short_read_degrades_to_absent()`**
-
-_No docstring._
-
-**`test_sentinels_are_absent_not_zero()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (8)</summary>
-
-**`buildNtagDump(ndefMessage)`**
-
-A page-0 NTAG image carrying one NDEF message, as the firmware returns it.
-
-**`buildMimeRecord(mimeType, payload)`**
-
-Single short MIME record with MB+ME+SR set.
-
-**`buildUriRecord(prefixCode, rest)`**
-
-Single short well-known URI record.
-
-**`ntagScan()`**
-
-_No docstring._
-
-**`buildNfcvDump(ndefMessage)`**
-
-A block-0 NFC-V image carrying one NDEF message, as the firmware returns it.
-
-Unlike NTAG (UID/lock bytes before a Page-3 CC), NFC-V has no such header: the CC
-sits at block 0 itself and the NDEF TLV starts right at block 1 / byte offset 4 - per
-RED FALCON (octoscale-46), confirmed against pn5180WriteNfcvOpenSpool. MLEN (byte 2)
-is in 8-byte units on this carrier.
-
-**`nfcvScan()`**
-
-_No docstring._
-
-**`buildAnycubicTag(sku='AC-PLA-001', brand='Anycubic', filamentType='PLA+ Silk', argb=(255, 17, 34, 51), minTemp=200, maxTemp=230, bedMaxTemp=60, diameterHundredths=175, lengthM=330)`**
-
-Anycubic's binary layout, built from the offsets the parser reads.
-
-**`buildElegooTag(materialId=0, modifierId=3, rgba=(17, 34, 51, 255), minTemp=190, maxTemp=220, diameterHundredths=175, weightGrams=1000)`**
-
-Elegoo's binary layout, which lives at a fixed 0x40 offset into the page image.
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_FilamentTagToSpool`
-
-#### class `FakeResponse`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`json()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeOctoScale`
-
-Stands in for SpoolManagerAPI._callOctoScale - records calls, replays answers.
-
-#### class `TestFieldMapping`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (19)</summary>
-
-**`test_maps_the_straightforward_fields()`**
-
-_No docstring._
-
-**`test_color_drops_alpha()`**
-
-_No docstring._
-
-**`test_multi_color_joins_and_caps_at_three()`**
-
-_No docstring._
-
-**`test_colour_flags_map_to_spoolmanagers_grammar()`**
-
-_No docstring._
-
-**`test_color_name_is_never_set()`**
-
-_No docstring._
-
-**`test_remaining_weight_is_never_derived_from_the_nominal_amount()`**
-
-_No docstring._
-
-**`test_a_remaining_amount_on_the_tag_goes_in_through_used_weight()`**
-
-_No docstring._
-
-**`test_a_full_spool_maps_to_zero_used()`**
-
-_No docstring._
-
-**`test_a_remaining_amount_without_a_usable_total_is_dropped()`**
-
-_No docstring._
-
-**`test_display_name_is_mapped_when_the_tag_has_one()`**
-
-_No docstring._
-
-**`test_temperature_prefers_max_then_min()`**
-
-_No docstring._
-
-**`test_zero_temperatures_are_dropped_not_stored()`**
-
-_No docstring._
-
-**`test_bed_temperature_mirrors_into_the_range()`**
-
-_No docstring._
-
-**`test_bed_range_is_preserved_when_the_tag_carries_one()`**
-
-_No docstring._
-
-**`test_drying_values_map_to_the_v12_fields()`**
-
-_No docstring._
-
-**`test_modifiers_go_to_material_characteristic_not_material()`**
-
-_No docstring._
-
-**`test_absent_values_produce_absent_keys()`**
-
-_No docstring._
-
-**`test_none_filament_maps_to_empty()`**
-
-_No docstring._
-
-**`test_diagnostics_keep_the_unique_id_out_of_the_spool_fields()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestOctoScaleTagReader`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (12)</summary>
-
-**`buildReader(answers)`**
-
-_No docstring._
-
-**`test_successful_read_returns_the_bytes()`**
-
-_No docstring._
-
-**`test_byte_count_mismatch_is_refused()`**
-
-_No docstring._
-
-**`test_non_zero_start_page_is_refused()`**
-
-_No docstring._
-
-**`test_authentication_failure_is_not_retryable()`**
-
-_No docstring._
-
-**`test_tag_removed_is_retryable()`**
-
-_No docstring._
-
-**`test_busy_device_is_retryable()`**
-
-_No docstring._
-
-**`test_key_b_and_sectors_are_only_sent_when_given()`**
-
-_No docstring._
-
-**`test_sector_mask_is_forwarded()`**
-
-_No docstring._
-
-**`test_timeout_reports_retryable()`**
-
-_No docstring._
-
-**`test_probe_maps_the_tag_type()`**
-
-_No docstring._
-
-**`test_probe_without_a_tag_returns_none()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (1)</summary>
-
-**`filament(**overrides)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_FirstStart`
-
-Tests that the first start with a new local database logs no error.
-
-A new SQLite file has no tables yet, so reading the scheme version fails with
-"no such table"; that is the expected way to find out the tables must be created and
-belongs in an info line, not in an ERROR with a traceback.
-
-#### class `TestFirstStart`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_new_database_is_created_without_error()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_InventoryReport`
-
-The inventory report of the spools tab: shared rows and the CSV, XLSX and PDF
-output.
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`global_get(path, *args, **kwargs)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeReportPlugin`
-
-#### Functions
-
-<details>
-<summary>Functions (16)</summary>
-
-**`spool(material='PLA', colorName='Red', vendor='Acme', used=250.0, total=1000.0, note=None)`**
-
-_No docstring._
-
-**`database_settings(useExternal, host='db.example', name='spools')`**
-
-_No docstring._
-
-**`test_rows_without_notes()`**
-
-_No docstring._
-
-**`test_notes_column_appears_once_any_spool_has_notes()`**
-
-_No docstring._
-
-**`test_no_spools()`**
-
-_No docstring._
-
-**`test_context_for_the_internal_database()`**
-
-_No docstring._
-
-**`test_context_for_an_external_database()`**
-
-_No docstring._
-
-**`test_loopback_host_is_replaced_by_the_lan_address()`**
-
-_No docstring._
-
-**`test_loopback_host_stays_when_there_is_no_network()`**
-
-_No docstring._
-
-**`test_csv_report()`**
-
-_No docstring._
-
-**`test_xlsx_report()`**
-
-_No docstring._
-
-**`test_pdf_report(note)`**
-
-_No docstring._
-
-**`report_plugin()`**
-
-_No docstring._
-
-**`test_report_route(report_plugin, report_format, mimetype, extension, magic)`**
-
-_No docstring._
-
-**`test_report_route_lists_every_filtered_spool(report_plugin)`**
-
-_No docstring._
-
-**`test_report_route_rejects_other_formats(report_plugin)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_JobUsageAcrossPauses`
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get(keys)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeEventBus`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`fire(eventName, payload=None)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeOdometer`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`extrude(toolIndex, length)`**
-
-_No docstring._
-
-**`getExtrusionAmount()`**
-
-_No docstring._
-
-**`reset_extruded_length()`**
-
-_No docstring._
-
-**`reset()`**
-
-_No docstring._
-
-</details>
-
-#### class `NotOnMoonraker`
-
-#### class `FakePlugin`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`loadSelectedSpools()`**
-
-_No docstring._
-
-**`events(eventName)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestReportCoversTheWholeJob`
-
-Bases: `_JobTestCase`
-
-<details>
-<summary>Methods (7)</summary>
-
-**`test_pauseThenEndReportsBothParts()`**
-
-_No docstring._
-
-**`test_failedEndAfterPauseReportsWhatThePauseBooked()`**
-
-_No docstring._
-
-**`test_everyPauseIsCounted()`**
-
-_No docstring._
-
-**`test_perToolEventsStillCarryEachPartAheadOfTheReport()`**
-
-_No docstring._
-
-**`test_newJobStartsFromZero()`**
-
-_No docstring._
-
-**`test_repeatedEndEventKeepsTheJobTotal()`**
-
-_No docstring._
-
-**`test_reportCanBeSerialized()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestSpoolChangeDuringTheJob`
-
-Bases: `_JobTestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_bothSpoolsAreListedAndSummed()`**
-
-_No docstring._
-
-**`test_spoolUsedAgainLaterIsListedOnceAndIsTheIdentity()`**
-
-_No docstring._
-
-**`test_weightIsUnknownWhenOneSpoolHasNoDensity()`**
-
-_No docstring._
-
-**`test_spoolInsertedAfterTheLastBookingIsNotCredited()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestToolsInTheReport`
-
-Bases: `_JobTestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_spoolsAreListedForASingleSpoolToo()`**
-
-_No docstring._
-
-**`test_toolWithoutSpoolAtTheEndStillReportsWhatItBooked()`**
-
-_No docstring._
-
-**`test_eachToolIndexOnceAndInPlace()`**
-
-_No docstring._
-
-**`test_idleToolKeepsItsSpoolWithZeroUsage()`**
-
-_No docstring._
-
-**`test_zeroBookingsDoNotMakeTheSourceMixed()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_LegacyMigration`
-
-#### class `FakeSettings`
-
-Stand-in for OctoPrint's settings: a data base folder plus the global plugin settings
-tree, which is where the legacy namespace lives.
-
-<details>
-<summary>Methods (7)</summary>
-
-**`getBaseFolder(name)`**
-
-_No docstring._
-
-**`global_get(path)`**
-
-_No docstring._
-
-**`get(keys)`**
-
-_No docstring._
-
-**`get_boolean(keys)`**
-
-_No docstring._
-
-**`set_boolean(keys, value)`**
-
-_No docstring._
-
-**`set(keys, value)`**
-
-_No docstring._
-
-**`save()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeDatabaseManager`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`isSchemeUpgradeNeeded()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePlugin`
-
-Binds the real migration methods onto a lightweight stand-in - driving the full
-SpoolmanagerPlugin would need OctoPrint's plugin loader.
-
-<details>
-<summary>Methods (2)</summary>
-
-**`get_plugin_data_folder()`**
-
-_No docstring._
-
-**`get_settings_defaults()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestLegacyMigration`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (34)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_noLegacyInstallIsNotAvailable()`**
-
-_No docstring._
-
-**`test_legacyFolderWithOnlyCachesIsNotAvailable()`**
-
-_No docstring._
-
-**`test_legacyDatabaseMakesMigrationAvailable()`**
-
-_No docstring._
-
-**`test_legacySettingsAloneMakeMigrationAvailable()`**
-
-_No docstring._
-
-**`test_migrationCopiesAndKeepsTheOriginal()`**
-
-_No docstring._
-
-**`test_migrationAdoptsSettings()`**
-
-_No docstring._
-
-**`test_nothingToMigrateReportsFailure()`**
-
-_No docstring._
-
-**`test_populatedDatabaseCausesConflictAndChangesNothing()`**
-
-_No docstring._
-
-**`test_emptyDatabaseIsNotTreatedAsConflict()`**
-
-_No docstring._
-
-**`test_overwriteReplacesPopulatedDatabase()`**
-
-_No docstring._
-
-**`test_settingsOnlyMigrationIgnoresExistingDatabase()`**
-
-_No docstring._
-
-**`test_schemeUpgradeNeededIsReported()`**
-
-_No docstring._
-
-**`test_previewCountsSpoolsAndTemplatesSeparately()`**
-
-_No docstring._
-
-**`test_previewOfUnreadableFileReportsNotReadable()`**
-
-_No docstring._
-
-**`test_fileEntriesPreselectOnlyTheDatabase()`**
-
-_No docstring._
-
-**`test_fileNamesRestrictWhatIsCopied()`**
-
-_No docstring._
-
-**`test_fileNamesNoneCopiesEverything()`**
-
-_No docstring._
-
-**`test_includeSettingsFalseLeavesSettingsAlone()`**
-
-_No docstring._
-
-**`test_comparisonFallsBackToDefaultWhenNothingStored()`**
-
-_No docstring._
-
-**`test_comparisonMarksEqualValuesAsUnchanged()`**
-
-_No docstring._
-
-**`test_comparisonExcludesNonMigratableKeys()`**
-
-_No docstring._
-
-**`test_applyWritesOnlyTheNamedKeys()`**
-
-_No docstring._
-
-**`test_comparisonIncludesKeysTheLegacyPluginNeverStored()`**
-
-_No docstring._
-
-**`test_comparisonSkipsKeysNeitherSideHasAValueFor()`**
-
-_No docstring._
-
-**`test_applyWorksForAKeyTheLegacyPluginNeverStored()`**
-
-_No docstring._
-
-**`test_undoRestoresReplacedFileAndSettings()`**
-
-_No docstring._
-
-**`test_undoRemovesSettingsThatHadNoValueBefore()`**
-
-_No docstring._
-
-**`test_theTwoUndosAreIndependent()`**
-
-_No docstring._
-
-**`test_bannerRetiresAfterMigrationAndReturnsAfterUndo()`**
-
-_No docstring._
-
-**`test_dismissedHintStaysDismissed()`**
-
-_No docstring._
-
-**`test_undoWithoutRecordFailsCleanly()`**
-
-_No docstring._
-
-**`test_undoCannotRunTwice()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_LoadSpoolsByQueryValidation`
-
-#### class `FakePlugin`
-
-#### class `TestLoadSpoolsByQueryValidation`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (10)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_requestWithoutTableParametersIsRejected()`**
-
-_No docstring._
-
-**`test_sameRequestFailsInsideTheDatabaseLayer()`**
-
-_No docstring._
-
-**`test_emptyRequestNamesEveryMissingParameter()`**
-
-_No docstring._
-
-**`test_pagingMustBeANonNegativeInteger()`**
-
-_No docstring._
-
-**`test_materialFilterNeedsTheOtherFilters()`**
-
-_No docstring._
-
-**`test_sidebarQueryLoadsSpools()`**
-
-_No docstring._
-
-**`test_tableQueryLoadsSpools()`**
-
-_No docstring._
-
-**`test_pageSizeAllNeedsNoPaging()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_MoonrakerFilamentMetaData`
-
-#### class `FakeU1RfidManager`
-
-#### class `FakeFileManager`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`get_metadata(origin, path)`**
-
-_No docstring._
-
-**`path_on_disk(origin, path)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePlugin`
-
-Binds the real metadata resolution onto a stand-in - the full plugin needs OctoPrint's
-loader to inject _printer/_file_manager.
-
-#### class `TestMoonrakerFilamentMetaData`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (12)</summary>
-
-**`test_perToolUsageIsReadFromMoonraker()`**
-
-_No docstring._
-
-**`test_moonrakerWinsOverConnectorToolZeroMetadata()`**
-
-_No docstring._
-
-**`test_unusedToolsAreAbsentNotZero()`**
-
-_No docstring._
-
-**`test_multiToolJobKeepsEveryUsedTool()`**
-
-_No docstring._
-
-**`test_nonMoonrakerPrinterFallsBackToConnectorMetadata()`**
-
-_No docstring._
-
-**`test_localJobDoesNotQueryMoonraker()`**
-
-_No docstring._
-
-**`test_missingBreakdownFallsBackToConnectorMetadata()`**
-
-_No docstring._
-
-**`test_unreachableMoonrakerFallsBackToConnectorMetadata()`**
-
-_No docstring._
-
-**`test_scalarDiameterIsAccepted()`**
-
-_No docstring._
-
-**`test_lengthSurvivesUnusableDiameter()`**
-
-_No docstring._
-
-**`test_pathIsUrlEncoded()`**
-
-_No docstring._
-
-**`test_resliceInvalidatesCachedResult()`**
-
-_No docstring._
-
-</details>
-
-#### class `PerLocationFileManager`
-
-Bases: `FakeFileManager`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get_metadata(origin, path)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestPrinterFileWithoutAnalysis`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_noAnalysisYieldsNoUsage()`**
-
-_No docstring._
-
-**`test_laterCandidateWithAnalysisIsStillFound()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeUploadAnalysis`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`filamentFor(path)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestPrinterFileAnalysedOnUpload`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_usageCountedOnUploadIsUsed()`**
-
-_No docstring._
-
-**`test_localFilesDoNotAskTheUploadAnalysis()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_MoonrakerPrintUsage`
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get(keys)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeEventBus`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`fire(eventName, payload=None)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeOdometer`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`getExtrusionAmount()`**
-
-_No docstring._
-
-**`reset_extruded_length()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeMoonraker`
-
-#### class `FakePlugin`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`loadSelectedSpools()`**
-
-_No docstring._
-
-**`events(eventName)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestBookingWhatKlipperCounted`
-
-Bases: `_BookingTestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`test_canceledJobBooksWhatKlipperExtruded()`**
-
-_No docstring._
-
-**`test_failedJobBooksWhatKlipperExtruded()`**
-
-_No docstring._
-
-**`test_successfulJobBooksTheCountRatherThanTheSlicedPlan()`**
-
-_No docstring._
-
-**`test_jobOnSeveralToolsIsSplitBySlicedShares()`**
-
-_No docstring._
-
-**`test_jobClearedBeforeItsEndIsTakenFromItsStart()`**
-
-_No docstring._
-
-**`test_repeatedEndEventBooksTheCountOnce()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestWhenKlipperCountIsNotUsed`
-
-Bases: `_BookingTestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`test_countOfAnotherJobIsIgnored()`**
-
-_No docstring._
-
-**`test_countThatIsNotFinalIsIgnored()`**
-
-_No docstring._
-
-**`test_unreachableMoonrakerLeavesTheSlicedFallback()`**
-
-_No docstring._
-
-**`test_errorWhileReadingTheCountLeavesTheSlicedFallback()`**
-
-_No docstring._
-
-**`test_jobTheOdometerCountedKeepsTheOdometer()`**
-
-_No docstring._
-
-**`test_pauseAndMidPrintSpoolChangeDoNotAskMoonraker()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestLocalJobOnMoonraker`
-
-Bases: `_BookingTestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_successfulLocalJobBooksWhatKlipperCounted()`**
-
-_No docstring._
-
-**`test_canceledLocalJobBooksWhatKlipperExtruded()`**
-
-_No docstring._
-
-**`test_printerFileOfTheSameNameIsNotThisJob()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestToolWithoutSpool`
-
-Bases: `_BookingTestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`test_toolsTheJobDoesNotUseDoNotWarn()`**
-
-_No docstring._
-
-**`test_toolKlipperCountedForWarnsWithTheCount()`**
-
-_No docstring._
-
-**`test_toolTheJobIsSlicedForWarnsWithoutKlipper()`**
-
-_No docstring._
-
-**`test_extrudedFilamentWarnsWithTheOdometerValue()`**
-
-_No docstring._
-
-**`test_midPrintCommitWarnsOnlyForWhatWasExtruded()`**
-
-_No docstring._
-
-**`test_jobMetadataIsNotReadWhenEveryToolHasASpool()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestJobUsageReport`
-
-Bases: `_BookingTestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_reportCarriesTheSnapshotAndTheJob()`**
-
-_No docstring._
-
-**`test_reportIsSentAlsoWhenNothingWasBooked()`**
-
-_No docstring._
-
-**`test_reportIsACopy()`**
-
-_No docstring._
-
-**`test_noReportForPauseOrMidPrintSpoolChange()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestJobFilamentUsageApi`
-
-Bases: `_BookingTestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_usageByPhysicalToolsWithoutUnusedTools()`**
-
-_No docstring._
-
-**`test_usageForAnExplicitFile()`**
-
-_No docstring._
-
-**`test_resultIsACopy()`**
-
-_No docstring._
-
-**`test_noneWithoutJobOrMetadata()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_MqttManager`
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`get(keys)`**
-
-_No docstring._
-
-**`get_boolean(keys)`**
-
-_No docstring._
-
-**`set(keys, value)`**
-
-_No docstring._
-
-**`save()`**
-
-_No docstring._
-
-**`global_get(path)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeProfiles`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get_current_or_default()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeSpool`
-
-#### class `FakePlugin`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`loadSelectedSpools()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (21)</summary>
-
-**`clock()`**
-
-_No docstring._
-
-**`mqtt()`**
-
-_No docstring._
-
-**`make(mqtt, clock, tools=1, **settings)`**
-
-_No docstring._
-
-**`settle(manager, clock)`**
-
-_No docstring._
-
-**`states(mqtt, topic)`**
-
-_No docstring._
-
-**`test_topics_and_unique_ids_are_unchanged(mqtt, clock)`**
-
-_No docstring._
-
-**`test_without_the_instance_name_the_topics_stay_on_the_base(mqtt, clock)`**
-
-_No docstring._
-
-**`test_the_instance_name_is_stored_on_the_first_start(mqtt, clock, monkeypatch)`**
-
-_No docstring._
-
-**`test_fewer_tools_remove_their_entities(mqtt, clock)`**
-
-_No docstring._
-
-**`test_nothing_is_published_while_mqtt_is_off(mqtt, clock)`**
-
-_No docstring._
-
-**`test_a_selection_is_published_at_once(mqtt, clock)`**
-
-_No docstring._
-
-**`test_an_unchanged_state_is_not_sent_again(mqtt, clock)`**
-
-_No docstring._
-
-**`test_the_minimum_interval_sends_only_the_latest_value(mqtt, clock)`**
-
-_No docstring._
-
-**`test_a_state_the_broker_missed_goes_out_later(mqtt, clock)`**
-
-_No docstring._
-
-**`test_qos_and_retain_follow_the_settings(mqtt, clock)`**
-
-_No docstring._
-
-**`test_a_home_assistant_restart_republishes_the_states(mqtt, clock)`**
-
-_No docstring._
-
-**`test_a_new_instance_name_moves_the_topics(mqtt, clock)`**
-
-_No docstring._
-
-**`test_shutdown_marks_the_instance_offline(mqtt, clock)`**
-
-_No docstring._
-
-**`test_the_plugin_shuts_down_before_octoprint_mqtt()`**
-
-_No docstring._
-
-**`test_mqtt_settings_defaults()`**
-
-_No docstring._
-
-**`test_the_settings_template_includes_the_shared_tab()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_NoteSanitizer`
-
-#### class `TestSanitizeNoteHtml`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (9)</summary>
-
-**`test_the_editor_markup_is_kept()`**
-
-_No docstring._
-
-**`test_scripts_handlers_and_other_tags_go()`**
-
-_No docstring._
-
-**`test_unsafe_links_become_text()`**
-
-_No docstring._
-
-**`test_links_get_a_scheme_and_open_in_a_new_tab()`**
-
-_No docstring._
-
-**`test_only_editor_classes_colours_and_list_kinds_stay()`**
-
-_No docstring._
-
-**`test_attribute_breakouts_are_text()`**
-
-_No docstring._
-
-**`test_no_break_spaces_become_spaces()`**
-
-_No docstring._
-
-**`test_empty_values()`**
-
-_No docstring._
-
-**`test_normalize_link_url()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestNoteHtmlOnTheWay`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_saving_cleans_the_note()`**
-
-_No docstring._
-
-**`test_a_stored_note_is_cleaned_for_the_browser()`**
-
-_No docstring._
-
-**`test_a_spool_without_note_html_keeps_none()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_NumericFieldValidation`
-
-#### class `TestIntRangeValidation`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (8)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_value_inside_the_range_is_accepted()`**
-
-_No docstring._
-
-**`test_value_exactly_at_the_maximum_is_accepted()`**
-
-_No docstring._
-
-**`test_value_above_the_maximum_is_reported()`**
-
-_No docstring._
-
-**`test_the_minutes_bug_value_is_rejected()`**
-
-_No docstring._
-
-**`test_without_a_maximum_nothing_is_capped()`**
-
-_No docstring._
-
-**`test_both_bounds_can_fail_independently()`**
-
-_No docstring._
-
-**`test_a_non_numeric_value_still_fails_as_before()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestFloatRangeValidation`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_td_inside_its_defined_range_is_accepted()`**
-
-_No docstring._
-
-**`test_td_above_its_defined_range_is_reported()`**
-
-_No docstring._
-
-**`test_without_a_maximum_nothing_is_capped()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_OctoScaleFirmware`
-
-#### class `TestParseVersionBody`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (8)</summary>
-
-**`test_real_device_body()`**
-
-_No docstring._
-
-**`test_release_body_without_suffix()`**
-
-_No docstring._
-
-**`test_bare_version_without_prefix()`**
-
-_No docstring._
-
-**`test_surrounding_whitespace_and_newlines()`**
-
-_No docstring._
-
-**`test_empty_body_is_an_error()`**
-
-_No docstring._
-
-**`test_none_body_is_an_error()`**
-
-_No docstring._
-
-**`test_unreadable_body_is_an_error()`**
-
-_No docstring._
-
-**`test_error_message_is_truncated()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestCompareToMinimum`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (14)</summary>
-
-**`test_exact_minimum_is_ok()`**
-
-_No docstring._
-
-**`test_minimum_with_dev_suffix_is_ok()`**
-
-_No docstring._
-
-**`test_minimum_with_rc_suffix_is_ok()`**
-
-_No docstring._
-
-**`test_newer_patch_is_ok()`**
-
-_No docstring._
-
-**`test_newer_minor_is_ok()`**
-
-_No docstring._
-
-**`test_newer_major_is_ok()`**
-
-_No docstring._
-
-**`test_double_digit_patch_compares_numerically()`**
-
-_No docstring._
-
-**`test_one_step_below_minimum_is_too_old()`**
-
-_No docstring._
-
-**`test_one_step_below_minimum_with_suffix_is_too_old()`**
-
-_No docstring._
-
-**`test_historic_release_is_too_old()`**
-
-_No docstring._
-
-**`test_much_older_is_too_old()`**
-
-_No docstring._
-
-**`test_unparseable_version_is_unknown_not_too_old()`**
-
-_No docstring._
-
-**`test_compare_tolerates_none()`**
-
-_No docstring._
-
-**`test_compare_tolerates_a_version_without_numbers()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestEvaluateVersionBody`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_ok_carries_no_message()`**
-
-_No docstring._
-
-**`test_too_old_names_both_versions()`**
-
-_No docstring._
-
-**`test_unknown_has_no_version_but_keeps_required()`**
-
-_No docstring._
-
-**`test_unreachable_matches_the_parsed_shape()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestHostileInput`
-
-Bases: `unittest.TestCase`
-
-The body comes off the network, so a malformed one must stay cheap and harmless.
-
-CodeQL alert 44: the original pattern used search(), which retries at every position.
-A body of N digits with no match cost O(N^2) - 20k digits measured at 1.8s, 60k at
-15.8s, blocking an OctoPrint request thread the whole time.
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_long_digit_run_is_fast()`**
-
-_No docstring._
-
-**`test_long_suffix_is_fast()`**
-
-_No docstring._
-
-**`test_oversized_body_is_truncated_before_matching()`**
-
-_No docstring._
-
-**`test_error_message_never_echoes_the_whole_body()`**
-
-_No docstring._
-
-**`test_absurd_version_numbers_do_not_crash()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestFormatVersion`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_minimum_display_matches_the_constant()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestMinimumIsTheReleasedRequirement`
-
-Bases: `unittest.TestCase`
-
-The one deliberately literal assertion about the minimum in this file.
-
-Everything else derives the boundary from MINIMUM_FIRMWARE, which keeps a bump to the
-one-line change OctoScaleFirmware.py promises - but it also means a bump in either
-direction, including an accidental revert, passes the rest of the suite unnoticed.
-The required firmware is a documented product requirement (README, release notes), so
-changing it is a decision that has to be made twice: here and in the constant.
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_minimum_is_0_0_6()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_OctoScaleFirmwareCache`
-
-#### class `FakeOctoScaleHost`
-
-Stands in for the plugin: same cache methods, a scripted _callOctoScale.
-
-<details>
-<summary>Methods (2)</summary>
-
-**`invalidateOctoScaleFirmwareCache()`**
-
-_No docstring._
-
-**`getOctoScaleFirmwareVerdict(baseUrl, forceRecheck=False)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestFakeMatchesProduction`
-
-Bases: `unittest.TestCase`
-
-The methods above are copies, so they can silently drift from the real ones.
-
-This compares them against the source of SpoolManagerAPI.py textually - crude, but it
-is the only thing standing between "these tests pass" and "these tests still describe
-the shipped code". If it fails, the copies above need updating, not deleting.
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_copied_methods_still_exist_in_the_api()`**
-
-_No docstring._
-
-**`test_transport_errors_are_not_echoed_to_the_client()`**
-
-CodeQL alerts 45/46: str(e) from requests carried the urllib3 chain - host,
-port, OS error - into JSON the browser renders. The detail belongs in the log.
-
-Checked against the source rather than by calling it, because the leak was in a
-branch that only a dead socket reaches. If this fails, look at whether a new
-`"... " + str(e)` was handed to a caller that returns it, not at this test.
-
-**`test_reprobe_condition_still_matches()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestVerdictCaching`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (10)</summary>
-
-**`test_first_call_probes()`**
-
-_No docstring._
-
-**`test_ok_verdict_is_reused()`**
-
-_No docstring._
-
-**`test_too_old_verdict_is_reused()`**
-
-_No docstring._
-
-**`test_unknown_verdict_is_reprobed()`**
-
-_No docstring._
-
-**`test_unreachable_never_reports_too_old()`**
-
-_No docstring._
-
-**`test_verdict_is_not_reused_for_a_different_address()`**
-
-_No docstring._
-
-**`test_force_recheck_probes_again()`**
-
-_No docstring._
-
-**`test_invalidate_forces_a_fresh_probe()`**
-
-_No docstring._
-
-**`test_cache_entry_records_the_address()`**
-
-_No docstring._
-
-**`test_cache_is_per_instance()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_OctoScaleUrl`
-
-#### class `TestNormalizeOctoScaleUrl`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (12)</summary>
-
-**`test_bare_ip_gets_http_scheme()`**
-
-_No docstring._
-
-**`test_hostname_gets_http_scheme()`**
-
-_No docstring._
-
-**`test_existing_http_scheme_is_kept()`**
-
-_No docstring._
-
-**`test_https_scheme_is_kept()`**
-
-_No docstring._
-
-**`test_trailing_slash_is_removed()`**
-
-_No docstring._
-
-**`test_multiple_trailing_slashes_are_removed()`**
-
-_No docstring._
-
-**`test_surrounding_whitespace_is_stripped()`**
-
-_No docstring._
-
-**`test_port_is_kept()`**
-
-_No docstring._
-
-**`test_none_stays_none()`**
-
-_No docstring._
-
-**`test_empty_string_becomes_none()`**
-
-_No docstring._
-
-**`test_whitespace_only_becomes_none()`**
-
-_No docstring._
-
-**`test_slash_only_becomes_none()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_OpenPrintTag`
-
-#### class `SpoolStub`
-
-#### class `TestCBOREncoder`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (13)</summary>
-
-**`test_small_unsigned_integers()`**
-
-_No docstring._
-
-**`test_larger_unsigned_integers()`**
-
-_No docstring._
-
-**`test_negative_integers()`**
-
-_No docstring._
-
-**`test_floats_use_double_precision_by_default()`**
-
-_No docstring._
-
-**`test_float32_wrapper_encodes_binary32()`**
-
-_No docstring._
-
-**`test_simple_values()`**
-
-_No docstring._
-
-**`test_text_strings()`**
-
-_No docstring._
-
-**`test_text_strings_are_utf8()`**
-
-_No docstring._
-
-**`test_byte_strings()`**
-
-_No docstring._
-
-**`test_arrays()`**
-
-_No docstring._
-
-**`test_maps_with_integer_keys()`**
-
-_No docstring._
-
-**`test_map_key_order_is_deterministic()`**
-
-_No docstring._
-
-**`test_unsupported_type_raises()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestNDEFMessage`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_short_record_header()`**
-
-_No docstring._
-
-**`test_long_record_uses_four_byte_length()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestColorEncoding`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_hash_prefixed_hex()`**
-
-_No docstring._
-
-**`test_hex_without_hash()`**
-
-_No docstring._
-
-**`test_shorthand_hex_is_expanded()`**
-
-_No docstring._
-
-**`test_alpha_is_discarded()`**
-
-_No docstring._
-
-**`test_unparsable_or_missing_color_is_none()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestMaterialTypeIndex`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_known_abbreviations()`**
-
-_No docstring._
-
-**`test_no_fuzzy_matching()`**
-
-_No docstring._
-
-**`test_empty_or_missing()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestUtf8Truncation`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_short_value_is_untouched()`**
-
-_No docstring._
-
-**`test_truncates_on_a_codepoint_boundary()`**
-
-_No docstring._
-
-**`test_none_passes_through()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestSpoolMapping`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`test_maps_only_the_main_section()`**
-
-_No docstring._
-
-**`test_full_spool_produces_the_expected_key_set()`**
-
-_No docstring._
-
-**`test_material_type_omitted_on_no_match()`**
-
-_No docstring._
-
-**`test_color_omitted_when_unset()`**
-
-_No docstring._
-
-**`test_temperature_range_falls_back_to_target()`**
-
-_No docstring._
-
-**`test_explicit_temperature_range_is_kept()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestDryingAndTransmissionDistance`
-
-Bases: `unittest.TestCase`
-
-Spec keys 57/58/27, added with database scheme V12.
-
-<details>
-<summary>Methods (7)</summary>
-
-**`test_absent_values_are_not_written()`**
-
-_No docstring._
-
-**`test_drying_time_is_converted_from_hours_to_minutes()`**
-
-_No docstring._
-
-**`test_drying_temperature_is_written_as_is()`**
-
-_No docstring._
-
-**`test_transmission_distance_keeps_its_fraction()`**
-
-_No docstring._
-
-**`test_zero_drying_time_stays_zero_rather_than_vanishing()`**
-
-_No docstring._
-
-**`test_all_three_keys_are_registered()`**
-
-_No docstring._
-
-**`test_they_are_no_longer_listed_as_unmapped()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestUnmappedFields`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_unresolved_field_names_is_empty_for_a_normal_spool()`**
-
-_No docstring._
-
-**`test_dropped_field_names_lists_values_with_no_spec_key()`**
-
-_No docstring._
-
-**`test_dropped_field_names_empty_when_none_are_set()`**
-
-_No docstring._
-
-**`test_truncated_field_names()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestEncoding`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`test_encoding_succeeds_for_a_full_spool()`**
-
-_No docstring._
-
-**`test_region_layout_is_meta_main_aux()`**
-
-_No docstring._
-
-**`test_section_size_limit_is_enforced()`**
-
-_No docstring._
-
-**`test_unknown_section_raises()`**
-
-_No docstring._
-
-**`test_build_tag_payload_end_to_end()`**
-
-_No docstring._
-
-**`test_golden_bytes_for_a_fully_populated_spool()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestWritePayloadDryingUnits`
-
-Bases: `unittest.TestCase`
-
-The payload sent to /nfcwritespool must speak the tag's units, not ours.
-
-The firmware writes what it is given without converting, and every tag format that
-carries drying time stores minutes (OpenPrintTag spec key 58). SpoolManager stores
-hours - so 8 hours would reach the tag as 8 minutes without this conversion.
-
-<details>
-<summary>Methods (7)</summary>
-
-**`buildPayload(**overrides)`**
-
-_No docstring._
-
-**`test_drying_time_is_sent_in_minutes()`**
-
-_No docstring._
-
-**`test_unset_drying_time_stays_none()`**
-
-_No docstring._
-
-**`test_zero_hours_is_sent_as_zero_minutes()`**
-
-_No docstring._
-
-**`test_drying_temperature_is_sent_unchanged()`**
-
-_No docstring._
-
-**`test_transmission_distance_is_sent_unchanged()`**
-
-_No docstring._
-
-**`test_write_payload_and_openprinttag_preview_agree()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestTagFormats`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (14)</summary>
-
-**`test_spool_id_format_is_supported()`**
-
-_No docstring._
-
-**`test_openprinttag_nfcv_is_registered_and_supported()`**
-
-_No docstring._
-
-**`test_unknown_format_is_not_supported()`**
-
-_No docstring._
-
-**`test_spool_id_payload_contains_the_database_id()`**
-
-_No docstring._
-
-**`test_nfcv_format_setting_resolves_openprinttag()`**
-
-_No docstring._
-
-**`test_format_for_tag_type_nfcv_openprinttag()`**
-
-_No docstring._
-
-**`test_format_for_tag_type_unknown_setting_falls_back_to_extended()`**
-
-_No docstring._
-
-**`test_format_for_tag_type_openprinttag_only_applies_to_nfcv()`**
-
-_No docstring._
-
-**`test_ntag_format_setting_resolves_extended()`**
-
-_No docstring._
-
-**`test_format_for_tag_type_ntag_extended()`**
-
-_No docstring._
-
-**`test_format_for_tag_type_ntag_unknown_setting_falls_back_to_openspool()`**
-
-_No docstring._
-
-**`test_format_for_tag_type_ntag_extended_does_not_affect_nfcv()`**
-
-_No docstring._
-
-**`test_ntag_extended_is_registered_and_supported()`**
-
-_No docstring._
-
-**`test_resolve_temperature_range_falls_back_to_target()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestFieldsForJson`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_unwraps_float32_markers()`**
-
-_No docstring._
-
-**`test_result_is_json_serializable()`**
-
-_No docstring._
-
-**`test_leaves_the_original_untouched()`**
-
-_No docstring._
-
-**`test_renders_byte_values_as_hex()`**
-
-_No docstring._
-
-**`test_tolerates_a_non_dict_section()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_PauseByPrinterState`
-
-#### class `FakePrinter`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`get_current_data()`**
-
-_No docstring._
-
-_property_ **`current_job()`**
-
-_No docstring._
-
-</details>
-
-#### class `EventPlugin`
-
-Bases: `FakePlugin`
-
-#### class `TestPauseByPrinterState`
-
-Bases: `_ProgressBookingTestCase`
-
-<details>
-<summary>Methods (11)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_aResumeReportedAsStartKeepsTheJob()`**
-
-_No docstring._
-
-**`test_everyEventTwiceKeepsTheJob()`**
-
-_No docstring._
-
-**`test_aPrintStartedAtThePrinterIsNotItsOwnSuccessor()`**
-
-_No docstring._
-
-**`test_everyOtherStartIsANewJob()`**
-
-_No docstring._
-
-**`test_aStartWithAnotherFileWhilePausedIsANewJob()`**
-
-_No docstring._
-
-**`test_aCancelDuringAPauseBooksTheProgressOfThePause()`**
-
-_No docstring._
-
-**`test_aReportedCancelIsBookedOnce()`**
-
-_No docstring._
-
-**`test_aClockThatStartedAgainDoesNotHideTheJob()`**
-
-_No docstring._
-
-**`test_aShortJobIsStillTakenForAFalseAlarm()`**
-
-_No docstring._
-
-**`test_aPauseWithoutAJobBooksNothing()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_PlainGcodeFilamentMetaData`
-
-#### class `FakePlugin`
-
-Binds the parser straight off the production class, so these tests run against the
-real implementation rather than a copy of it.
-
-#### class `FakePrinterFile`
-
-#### class `FakeConnection`
-
-Printer storage as the bambu connector exposes it.
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get_printer_files(*args, **kwargs)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestPlainGcodeFilamentMetaData`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (15)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_scalarUsageIsReadAsTool0()`**
-
-_No docstring._
-
-**`test_volumeIsConvertedFromCm3ToMm3()`**
-
-_No docstring._
-
-**`test_missingVolumeCommentStillYieldsLength()`**
-
-_No docstring._
-
-**`test_perToolUsageKeepsTheToolTheJobActuallyUses()`**
-
-_No docstring._
-
-**`test_unusedToolsAreAbsentRatherThanZero()`**
-
-_No docstring._
-
-**`test_gcodeWithoutFilamentCommentYieldsNone()`**
-
-_No docstring._
-
-**`test_allZeroUsageYieldsNone()`**
-
-_No docstring._
-
-**`test_unparsableValueYieldsNone()`**
-
-_No docstring._
-
-**`test_truncatedFileYieldsNoneInsteadOfRaising()`**
-
-_No docstring._
-
-**`test_binaryGarbageYieldsNoneInsteadOfRaising()`**
-
-_No docstring._
-
-**`test_readsFromAPathAsWellAsAStream()`**
-
-_No docstring._
-
-**`test_onlyTheTailIsRead()`**
-
-_No docstring._
-
-**`test_commentBeyondTheTailWindowIsNotFound()`**
-
-_No docstring._
-
-**`test_lastSummaryWinsWhenAFileCarriesTwo()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestPrinterFilePathResolution`
-
-Bases: `unittest.TestCase`
-
-The bambu connector reports a job path built from the printer's subtask_name with
-".gcode.3mf" appended (connector.py _update_job_from_state()). For a job sent as
-plain gcode that names a file which is not on the SD card: the printer holds
-"bracket_PLA_8m6s.gcode", the job says "...gcode.3mf", and the download
-fails. Observed on a Bambu instance.
-
-<details>
-<summary>Methods (7)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_reportedPathIsCorrectedToTheFileOnStorage()`**
-
-_No docstring._
-
-**`test_existingPathIsLeftAlone()`**
-
-_No docstring._
-
-**`test_unknownPathIsLeftAloneWhenNoAlternativeExists()`**
-
-_No docstring._
-
-**`test_pathInSubfolderIsFound()`**
-
-_No docstring._
-
-**`test_unreachablePrinterLeavesPathUnchanged()`**
-
-_No docstring._
-
-**`test_emptyListingLeavesPathUnchanged()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestUnslicedProjectFileDetection`
-
-Bases: `unittest.TestCase`
-
-Bambu Studio / Orca leave the project file next to the sliced job on printer storage
-("bracket.3mf" beside "bracket.gcode.3mf"). Both carry a
-Metadata/slice_info.config, but the project file's holds only a &lt;header&gt; - no &lt;plate&gt;,
-so no filament figures. Selecting it produced "missing metadata - wait for the
-uploaded file to be processed", which is wrong: there is nothing to wait for.
-Observed on a Bambu instance; the XML below is what those two files hold.
-
-<details>
-<summary>Methods (10)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_projectFileIsRecognisedAsUnsliced()`**
-
-_No docstring._
-
-**`test_slicedFileIsNotFlagged()`**
-
-_No docstring._
-
-**`test_fileWithoutSliceInfoIsNotFlagged()`**
-
-_No docstring._
-
-**`test_nonZipIsNotFlagged()`**
-
-_No docstring._
-
-**`test_slicedSiblingIsFound()`**
-
-_No docstring._
-
-**`test_noSiblingWhenOnlyTheProjectFileIsOnStorage()`**
-
-_No docstring._
-
-**`test_slicedFileIsNotItsOwnSibling()`**
-
-_No docstring._
-
-**`test_plainGcodeHasNoSibling()`**
-
-_No docstring._
-
-**`test_deletedSiblingIsNoLongerNamed()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_PrintUsageEventPayload`
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`get(keys)`**
-
-_No docstring._
-
-**`get_boolean(keys)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeEventBus`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`fire(eventName, payload=None)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeOdometer`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`getExtrusionAmount()`**
-
-_No docstring._
-
-**`reset_extruded_length()`**
-
-_No docstring._
-
-</details>
-
-#### class `NotOnMoonraker`
-
-#### class `FakePlugin`
-
-Binds the real commitOdometerData/_sendPayload2EventBus/_calculateWeight from the
-production class onto a stand-in, instead of driving the full SpoolmanagerPlugin
-(which needs OctoPrint's plugin loader to inject self._printer etc).
-
-<details>
-<summary>Methods (1)</summary>
-
-**`loadSelectedSpools()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestPrintUsageEventPayload`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (12)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_payloadCarriesUsageValuesOfThisJob()`**
-
-_No docstring._
-
-**`test_payloadUsageValuesMatchTheApiSnapshot()`**
-
-_No docstring._
-
-**`test_existingPayloadFieldsAreUnchanged()`**
-
-_No docstring._
-
-**`test_usedCostIsNoneWithoutPrice()`**
-
-_No docstring._
-
-**`test_usedWeightIsNoneWithoutDensity()`**
-
-_No docstring._
-
-**`test_printStatusIsNoneOnMidPrintSpoolChange()`**
-
-_No docstring._
-
-**`test_eventFiresForFailedAndCanceledPrints()`**
-
-_No docstring._
-
-**`test_sourceIsSlicedMetaDataWhenOdometerTrackedNothing()`**
-
-_No docstring._
-
-**`test_toolWithoutSpoolFiresNoEvent()`**
-
-_No docstring._
-
-**`test_toolWithoutExtrusionStillFiresWithZeroUsage()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_PrinterUploadAnalysis`
-
-#### class `TestTeeStream`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_contentPassesThroughAndIsCopied()`**
-
-_No docstring._
-
-**`test_closedBeforeTheEndReportsIncomplete()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestPrinterUploadAnalysis`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (25)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_uploadToPrinterStorageIsAnalysed()`**
-
-_No docstring._
-
-**`test_theAnalysisIsPendingFromTheUploadUntilItsResultIsStored()`**
-
-_No docstring._
-
-**`test_aCopyForLocalStorageIsPendingOnlyUntilItsFileAdded()`**
-
-_No docstring._
-
-**`test_aCopyWhoseFileAddedNeverCameIsNotPendingForever()`**
-
-_No docstring._
-
-**`test_anAnalysisThatFailsIsNotPendingForever()`**
-
-_No docstring._
-
-**`test_theAnalysisKeepsSupportPointsAlongTheFile()`**
-
-_No docstring._
-
-**`test_usageAtAPositionFollowsTheFile()`**
-
-_No docstring._
-
-**`test_theLineEndIsTakenFromTheSizeOnThePrinter()`**
-
-_No docstring._
-
-**`test_positionsSurviveARestart()`**
-
-_No docstring._
-
-**`test_nothingIsKnownWithoutPositions()`**
-
-_No docstring._
-
-**`test_fileKeptUnderAnotherNameIsFound()`**
-
-_No docstring._
-
-**`test_uploadToLocalStorageIsDropped()`**
-
-_No docstring._
-
-**`test_fileOnDiskIsCopiedAndHandedOnUnchanged()`**
-
-_No docstring._
-
-**`test_abortedUploadIsNotAnalysed()`**
-
-_No docstring._
-
-**`test_removedFileIsForgotten()`**
-
-_No docstring._
-
-**`test_resultSurvivesARestart()`**
-
-_No docstring._
-
-**`test_newUploadWithoutExtrusionReplacesTheOldResult()`**
-
-_No docstring._
-
-**`test_failedTransferDropsTheResult()`**
-
-_No docstring._
-
-**`test_transferFailingWhileTheCopyIsAnalysedKeepsNothing()`**
-
-_No docstring._
-
-**`test_anEarlierFailedTransferDoesNotBlockTheNextUpload()`**
-
-_No docstring._
-
-**`test_staleFailureMarkersAreForgotten()`**
-
-_No docstring._
-
-**`test_failedTransferWithoutAPathIsIgnored()`**
-
-_No docstring._
-
-**`test_resultIsACopy()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeConnection`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`current_storage_capabilities()`**
-
-_No docstring._
-
-**`upload_printer_file(*args, **kwargs)`**
-
-_No docstring._
-
-**`download_printer_file(*args, **kwargs)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePrinter`
-
-#### class `RecordingAnalysis`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`wrapUpload(path, fileObject)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePlugin`
-
-#### class `TestUploadPreprocessor`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_uploadIsCopiedForASerialPrinter(_)`**
-
-_No docstring._
-
-**`test_printerThatHandsFilesBackIsLeftAlone(_)`**
-
-_No docstring._
-
-**`test_nothingIsCopiedWhileUploadsToTheSdCardAreOff(_)`**
-
-_No docstring._
-
-**`test_nothingIsCopiedWithoutAConnection(_)`**
-
-_No docstring._
-
-**`test_otherFileTypesAreLeftAlone(_)`**
-
-_No docstring._
-
-</details>
-
-#### class `RecordingConnection`
-
-Bases: `FakeConnection`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`get_printer_files(*args, **kwargs)`**
-
-_No docstring._
-
-**`get_printer_file(*args, **kwargs)`**
-
-_No docstring._
-
-**`download_printer_file(path, *args, **kwargs)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeDownloadPlugin`
-
-#### class `TestPrinterFileDownload`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_storageThatCannotBeReadIsNotAskedForTheFile()`**
-
-_No docstring._
-
-**`test_storageThatCanBeReadIsStillAsked()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePrinterFile`
-
-#### class `BlockingDownloadConnection`
-
-Bases: `FakeConnection`
-
-A printer whose download of a file takes until the test lets it finish.
-
-<details>
-<summary>Methods (3)</summary>
-
-**`get_printer_files(*args, **kwargs)`**
-
-_No docstring._
-
-**`get_printer_file(*args, **kwargs)`**
-
-_No docstring._
-
-**`download_printer_file(path, *args, **kwargs)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestConcurrentPrinterFileReads`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_secondCallerWaitsForTheFirstDownload()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestTransferFailedEvent`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_theFilesPathOnThePrinterReachesTheAnalysis()`**
-
-_No docstring._
-
-</details>
-
-#### class `MetaDataReadingPlugin`
-
-_readingFilamentMetaData() on a job whose metadata lookup comes back empty.
-
-#### class `TestMetaDataMissingWhileTheUploadIsAnalysed`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_aRunningAnalysisIsNoWarning()`**
-
-_No docstring._
-
-**`test_anAnalysisLandingDuringTheLookupIsNoWarningEither()`**
-
-_No docstring._
-
-**`test_aFileWithoutAnyAnalysisStillWarns()`**
-
-_No docstring._
-
-**`test_noSelectedJobIsNoWarning()`**
-
-_No docstring._
-
-**`test_aLocalFileIsNotMistakenForAnUpload()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (2)</summary>
-
-**`FakeSerialConnection(uploadToSdEnabled=True)`**
-
-_No docstring._
-
-**`FakeDownloadingConnection()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_ProgressPrintUsage`
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get(keys)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeEventBus`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`fire(eventName, payload=None)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeOdometer`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`getExtrusionAmount()`**
-
-_No docstring._
-
-**`reset_extruded_length()`**
-
-_No docstring._
-
-</details>
-
-#### class `NotOnMoonraker`
-
-#### class `OnMoonraker`
-
-#### class `FakeAnalysis`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`usageAtPosition(path, filePosition, fileSizeOnPrinter=None)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePlugin`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`loadSelectedSpools()`**
-
-_No docstring._
-
-**`events(eventName)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestBookingByProgress`
-
-Bases: `_ProgressBookingTestCase`
-
-<details>
-<summary>Methods (15)</summary>
-
-**`test_canceledJobBooksTheSlicedShareUpToItsProgress()`**
-
-_No docstring._
-
-**`test_failedJobBooksItToo()`**
-
-_No docstring._
-
-**`test_finishedJobBooksTheSlicedPlanAsBefore()`**
-
-_No docstring._
-
-**`test_theEndReportedTwiceBooksOnce()`**
-
-_No docstring._
-
-**`test_aJobThatEndedWithinAMinuteBooksNothing()`**
-
-_No docstring._
-
-**`test_withoutAProgressNothingIsBooked()`**
-
-_No docstring._
-
-**`test_aProgressOfZeroBooksNothing()`**
-
-_No docstring._
-
-**`test_aStreamedJobKeepsItsOdometerValue()`**
-
-_No docstring._
-
-**`test_aToolTheOdometerMissedIsNotEstimatedWhenAnotherWasCounted()`**
-
-_No docstring._
-
-**`test_aPauseThatBookedCountedUsageBlocksTheEstimate()`**
-
-_No docstring._
-
-**`test_aPauseThatCountedNothingStillAllowsTheEstimate()`**
-
-_No docstring._
-
-**`test_aMultiToolJobIsSplitBySlicedShares()`**
-
-_No docstring._
-
-**`test_theSdFilePositionWinsOverTheProgress()`**
-
-_No docstring._
-
-**`test_klippersCountWinsOverTheProgress()`**
-
-_No docstring._
-
-**`test_toolWithoutSpoolWarnsWithTheEstimate()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestJobEndProgress`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_theEventPayloadIsTakenFirst()`**
-
-_No docstring._
-
-**`test_thePrintersCompletionIsTheFallback()`**
-
-_No docstring._
-
-**`test_outOfRangeValuesAreClamped()`**
-
-_No docstring._
-
-**`test_nothingKnownIsNone()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_QRCodeLabels`
-
-QR code image, printable label view and the colour swatch CSS behind it.
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`get(path, *args, **kwargs)`**
-
-_No docstring._
-
-**`get_boolean(path, *args, **kwargs)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePlugin`
-
-#### Functions
-
-<details>
-<summary>Functions (13)</summary>
-
-**`database_manager()`**
-
-_No docstring._
-
-**`app()`**
-
-_No docstring._
-
-**`store_spool(manager, **values)`**
-
-_No docstring._
-
-**`image_bytes(response)`**
-
-_No docstring._
-
-**`test_color_css(color, css)`**
-
-_No docstring._
-
-**`test_special_color_css()`**
-
-_No docstring._
-
-**`test_label_view_of_a_spool(database_manager, app)`**
-
-_No docstring._
-
-**`test_label_view_falls_back_to_the_default_label_size(database_manager, app, width, height)`**
-
-_No docstring._
-
-**`test_label_view_without_color(database_manager, app)`**
-
-_No docstring._
-
-**`test_preview_qr_code_with_colors_from_the_request(database_manager, app)`**
-
-_No docstring._
-
-**`test_qr_code_with_a_url_prefix_from_the_request(database_manager, app)`**
-
-_No docstring._
-
-**`test_qr_code_with_the_configured_url_prefix(database_manager, app)`**
-
-_No docstring._
-
-**`test_qr_code_for_an_unknown_spool(database_manager, app)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_ReadTagMatch`
-
-#### class `TestReadTagMatch`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (9)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_the_spool_id_on_the_tag_wins_over_the_uid_key()`**
-
-_No docstring._
-
-**`test_a_tag_whose_uid_was_never_taught_in_is_still_found()`**
-
-_No docstring._
-
-**`test_id_and_uid_naming_the_same_spool_is_no_conflict()`**
-
-_No docstring._
-
-**`test_an_id_naming_no_spool_here_falls_back_to_the_uid()`**
-
-_No docstring._
-
-**`test_an_id_naming_a_template_is_not_a_match()`**
-
-_No docstring._
-
-**`test_a_vendor_tag_is_still_matched_by_its_uid_alone()`**
-
-_No docstring._
-
-**`test_no_spool_at_all()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_RequiredWeight`
-
-Whether the selected spools hold enough filament for the sliced job.
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get_int(path, *args, **kwargs)`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (12)</summary>
-
-**`plugin()`**
-
-_No docstring._
-
-**`spool(name='PLA', diameter=1.75, density=1.24, total=1000.0, used=0.0)`**
-
-_No docstring._
-
-**`weight(length, diameter=1.75, density=1.24)`**
-
-_No docstring._
-
-**`messages(plugin)`**
-
-_No docstring._
-
-**`test_job_without_filament_figures(plugin)`**
-
-_No docstring._
-
-**`test_unsliced_project_file_is_reported(plugin)`**
-
-_No docstring._
-
-**`test_enough_filament_and_an_empty_tool(plugin)`**
-
-_No docstring._
-
-**`test_not_enough_including_the_safety_length(plugin)`**
-
-_No docstring._
-
-**`test_missing_spool_attributes_are_reported(plugin)`**
-
-_No docstring._
-
-**`test_values_that_are_not_numbers_are_reported(plugin)`**
-
-_No docstring._
-
-**`test_problems_are_silent_without_warning(plugin)`**
-
-_No docstring._
-
-**`test_single_tool_check(plugin)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_RfidKeyCollision`
-
-#### class `TestIsAmbiguous`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_a_single_matching_spool_is_not_ambiguous()`**
-
-_No docstring._
-
-**`test_two_matching_spools_are_ambiguous()`**
-
-_No docstring._
-
-**`test_no_matching_spool_is_not_ambiguous()`**
-
-_No docstring._
-
-**`test_an_unavailable_count_is_not_reported_as_ambiguous()`**
-
-_No docstring._
-
-**`test_a_non_numeric_count_is_not_reported_as_ambiguous()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestIsForeignTagFormat`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (9)</summary>
-
-**`test_tigertag_is_foreign()`**
-
-_No docstring._
-
-**`test_openprinttag_is_foreign()`**
-
-_No docstring._
-
-**`test_the_parser_ids_of_the_read_path_are_foreign_too()`**
-
-_No docstring._
-
-**`test_our_own_extended_format_is_not_foreign()`**
-
-_No docstring._
-
-**`test_our_own_ntag_extended_format_is_not_foreign()`**
-
-_No docstring._
-
-**`test_legacy_spool_id_format_is_not_foreign()`**
-
-_No docstring._
-
-**`test_openspool_is_not_treated_as_foreign()`**
-
-_No docstring._
-
-**`test_an_unknown_format_is_not_reported_as_foreign()`**
-
-_No docstring._
-
-**`test_a_missing_format_is_not_reported_as_foreign()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestIsForeignTagPayload`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_extended_without_id_is_foreign()`**
-
-_No docstring._
-
-**`test_extended_with_id_is_not_foreign()`**
-
-_No docstring._
-
-**`test_legacy_is_not_foreign()`**
-
-_No docstring._
-
-**`test_an_unfinished_read_is_not_reported_as_foreign()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestDescribeMatch`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (11)</summary>
-
-**`test_the_reported_case_is_flagged_as_a_foreign_tag()`**
-
-_No docstring._
-
-**`test_a_snapmaker_spool_read_from_either_side_gets_no_caveat()`**
-
-_No docstring._
-
-**`test_two_spools_sharing_a_key_are_flagged_as_ambiguous()`**
-
-_No docstring._
-
-**`test_a_foreign_tag_that_is_also_ambiguous_reports_both()`**
-
-_No docstring._
-
-**`test_the_firmware_id_source_alone_is_enough()`**
-
-_No docstring._
-
-**`test_a_caller_with_no_tag_evidence_reports_nothing()`**
-
-_No docstring._
-
-**`test_format_and_id_source_agree_for_our_own_tag()`**
-
-_No docstring._
-
-**`test_a_foreign_format_the_plugin_wrote_itself_is_a_legitimate_match()`**
-
-_No docstring._
-
-**`test_an_own_write_does_not_hide_a_second_spool_on_the_key()`**
-
-_No docstring._
-
-**`test_only_an_own_write_lifts_the_flag()`**
-
-_No docstring._
-
-**`test_both_flags_are_always_present()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_RfidTagKeySource`
-
-#### class `TestTeachInMarksAnOwnWrite`
-
-Bases: `_DatabaseTestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_the_taught_key_is_recorded_as_the_plugins_own_write()`**
-
-_No docstring._
-
-**`test_rewriting_a_tag_the_spool_already_has_the_key_of_marks_it_as_own_write()`**
-
-_No docstring._
-
-**`test_marking_the_source_needs_the_key_to_still_match()`**
-
-_No docstring._
-
-**`test_a_refused_teach_in_changes_nothing()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestSavingASpool`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_editing_the_key_by_hand_forgets_where_it_came_from()`**
-
-_No docstring._
-
-**`test_clearing_the_key_forgets_it_too()`**
-
-_No docstring._
-
-**`test_a_save_that_keeps_the_key_keeps_the_source()`**
-
-_No docstring._
-
-**`test_a_client_cannot_set_the_source()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestDescribingAMatch`
-
-Bases: `_DatabaseTestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_a_tigertag_the_plugin_wrote_itself_is_no_foreign_tag()`**
-
-_No docstring._
-
-**`test_a_manufacturers_tigertag_sharing_a_key_is()`**
-
-_No docstring._
-
-**`test_an_own_write_still_reports_a_second_spool_on_the_key()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestAnOwnWriteOnTheReader`
-
-Bases: `_DatabaseTestCase`
-
-<details>
-<summary>Methods (7)</summary>
-
-**`test_a_tag_the_plugin_wrote_is_no_foreign_payload_to_guard()`**
-
-_No docstring._
-
-**`test_a_key_that_was_typed_in_does_not_lift_the_guard()`**
-
-_No docstring._
-
-**`test_an_unknown_vendor_tag_stays_guarded()`**
-
-_No docstring._
-
-**`test_a_truncated_uid_never_lifts_the_guard()`**
-
-_No docstring._
-
-**`test_the_nfc_status_names_the_spool_an_own_write_belongs_to()`**
-
-_No docstring._
-
-**`test_the_nfc_status_of_a_vendor_tag_reports_no_own_write()`**
-
-_No docstring._
-
-**`test_an_own_extended_tag_is_not_looked_up()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_RfidTagUid`
-
-#### class `TestIsPlausibleTagUid`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_acceptsRealUidLengths()`**
-
-_No docstring._
-
-**`test_rejectsTruncatedAnticollisionResult()`**
-
-_No docstring._
-
-**`test_rejectsOtherImpossibleLengths()`**
-
-_No docstring._
-
-**`test_rejectsEmptyAndNone()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestTruncatedUidProducesWrongKey`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_fragmentDerivesDifferentKeyThanFullUid()`**
-
-_No docstring._
-
-**`test_deriveRfidTagKeyAloneCannotDetectTruncation()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_RfidTeachIn`
-
-#### class `TestEvaluateTeachIn`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (12)</summary>
-
-**`test_fresh_spool_is_taught()`**
-
-_No docstring._
-
-**`test_no_uid_is_a_graceful_noop()`**
-
-_No docstring._
-
-**`test_unchanged_key_is_a_noop()`**
-
-_No docstring._
-
-**`test_different_existing_key_is_blocked_without_force()`**
-
-_No docstring._
-
-**`test_different_existing_key_is_overridden_with_force()`**
-
-_No docstring._
-
-**`test_collision_with_another_spool_is_blocked_without_force()`**
-
-_No docstring._
-
-**`test_collision_with_another_spool_is_overridden_with_force()`**
-
-_No docstring._
-
-**`test_conflict_with_the_target_spool_itself_is_not_a_collision()`**
-
-_No docstring._
-
-**`test_no_uid_takes_precedence_over_everything_else()`**
-
-_No docstring._
-
-**`test_legacy_suffix_key_is_upgraded_without_force()`**
-
-_No docstring._
-
-**`test_unrelated_short_key_still_blocks_a_full_uid()`**
-
-_No docstring._
-
-**`test_legacy_upgrade_still_respects_a_collision()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestIsLegacySuffixKeyOf`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_suffix_of_a_full_uid_is_legacy()`**
-
-_No docstring._
-
-**`test_other_short_key_is_not_legacy()`**
-
-_No docstring._
-
-**`test_equal_short_keys_are_not_legacy()`**
-
-_No docstring._
-
-**`test_full_uid_is_never_the_legacy_form_of_a_short_key()`**
-
-_No docstring._
-
-**`test_missing_keys_are_not_legacy()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_SaveSpoolRoundTrip`
-
-#### class `TestLabels`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_a_list_is_stored_as_before()`**
-
-_No docstring._
-
-**`test_json_text_is_not_wrapped_again()`**
-
-_No docstring._
-
-**`test_plain_text_is_one_label()`**
-
-_No docstring._
-
-**`test_missing_empty_or_odd_values_store_no_labels()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestNoteDeltaFormat`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_an_object_is_stored_as_before()`**
-
-_No docstring._
-
-**`test_json_text_is_not_wrapped_again()`**
-
-_No docstring._
-
-**`test_missing_stays_null()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestDates`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_the_iso_keys_win()`**
-
-_No docstring._
-
-**`test_a_cleared_iso_key_stays_cleared()`**
-
-_No docstring._
-
-**`test_the_display_form_is_used_when_the_iso_key_is_absent()`**
-
-_No docstring._
-
-**`test_an_unreadable_display_date_is_reported()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestGetAnswerRoundTrip`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_saving_the_get_answer_back_changes_nothing()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_SchemeVersionParsing`
-
-#### class `TestSchemeVersionParsing`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (8)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_single_digit_version_is_read_whole()`**
-
-_No docstring._
-
-**`test_two_digit_version_is_read_whole()`**
-
-_No docstring._
-
-**`test_the_next_two_digit_version_is_read_whole()`**
-
-_No docstring._
-
-**`test_the_old_parse_would_have_failed_this()`**
-
-_No docstring._
-
-**`test_surrounding_whitespace_does_not_break_the_parse()`**
-
-_No docstring._
-
-**`test_a_non_numeric_version_raises_rather_than_silently_becoming_a_number()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_SdPositionPrintUsage`
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get(keys)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeEventBus`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`fire(eventName, payload=None)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeOdometer`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`getExtrusionAmount()`**
-
-_No docstring._
-
-**`reset_extruded_length()`**
-
-_No docstring._
-
-</details>
-
-#### class `NotOnMoonraker`
-
-#### class `OnMoonraker`
-
-#### class `FakeAnalysis`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`usageAtPosition(path, filePosition, fileSizeOnPrinter=None)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePlugin`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`loadSelectedSpools()`**
-
-_No docstring._
-
-**`events(eventName)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestBookingBySdPosition`
-
-Bases: `_SdBookingTestCase`
-
-<details>
-<summary>Methods (12)</summary>
-
-**`test_canceledJobBooksTheExtrusionUpToTheFilePosition()`**
-
-_No docstring._
-
-**`test_failedJobBooksItToo()`**
-
-_No docstring._
-
-**`test_finishedJobBooksTheSlicedPlanAsBefore()`**
-
-_No docstring._
-
-**`test_aPauseBooksNothingAndTheCancelEverythingUpToThere()`**
-
-_No docstring._
-
-**`test_theEndReportedTwiceBooksOnce()`**
-
-_No docstring._
-
-**`test_aJobThatEndedWithinAMinuteBooksNothing()`**
-
-_No docstring._
-
-**`test_withoutAFilePositionNothingIsBooked()`**
-
-_No docstring._
-
-**`test_aFileNeverAnalysedBooksNothing()`**
-
-_No docstring._
-
-**`test_aPositionBeforeTheFirstExtrusionBooksNothing()`**
-
-_No docstring._
-
-**`test_aLocalJobIsNotLookedUp()`**
-
-_No docstring._
-
-**`test_klippersCountWinsOverTheFilePosition()`**
-
-_No docstring._
-
-**`test_toolWithoutSpoolWarnsWithTheEstimate()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestJobEndFilePosition`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_theEventPayloadIsTakenFirst()`**
-
-_No docstring._
-
-**`test_thePrinterIsAskedWhenTheEventHasNoPosition()`**
-
-_No docstring._
-
-**`test_theLastSdStatusReportIsTheLastResort()`**
-
-_No docstring._
-
-**`test_aNotPrintingReportLeavesTheLastPosition()`**
-
-_No docstring._
-
-**`test_nothingKnownIsNothing()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_SettingsOnlyEndpoints`
-
-#### class `TestSettingsOnlyEndpoints`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_rejectedWithoutSettingsPermission()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_ShortJobEndLog`
-
-#### class `FakeConnector`
-
-#### class `FakePlugin`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`logged()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestShortJobEndLog`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_a_short_finished_job_still_says_why_nothing_is_booked()`**
-
-_No docstring._
-
-**`test_a_cancel_is_not_called_finished()`**
-
-_No docstring._
-
-**`test_a_short_cancel_on_moonraker_names_what_is_skipped()`**
-
-_No docstring._
-
-**`test_a_pause_logs_nothing()`**
-
-_No docstring._
-
-**`test_without_the_u1_manager_there_is_no_moonraker_connection()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_SpoolSelectionEvents`
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`get(keys)`**
-
-_No docstring._
-
-**`get_boolean(keys)`**
-
-_No docstring._
-
-**`set(keys, value)`**
-
-_No docstring._
-
-**`save()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeEventBus`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`fire(eventName, payload=None)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePlugin`
-
-Binds the real _selectSpool/_announceSpoolSelectionChange/loadSelectedSpools/
-_sendPayload2EventBus methods from the production classes onto a lightweight
-stand-in, instead of driving the full SpoolmanagerPlugin (which needs OctoPrint's
-plugin loader to inject self._printer, self._plugin_manager, etc).
-
-<details>
-<summary>Methods (1)</summary>
-
-**`checkRemainingFilament(forToolIndex=None, shouldWarn=True)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestSpoolSelectionEvents`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (9)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_loadSelectedSpoolsFiresNoEvents()`**
-
-_No docstring._
-
-**`test_selectingDifferentSpoolFiresOneSelectedEvent()`**
-
-_No docstring._
-
-**`test_selectingSameSpoolTwiceFiresOnlyOnce()`**
-
-_No docstring._
-
-**`test_clearingOccupiedToolFiresDeselected()`**
-
-_No docstring._
-
-**`test_clearingAlreadyEmptyToolFiresNothing()`**
-
-_No docstring._
-
-**`test_movingSpoolBetweenToolsFiresDeselectThenSelect()`**
-
-_No docstring._
-
-**`test_spoolDeletedUnderneathToolFiresDeselected()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_SpoolsOnUnusedTools`
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`get(keys)`**
-
-_No docstring._
-
-**`get_boolean(keys)`**
-
-_No docstring._
-
-**`set(keys, value)`**
-
-_No docstring._
-
-**`save()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePrinterProfileManager`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get_current_or_default()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePlugin`
-
-Binds the real allowed_to_print/loadSelectedSpools onto a lightweight stand-in - the
-full SpoolmanagerPlugin needs OctoPrint's plugin loader to inject _printer,
-_file_manager and friends. The filament metadata is injected directly, standing in for
-_readingFilamentMetaData()'s gcode-analysis lookup.
-
-<details>
-<summary>Methods (1)</summary>
-
-**`checkRemainingFilament(forToolIndex=None, shouldWarn=True)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestSpoolsOnUnusedTools`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (8)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_spoolOnUnusedToolIsReported()`**
-
-_No docstring._
-
-**`test_spoolOnUsedToolIsNotReported()`**
-
-_No docstring._
-
-**`test_emptyUnusedToolIsNotReported()`**
-
-_No docstring._
-
-**`test_multipleSpoolsOnUnusedToolsAreAllReported()`**
-
-_No docstring._
-
-**`test_noMetadataReportsNoUnusedTools()`**
-
-_No docstring._
-
-**`test_hintSuppressedWhenWarningDisabled()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_StringUtilsConversions`
-
-Formatting and conversion helpers of StringUtils.
-
-#### Functions
-
-<details>
-<summary>Functions (11)</summary>
-
-**`test_multiple_replace()`**
-
-_No docstring._
-
-**`test_seconds_to_text(seconds, text)`**
-
-_No docstring._
-
-**`test_format_time_delta()`**
-
-_No docstring._
-
-**`test_compact_time_delta(delta, text)`**
-
-_No docstring._
-
-**`test_compact_time_delta_needs_a_timedelta()`**
-
-_No docstring._
-
-**`test_format_save()`**
-
-_No docstring._
-
-**`test_format_date_time(capsys)`**
-
-_No docstring._
-
-**`test_number_formatting(value, as_float, as_int)`**
-
-_No docstring._
-
-**`test_date_parsing()`**
-
-_No docstring._
-
-**`test_empty_checks()`**
-
-_No docstring._
-
-**`test_byte_and_text_conversions()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_TableQueryFilters`
-
-#### class `TestMaterialFilter`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (7)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_pickedMaterialsWithEveryColourDeselected()`**
-
-_No docstring._
-
-**`test_pickedMaterialsWithAllColours()`**
-
-_No docstring._
-
-**`test_pickedMaterialsAndColoursNarrowEachOther()`**
-
-_No docstring._
-
-**`test_noMaterialSelectedLeavesTheSpoolsWithoutMaterial()`**
-
-_No docstring._
-
-**`test_allMaterialsDoNotFilter()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_TagFormatDates`
-
-#### class `TestDateEncodingRoundTrip`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_timestamp_survives_day_plus_minute_of_day()`**
-
-_No docstring._
-
-**`test_plain_date_has_no_time_of_day()`**
-
-_No docstring._
-
-**`test_unset_stays_unset()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestValuesFitTheWireFormat`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_minute_of_day_never_reaches_the_uint16_sentinel()`**
-
-_No docstring._
-
-**`test_minutes_since_epoch_would_have_overflowed()`**
-
-_No docstring._
-
-**`test_day_field_still_fits_for_a_long_time()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_TagFormats`
-
-#### class `TestRegistry`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_tigertag_entry_exists_and_starts_unsupported()`**
-
-_No docstring._
-
-**`test_tigertag_is_a_recognized_ntag_setting_value()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestFormatForTagTypeNeverReturnsUnsupported`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_an_unsupported_ntag_setting_falls_back_to_openspool()`**
-
-_No docstring._
-
-**`test_unset_ntag_setting_defaults_to_openspool()`**
-
-_No docstring._
-
-**`test_known_supported_ntag_settings_still_resolve_normally()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestBuildTigerTagPayload`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (8)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_all_six_required_id_keys_are_present_in_the_payload()`**
-
-_No docstring._
-
-**`test_resolvable_fields_produce_expected_ids()`**
-
-_No docstring._
-
-**`test_finish_resolves_to_tigertags_aspect_spelling()`**
-
-_No docstring._
-
-**`test_second_aspect_states_the_colour_count()`**
-
-_No docstring._
-
-**`test_a_finish_never_becomes_a_colour_count()`**
-
-_No docstring._
-
-**`test_unresolvable_fields_are_omitted_not_guessed()`**
-
-_No docstring._
-
-**`test_payload_still_carries_the_common_field_set()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestRoundTripAgainstTheReadParser`
-
-Bases: `unittest.TestCase`
-
-The write-side id resolution and the read-side TigerTagTagParser must agree on
-the same byte layout - this builds a tag from the write payload's resolved ids using
-the exact same layout _tigerTagImage() in test_FilamentTagParsers.py uses, then reads
-it back and checks the spool comes out the same. Catches any drift between what this
-plugin writes and what it (or a real TigerTag reader) reads back.
-
-<details>
-<summary>Methods (2)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_write_then_read_round_trips_material_and_diameter()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestBuildFullSpoolPayloadCarriesTheOffsetAndToleranceFields`
-
-Bases: `unittest.TestCase`
-
-The shared extended payload (_buildFullSpoolPayload, used by octoscaleExtended,
-ntagExtended and nfcvExtended alike) used to omit diameterTolerance,
-enclosureTemperature and the three temperature offset fields entirely - the firmware
-has known these keys since v1/v2 (confirmed against the firmware source by RED
-FALCON/octoscale-46, and this plugin's own OctoScaleExtended*TagParser read classes
-already extract diameterTolerance and the three offsets from the wire format), but
-the write side never sent them. These tests guard against that gap reopening.
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_all_five_fields_are_present_in_the_payload()`**
-
-_No docstring._
-
-**`test_present_across_every_extended_format_not_just_classic()`**
-
-_No docstring._
-
-**`test_unset_offsets_are_sent_as_none_not_a_guessed_zero()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestSpoolColorCount`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_counts_like_the_firmware()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_TigerTagIdService`
-
-#### class `FakeResponse`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`raise_for_status()`**
-
-_No docstring._
-
-**`iter_content(chunk_size)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeSession`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get(url, **kwargs)`**
-
-_No docstring._
-
-</details>
-
-#### class `TigerTagIdServiceTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (11)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_fetches_all_sections_and_resolves_label_and_reverse()`**
-
-_No docstring._
-
-**`test_second_call_within_ttl_does_not_refetch()`**
-
-_No docstring._
-
-**`test_disabled_never_fetches_and_uses_fallback()`**
-
-_No docstring._
-
-**`test_all_sections_failing_on_first_ever_fetch_falls_back_to_shipped_snapshot()`**
-
-_No docstring._
-
-**`test_one_section_failing_keeps_the_others_and_reports_stale()`**
-
-_No docstring._
-
-**`test_partial_failure_keeps_previously_fetched_sections()`**
-
-_No docstring._
-
-**`test_etag_304_keeps_previous_section_data()`**
-
-_No docstring._
-
-**`test_status_reports_section_counts()`**
-
-_No docstring._
-
-**`test_next_refresh_is_jittered_within_ttl_window()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_U1RfidManager`
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`get_boolean(keys)`**
-
-_No docstring._
-
-**`get(keys)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeConnectorPlugin`
-
-#### class `FakePluginManager`
-
-#### class `FakePrinter`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`is_printing()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeSpoolModel`
-
-#### class `FakeDatabaseManager`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`loadSpoolByRfidTagKey(rfidTagKey)`**
-
-_No docstring._
-
-**`loadSpool(databaseId)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePlugin`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`selectSpoolForTool(toolIndex, databaseId)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestNormalizeCardUid`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (10)</summary>
-
-**`test_byteArrayEncodesToUppercaseHex()`**
-
-_No docstring._
-
-**`test_singleByteIsZeroPadded()`**
-
-_No docstring._
-
-**`test_emptyChannelReportsAsPlainZero()`**
-
-_No docstring._
-
-**`test_emptyListMeansNoTag()`**
-
-_No docstring._
-
-**`test_allZeroBytesMeansNoTag()`**
-
-_No docstring._
-
-**`test_noneMeansNoTag()`**
-
-_No docstring._
-
-**`test_integerFallbackForADeviatingFirmwareBuild()`**
-
-_No docstring._
-
-**`test_stringIsNormalizedAndSeparatorsStripped()`**
-
-_No docstring._
-
-**`test_stringOfAllZerosMeansNoTag()`**
-
-_No docstring._
-
-**`test_lookupAndTeachingMustAgree()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestDeriveRfidTagKey`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (10)</summary>
-
-**`test_takesLastFourHexChars()`**
-
-_No docstring._
-
-**`test_bothSidesOfARealSpoolAgree()`**
-
-_No docstring._
-
-**`test_exactlyFourCharsIsReturnedAsIs()`**
-
-_No docstring._
-
-**`test_shorterThanFourCharsReturnsNone()`**
-
-_No docstring._
-
-**`test_emptyStringReturnsNone()`**
-
-_No docstring._
-
-**`test_noneReturnsNone()`**
-
-_No docstring._
-
-**`test_sevenByteUidIsKeyedWhole()`**
-
-_No docstring._
-
-**`test_eightByteUidIsKeyedWhole()`**
-
-_No docstring._
-
-**`test_sevenByteUidsSharingTheirSuffixGetDistinctKeys()`**
-
-_No docstring._
-
-**`test_oddLengthIsNotMistakenForASevenByteUid()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestExtractTagMetadata`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_realTagPayloadFromALiveU1()`**
-
-_No docstring._
-
-**`test_firmwarePlaceholdersAreDropped()`**
-
-_No docstring._
-
-**`test_alphaZeroIsMeaningfulNotUnset()`**
-
-_No docstring._
-
-**`test_nonDictInputYieldsEmptyMetadata()`**
-
-_No docstring._
-
-**`test_missingFieldsAreSimplyAbsent()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestDetectionChain`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (9)</summary>
-
-**`test_allStagesPassWithALiveU1Snapshot()`**
-
-_No docstring._
-
-**`test_connectorPluginMissingStopsAtStageOne()`**
-
-_No docstring._
-
-**`test_connectorInstalledButDisabledStopsAtStageOne()`**
-
-_No docstring._
-
-**`test_nonMoonrakerPrinterStopsAtStageTwo()`**
-
-_No docstring._
-
-**`test_noConnectionStateAtAllStopsAtStageTwo()`**
-
-_No docstring._
-
-**`test_stockFirmwareStopsAtStageFour()`**
-
-_No docstring._
-
-**`test_stageThreeIsInformativeOnlyNeverBlocking()`**
-
-_No docstring._
-
-**`test_refreshStartsAndStopsBasedOnChainAndSetting()`**
-
-_No docstring._
-
-**`test_refreshStopsWhenDisabledEvenIfChainPasses()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestChannelHandling`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (10)</summary>
-
-**`test_knownUidSelectsSpoolForMatchingChannel()`**
-
-_No docstring._
-
-**`test_sameUidDoesNotFireTwice()`**
-
-_No docstring._
-
-**`test_unknownUidReportsWithoutSelecting()`**
-
-_No docstring._
-
-**`test_tagRemovalForgetsStateWithoutDeselecting()`**
-
-_No docstring._
-
-**`test_reinsertingTheSameTagFiresAgainAfterRemoval()`**
-
-_No docstring._
-
-**`test_channelsAreIndependent()`**
-
-_No docstring._
-
-**`test_knownUidClearsAnyPriorUnknownEntryForThatChannel()`**
-
-_No docstring._
-
-**`test_bothPhysicalTagsOfASpoolResolveToTheSameEntry()`**
-
-_No docstring._
-
-**`test_legacySuffixKeyNoLongerCapturesASevenByteTag()`**
-
-_No docstring._
-
-**`test_sevenByteTagsSharingTheirSuffixSelectTheirOwnSpools()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestHandleMessage`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_notifyStatusUpdatePushIsParsed()`**
-
-_No docstring._
-
-**`test_queryResponseResultIsParsed()`**
-
-_No docstring._
-
-**`test_messagesWithoutFilamentDetectAreIgnored()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestUnknownTagOffersSelectedSpool`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`test_namesTheSpoolSelectedForTheChannelsTool()`**
-
-_No docstring._
-
-**`test_reportsAnAlreadyAssignedKeySoTheDialogCanWarn()`**
-
-_No docstring._
-
-**`test_noSpoolSelectedForThatTool()`**
-
-_No docstring._
-
-**`test_channelBeyondTheSelectedToolsList()`**
-
-_No docstring._
-
-**`test_selectedSpoolDeletedInTheMeantime()`**
-
-_No docstring._
-
-**`test_databaseErrorStillReportsTheTag()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_UnslicedJobFileResponse`
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`get(keys)`**
-
-_No docstring._
-
-**`get_boolean(keys)`**
-
-_No docstring._
-
-**`set(keys, value)`**
-
-_No docstring._
-
-**`save()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePrinterProfileManager`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get_current_or_default()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakePlugin`
-
-Runs the real endpoint; only the metadata lookup is stood in for.
-
-<details>
-<summary>Methods (1)</summary>
-
-**`checkRemainingFilament(forToolIndex=None, shouldWarn=True)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestUnslicedJobFileResponse`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_unslicedProjectFileIsReportedWithItsSlicedSibling()`**
-
-_No docstring._
-
-**`test_unslicedFileWithoutSiblingStillFlagsTheCause()`**
-
-_No docstring._
-
-**`test_ordinaryMissingMetadataIsNotFlaggedAsUnsliced()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_UnverifiableSpoolId`
-
-#### class `TestIsSpoolIdUnverifiable`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (9)</summary>
-
-**`test_legacy_id_pointing_at_no_spool_is_unverifiable()`**
-
-_No docstring._
-
-**`test_legacy_id_of_a_known_spool_stays_normal()`**
-
-_No docstring._
-
-**`test_extended_tag_is_trusted_even_without_an_occupancy_verdict()`**
-
-_No docstring._
-
-**`test_extended_tag_whose_id_is_unknown_is_still_trusted()`**
-
-_No docstring._
-
-**`test_extended_payload_outranks_a_foreign_verdict()`**
-
-_No docstring._
-
-**`test_genuine_vendor_tag_without_an_id_is_not_affected()`**
-
-_No docstring._
-
-**`test_blank_tag_confirmed_empty_is_not_affected()`**
-
-_No docstring._
-
-**`test_older_firmware_without_an_occupancy_field_stays_normal()`**
-
-_No docstring._
-
-**`test_occupancy_empty_with_an_id_stays_normal()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestForeignExtendedPayloadIsSeparateFromUnverifiable`
-
-Bases: `unittest.TestCase`
-
-A TigerTag/OpenPrintTag (firmware idSource "extendedNoId") must NOT come out of this
-module as "unverifiable": it carries no id at all, so there is no id to doubt. It is
-handled by its own frontend guard (hasForeignExtendedPayload). These tests pin that
-separation so a later change cannot quietly merge the two cases - they need opposite
-treatment, one warns about an id, the other protects somebody else's payload.
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_tigertag_has_no_id_so_it_is_not_unverifiable()`**
-
-_No docstring._
-
-**`test_openprinttag_behaves_the_same()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_databaseSchemeChain`
-
-#### class `TestSchemeMigrationChain`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_fullUpgradeRunsEveryStepUpToTheCurrentVersion()`**
-
-_No docstring._
-
-**`test_everyMigrationMethodIsPartOfTheChain()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_databaseSchemeV12`
-
-#### class `TestDatabaseSchemeV12`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (8)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_migration_adds_the_three_columns()`**
-
-_No docstring._
-
-**`test_migration_records_the_new_version()`**
-
-_No docstring._
-
-**`test_running_the_migration_twice_is_a_no_op()`**
-
-_No docstring._
-
-**`test_migration_on_an_already_current_schema_is_a_no_op()`**
-
-_No docstring._
-
-**`test_existing_rows_survive_the_migration()`**
-
-_No docstring._
-
-**`test_td_accepts_a_fractional_value()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_databaseSchemeV14`
-
-#### class `TestDatabaseSchemeV14`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_migration_adds_the_column_and_bumps_the_version()`**
-
-_No docstring._
-
-**`test_second_run_against_the_same_schema_is_a_noop()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_loadSpoolByCode`
-
-#### class `TestLoadSpoolByCode`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (8)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_regularSpoolWithNullIsTemplateIsFound()`**
-
-_No docstring._
-
-**`test_spoolWithExplicitFalseIsTemplateIsFound()`**
-
-_No docstring._
-
-**`test_templateSpoolIsExcluded()`**
-
-_No docstring._
-
-**`test_unknownCodeReturnsNone()`**
-
-_No docstring._
-
-**`test_emptyOrNoneCodeReturnsNoneWithoutQuerying()`**
-
-_No docstring._
-
-**`test_newestMatchWinsIfATagWasAssignedTwice()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_loadSpoolByRfidTagKey`
-
-#### class `TestLoadSpoolByRfidTagKey`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (9)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_regularSpoolWithNullIsTemplateIsFound()`**
-
-_No docstring._
-
-**`test_spoolWithExplicitFalseIsTemplateIsFound()`**
-
-_No docstring._
-
-**`test_templateSpoolIsExcluded()`**
-
-_No docstring._
-
-**`test_unknownRfidTagKeyReturnsNone()`**
-
-_No docstring._
-
-**`test_emptyOrNoneRfidTagKeyReturnsNoneWithoutQuerying()`**
-
-_No docstring._
-
-**`test_newestMatchWinsOnCollision()`**
-
-_No docstring._
-
-**`test_codeFieldIsIndependentOfRfidTagKey()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_SpoolManagerExtended.test.test_mqttcore`
-
-Tests for the shared MQTT core (utils/mqttcore.py).
-
-#### class `FakeMqtt`
-
-OctoPrint-MQTT's helpers with a broker that keeps retained messages.
-
-<details>
-<summary>Methods (5)</summary>
-
-**`publish(topic, payload, retained=None, qos=0, allow_queueing=False)`**
-
-_No docstring._
-
-**`subscribe(topic, callback, args=None, kwargs=None)`**
-
-_No docstring._
-
-**`deliver(topic, payload, retained=False)`**
-
-_No docstring._
-
-**`topics()`**
-
-_No docstring._
-
-**`clear()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeManager`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get_helpers(name, *helpers)`**
-
-_No docstring._
-
-</details>
-
-#### class `Clock`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`advance(seconds)`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (40)</summary>
-
-**`matches(pattern, topic)`**
-
-MQTT wildcard match for subscriptions in tests.
-
-**`identity(**fields)`**
-
-_No docstring._
-
-**`clock()`**
-
-_No docstring._
-
-**`mqtt()`**
-
-_No docstring._
-
-**`core(mqtt, clock)`**
-
-_No docstring._
-
-**`config(identity, objectId='a')`**
-
-_No docstring._
-
-**`settle(core, clock, desired=None, reliable=True)`**
-
-Runs past the start delay; returns whether the plugin had to republish.
-
-**`test_slugify(value, slug)`**
-
-_No docstring._
-
-**`test_clean_topic()`**
-
-_No docstring._
-
-**`test_coercion_never_raises()`**
-
-_No docstring._
-
-**`test_default_instance_name(monkeypatch)`**
-
-_No docstring._
-
-**`test_lwt_topic_follows_octoprint_mqtt()`**
-
-_No docstring._
-
-**`test_identity_topics()`**
-
-_No docstring._
-
-**`test_device_block()`**
-
-_No docstring._
-
-**`test_subscribes_birth_status_configs_and_the_last_will(core, mqtt)`**
-
-_No docstring._
-
-**`test_nothing_goes_out_before_the_start_delay(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_unchanged_configs_are_not_sent_again(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_an_offline_broker_at_start_gets_everything_later(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_an_outage_after_the_start_republishes_everything(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_nothing_is_published_before_the_start_delay(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_triggers_before_the_first_message_are_ignored(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_without_octoprint_mqtt_nothing_happens(clock)`**
-
-_No docstring._
-
-**`test_without_subscribe_publishing_still_works(mqtt, clock)`**
-
-_No docstring._
-
-**`test_home_assistant_birth_triggers_a_full_publish(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_only_the_retained_last_will_triggers(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_our_own_retained_status_triggers_only_after_a_reconnect(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_a_stale_config_on_the_broker_is_cleared_once(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_stale_configs_wait_until_the_plugin_knows_its_entities(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_a_removed_entity_is_cleared(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_a_changed_entity_is_sent_again(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_a_new_base_clears_the_old_topics(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_a_new_prefix_clears_the_old_configs_first(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_turning_discovery_off_removes_the_configs(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_turning_mqtt_off_clears_everything_and_stops(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_turning_retain_off_clears_the_retained_states(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_qos_and_retain_are_passed_on(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_an_unknown_qos_falls_back_to_zero(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_status_info(core, mqtt, clock)`**
-
-_No docstring._
-
-**`test_a_failing_publish_is_logged_once(core, mqtt, clock, caplog)`**
-
-_No docstring._
-
-**`test_shutdown_marks_the_instance_offline(core, mqtt, clock)`**
-
-_No docstring._
+Return the extruded length per tool.
 
 </details>
 
@@ -10332,7 +2896,7 @@ bodies are our own (extended color palette, translucent swatch, datetimepicker s
 - `pluginId` (string): Plugin identifier.
 
 <details>
-<summary>Members (3)</summary>
+<summary>Members (7)</summary>
 
 **`SpoolManagerExtendedComponentFactory.createDateTimePicker()`**
 
@@ -10351,6 +2915,38 @@ callers here still identify their picker by id, so the lookup stays in one place
 The returned model is the same one the widget version returned - consumers only ever used
 componentViewModel.selectedColor, and that observable now carries "#rrggbb" consistently
 (pick-a-color stored the hex without the "#", hence the prefixing this used to do).
+
+**`_patchNoteEditorLinkFormat(noteEditor)`**
+
+Make the note editor normalize link URLs before Quill's own sanitizer runs.
+
+**Parameters**
+
+- `noteEditor` (Object): Quill editor.
+
+**`linkFormat.sanitize(url)`**
+
+Normalize a link URL, then run the original sanitizer on it.
+
+**Parameters**
+
+- `url` (string): Entered URL.
+
+**Returns (string):** Sanitized URL.
+
+**`_addGetHtmlHelper(noteEditor)`**
+
+Add a \`getHtml()\` method to the note editor.
+
+**Parameters**
+
+- `noteEditor` (Object): Quill editor.
+
+**`noteEditor.getHtml()`**
+
+Return the editor content as HTML.
+
+**Returns (string):** HTML.
 
 **`SpoolManagerExtendedComponentFactory.createNoteEditor(elementId)`**
 
@@ -10386,7 +2982,16 @@ does not work — see the comment at the reset button's click handler below.
 - `pluginSettings` (Object): The plugin's settings observables.
 
 <details>
-<summary>Members (2)</summary>
+<summary>Members (3)</summary>
+
+**`resetPluginSettings(pluginSettingsStorage, newSettings)`**
+
+Write new values into the plugin settings observables, one level of nesting deep.
+
+**Parameters**
+
+- `pluginSettingsStorage` (Object): Settings observables.
+- `newSettings` (Object): New values.
 
 **`assignResetSettingsFeature(PLUGIN_ID_string, mapSettingsToViewModel_function)`**
 
@@ -10425,7 +3030,67 @@ Builds the plugin's URLs and calls its blueprint routes.
 - `baseUrl` (string): OctoPrint's base URL.
 
 <details>
-<summary>Members (53)</summary>
+<summary>Members (59)</summary>
+
+**`_buildRequestQuery(data)`**
+
+Build a URL query string from a data object; a string is returned as-is.
+
+**Parameters**
+
+- `data` (Object|string): Query values.
+
+**Returns (string):** Query string.
+
+**`_addApiKeyIfNecessary(urlContext)`**
+
+Append the UI API key to a URL, if there is one.
+
+**Parameters**
+
+- `urlContext` (string): URL.
+
+**Returns (string):** URL with the API key.
+
+**`_buildPluginUrl(path)`**
+
+Return the URL of a plugin route.
+
+**Parameters**
+
+- `path` (string): Route path.
+
+**Returns (string):** URL.
+
+**`_buildFetchOptions(options)`**
+
+Build fetch() options with OctoPrint's request headers.
+
+**Parameters**
+
+- `options` (Object): Method, body and headers.
+
+**Returns (Object):** Fetch options.
+
+**`_callApi(url, options, onDone, onFail)`**
+
+Call a plugin route with fetch() and hand the JSON result to the callbacks.
+
+**Parameters**
+
+- `url` (string): URL.
+- `options` (Object): Request options.
+- `onDone` (Function): Called with the response data.
+- `onFail` (Function): Called on failure.
+
+**`_callSpoolmanDb(path, callback)`**
+
+Call a SpoolmanDB route once for all callers waiting on the same path.
+
+**Parameters**
+
+- `path` (string): Route path with query.
+- `callback` (Function): Called with the response.
 
 **`getExportUrl(exportType, databaseInUse)`**
 
@@ -10759,7 +3424,7 @@ Saving goes through POST /spool (callCreateSpool), not /saveSpool, because only 
 answers with the new database id - which the NFC step needs to put on the tag.
 
 <details>
-<summary>Members (24)</summary>
+<summary>Members (47)</summary>
 
 **`addColor()`**
 
@@ -10769,6 +3434,31 @@ Adds a color slot for a multi-color spool.
 
 Removes the last color slot.
 
+**`_spoolmanEnabled()`**
+
+Check whether the SpoolmanDB catalog is enabled.
+
+**Returns (boolean):** True if enabled.
+
+**`_mergeCatalogValues(existing, additional)`**
+
+Merge catalog values without duplicates, ignoring case.
+
+**Parameters**
+
+- `existing` (Array&lt;string&gt;): Values already known.
+- `additional` (Array&lt;string&gt;): Values to add.
+
+**Returns (Array&lt;string&gt;):** Merged values.
+
+**`_updateVendorGroups(spoolmanVendors)`**
+
+Group the vendor choices into local vendors and SpoolmanDB vendors.
+
+**Parameters**
+
+- `spoolmanVendors` (Array&lt;string&gt;): Vendors from SpoolmanDB.
+
 **`selectVendor(vendor)`**
 
 Takes a vendor from the catalog suggestions.
@@ -10776,6 +3466,72 @@ Takes a vendor from the catalog suggestions.
 **Parameters**
 
 - `vendor` (string): Vendor name.
+
+**`_loadSpoolmanVendors()`**
+
+Load the SpoolmanDB vendors, if the catalog is enabled.
+
+**`_loadSpoolmanProducts()`**
+
+Load the SpoolmanDB products of the chosen vendor and material.
+
+**`_loadSpoolmanMaterials(vendor)`**
+
+Load the SpoolmanDB materials of a vendor.
+
+**Parameters**
+
+- `vendor` (string): Vendor.
+
+**`_applySpoolmanTemperatures(product)`**
+
+Take the temperatures of a SpoolmanDB product, unless a tag drives the flow.
+
+**Parameters**
+
+- `product` (Object): SpoolmanDB product.
+
+**`_applySpoolmanColor(product)`**
+
+Take the color of a SpoolmanDB product, unless the color was edited.
+
+**Parameters**
+
+- `product` (Object): SpoolmanDB product.
+
+**`_applySpoolmanFinish(product)`**
+
+Take the finish of a SpoolmanDB product.
+
+**Parameters**
+
+- `product` (Object): SpoolmanDB product.
+
+**`_validSpoolmanDocumentUrl(value)`**
+
+Return a document URL of SpoolmanDB if it is a valid http(s) URL.
+
+**Parameters**
+
+- `value` (string): URL.
+
+**Returns (?string):** URL, or null.
+
+**`_applySpoolmanDocuments(product)`**
+
+Add the document links of a SpoolmanDB product to the notes, unless edited.
+
+**Parameters**
+
+- `product` (Object): SpoolmanDB product.
+
+**`_suggestDensityForMaterial(materialName)`**
+
+Suggest the density of a known material.
+
+**Parameters**
+
+- `materialName` (string): Material.
 
 **`selectedWeightUnit()`**
 
@@ -10787,6 +3543,23 @@ a captured reference.
 
 Leaves the weight step without a scale reading.
 
+**`_isTemperatureRangePairValid()`**
+
+Check that every min/max temperature pair is empty or ordered.
+
+**Returns (boolean):** True if valid.
+
+**`isPairValid(minValue, maxValue)`**
+
+Check that min is not above max; empty values are valid.
+
+**Parameters**
+
+- `minValue` (any): Minimum.
+- `maxValue` (any): Maximum.
+
+**Returns (boolean):** True if valid.
+
 **`goNext()`**
 
 Validates the current step and moves to the next one.
@@ -10794,6 +3567,14 @@ Validates the current step and moves to the next one.
 **`goBack()`**
 
 Moves to the previous step.
+
+**`_leaveCurrentStep()`**
+
+Stop what the current wizard step runs, such as weighing.
+
+**`_enterCurrentStep()`**
+
+Start what the current wizard step needs, such as the tag reader.
 
 **`applyMeasuredWeight()`**
 
@@ -10814,16 +3595,59 @@ Prefill from a template spool. Everything that describes a *specific physical sp
 
 Forgets the template spool the wizard was prefilled from.
 
+**`_findMatchingTemplateSpool(vendor, material)`**
+
+Return the template spool of a vendor and material.
+
+**Parameters**
+
+- `vendor` (?string): Vendor.
+- `material` (?string): Material.
+
+**Returns (?Object):** Template spool, or null.
+
+**`_applyU1RfidPrefill()`**
+
+Prefill the wizard from a tag read by the Snapmaker U1.
+
 **`applyReadTagValues()`**
 
 Copies the values read off a vendor tag into the wizard, then moves on. Only ever on
 an explicit click - the read result is a suggestion.
+
+**`_composeColor()`**
+
+Compose the spool color code from the chosen colors.
+
+**`_applyColorValue(colorValue)`**
+
+Take a color code into the wizard.
+
+**Parameters**
+
+- `colorValue` (string): Color code.
+
+**`_createColorPickers()`**
+
+Create the color pickers of the wizard.
+
+**`_applySuggestedColorName(colorValue)`**
+
+Set the color name suggested for a color, if there is one.
+
+**Parameters**
+
+- `colorValue` (string): Color code.
 
 **`totalCombinedWeightChanged()`**
 
 The backend stores totalWeight (filament only) and spoolWeight (empty core) separately,
 while the wizard asks for the combined weight that a scale actually shows. Keep the
 filament share in sync so the created spool has sensible values in every field.
+
+**`_syncFilamentWeight()`**
+
+Derive the filament weight from the combined weight and the spool weight.
 
 **`reviewEntry(label, value)`**
 
@@ -10952,12 +3776,24 @@ Author: Ajimaru, based on work of OllisGit
 License: AGPLv3
 
 <details>
-<summary>Members (1)</summary>
+<summary>Members (3)</summary>
 
 **`init(element, valueAccessor, allBindings)`**
 
 Binds a number input: marks typed or pasted garbage as invalid instead of letting it
 vanish, and registers the field so Save stays blocked while it is invalid.
+
+**`setInvalidFlag(isInvalid)`**
+
+Mark the input as invalid and track it in the invalid fields.
+
+**Parameters**
+
+- `isInvalid` (boolean): Whether the input is invalid.
+
+**`updateValidity()`**
+
+Update the invalid flag from the input's validity and rejected pastes.
 
 </details>
 
@@ -10966,7 +3802,45 @@ vanish, and registers the field so Save stays blocked while it is invalid.
 Edit dialog of one spool, also used to add a spool the classic way.
 
 <details>
-<summary>Members (66)</summary>
+<summary>Members (114)</summary>
+
+**`_refreshNextSpoolId()`**
+
+Load the id a new spool will get.
+
+**`_substituteDisplayNameVariables(displayName)`**
+
+Replace the \`{...}\` variables of a display name with spool values.
+
+**Parameters**
+
+- `displayName` (string): Name with variables.
+
+**Returns (string):** Name with values.
+
+**`asText(value)`**
+
+Return a value as text; empty for null or undefined.
+
+**Parameters**
+
+- `value` (any): Value.
+
+**Returns (string):** Text.
+
+**`_spoolmanEnabled()`**
+
+Check whether the SpoolmanDB catalog is enabled.
+
+**Returns (boolean):** True if enabled.
+
+**`_updateVendorGroups(spoolmanVendors)`**
+
+Group the vendor choices into local vendors and SpoolmanDB vendors.
+
+**Parameters**
+
+- `spoolmanVendors` (Array&lt;string&gt;): Vendors from SpoolmanDB.
 
 **`selectVendor(vendor)`**
 
@@ -10976,9 +3850,69 @@ Takes a vendor from the catalog suggestions.
 
 - `vendor` (string): Vendor name.
 
+**`_loadSpoolmanVendors()`**
+
+Load the SpoolmanDB vendors, if the catalog is enabled.
+
+**`_loadSpoolmanProducts()`**
+
+Load the SpoolmanDB products of the spool's vendor and material.
+
+**`_loadSpoolmanMaterials()`**
+
+Load the SpoolmanDB materials of the spool's vendor.
+
+**`_applySpoolmanTemperatures(product)`**
+
+Take the temperatures of a SpoolmanDB product, unless the U1 drives the flow.
+
+**Parameters**
+
+- `product` (Object): SpoolmanDB product.
+
+**`_applySpoolmanColor(product)`**
+
+Take the color of a SpoolmanDB product, unless the color was edited.
+
+**Parameters**
+
+- `product` (Object): SpoolmanDB product.
+
+**`_applySpoolmanFinish(product)`**
+
+Take the finish of a SpoolmanDB product.
+
+**Parameters**
+
+- `product` (Object): SpoolmanDB product.
+
+**`_applyDefaultViewMode()`**
+
+Use the configured default view mode unless the user chose one in this browser.
+
 **`toggleSimpleMode()`**
 
 Switches between the simple and the full view.
+
+**`_hasValue(rawValue)`**
+
+Check whether a field value counts as filled.
+
+**Parameters**
+
+- `rawValue` (any): Value.
+
+**Returns (boolean):** True if filled.
+
+**`_collectHiddenFieldsWithData()`**
+
+Return the fields hidden in simple mode that hold data.
+
+**Returns (Array&lt;string&gt;):** Field labels.
+
+**`_warnIfTemplateHasSimpleHiddenData()`**
+
+Warn when a template has data in fields that simple mode hides.
 
 **`switchToFullViewFromWarning()`**
 
@@ -10988,9 +3922,33 @@ Warning-dialog actions
 
 Closes the hidden fields warning and stays in the simple view.
 
+**`_snapshotSpoolInUse()`**
+
+Remember whether the edited spool is selected for a tool.
+
 **`toggleOctoScaleWeighing()`**
 
 Starts or stops the live OctoScale reading.
+
+**`_measuredGrams()`**
+
+Return the weight measured by the OctoScale.
+
+**Returns (?number):** Grams, or null.
+
+**`_numberOrNull(observable)`**
+
+Return an observable's value as number.
+
+**Parameters**
+
+- `observable` (Function): Observable.
+
+**Returns (?number):** Number, or null.
+
+**`_clearWeightEstimatedLabel()`**
+
+Remove the "weight estimated" label from the spool.
 
 **`applyMeasuredAsTotalWeight()`**
 
@@ -11042,6 +4000,10 @@ be set, so this session can only ever read, never write.
 
 Stops watching the reader.
 
+**`_applyAllReadTagValues()`**
+
+Take all values read from the tag into the spool.
+
 **`applyReadTagValues()`**
 
 Entry point bound in the template's "Use these values" button - routes to the
@@ -11077,6 +4039,40 @@ Closes the tag import dialog without importing.
 Writes only the checked rows into the form, then closes the dialog and discards the
 read result the same way the direct-apply path does.
 
+**`_isTemperatureRangePairValid(minValue, maxValue)`**
+
+Check that min is not above max; empty values are valid.
+
+**Parameters**
+
+- `minValue` (any): Minimum.
+- `maxValue` (any): Maximum.
+
+**Returns (boolean):** True if valid.
+
+**`_isEveryMandatoryFieldValid()`**
+
+Check that every mandatory field is filled.
+
+**Returns (boolean):** True if valid.
+
+**`_isEveryFilledDateFieldValid()`**
+
+Check that every filled date field has a valid date.
+
+**Returns (boolean):** True if valid.
+
+**`isEmptyOrValid(value, format)`**
+
+Check that a date is empty or matches the format.
+
+**Parameters**
+
+- `value` (string): Date text.
+- `format` (string): Moment format.
+
+**Returns (boolean):** True if valid.
+
 **`isDisplayNamePresent()`**
 
 Mandatory-field rules live in SPOOLMANAGER_UTILS so the wizard applies exactly the same ones.
@@ -11109,6 +4105,29 @@ Whether the vendor is filled in.
 
 Whether the diameter is above zero.
 
+**`_ensureTranslucentPattern(tintColor, patternIndex)`**
+
+Create the SVG pattern that shows a translucent filament color.
+
+**Parameters**
+
+- `tintColor` (string): Color.
+- `patternIndex` (number): Pattern number.
+
+**Returns (string):** Pattern id.
+
+**`_clearTranslucentPatterns()`**
+
+Remove the translucent filament patterns from the SVG.
+
+**`_reColorFilamentIcon(newColor)`**
+
+Color the filament icon with the spool colors.
+
+**Parameters**
+
+- `newColor` (string): Color code.
+
 **`initBinding(apiClient, pluginSettings, printerProfilesViewModel, printerStateViewModel)`**
 
 Keeps the API client, the plugin settings and the printer view models, and sets up
@@ -11121,11 +4140,39 @@ the weight calculation.
 - `printerProfilesViewModel` (Object): OctoPrint's printer profiles view model.
 - `printerStateViewModel` (Object): OctoPrint's printer state view model.
 
+**`closeOverwriteConfirmDialog()`**
+
+Close the overwrite confirmation dialog, if open.
+
 **`writeTagWithConfirmation()`**
 
 Resolves the pending overwrite question (if any) before writing, then writes.
 Returns without writing if a modal had to be shown - writeTag() is called from
 its onproceed instead, once the user actually confirms.
+
+**`selectedLengthUnit()`**
+
+Return the configured length unit.
+
+**Returns (string):** Unit.
+
+**`selectedWeightUnit()`**
+
+Return the configured weight unit.
+
+**Returns (string):** Unit.
+
+**`_makeUnitDisplayKo(baseKo, unitFunction, unitFactors)`**
+
+Create a computed that shows and edits a value in the selected unit.
+
+**Parameters**
+
+- `baseKo` (Function): Observable in the base unit.
+- `unitFunction` (Function): Returns the selected unit.
+- `unitFactors` (Object): Factors by unit.
+
+**Returns (Function):** Writable computed.
 
 **`addition(a, b)`**
 
@@ -11198,6 +4245,16 @@ Writes a calculated value into a field unless it is locked by the running update
 - `calcFn` (Function): addition or subtraction.
 - `calcFnArguments` (Function[]): Observables of the operands.
 
+**`getValueOrZero(x)`**
+
+Return an observable's value as number, or 0.
+
+**Parameters**
+
+- `x` (Function): Observable.
+
+**Returns (number):** Number.
+
 **`areDensityAndDiameterValid()`**
 
 Whether density and diameter allow converting weight and length.
@@ -11258,6 +4315,10 @@ Whether a change starts a new update round, and takes its lock.
 
 Nothing to do after binding; kept for the shared dialog interface.
 
+**`_createSpoolItemForEditing()`**
+
+Create the editable spool item of the dialog.
+
 **`createSpoolItemForTable(spoolData)`**
 
 Read-only SpoolItem for the table.
@@ -11267,6 +4328,14 @@ Read-only SpoolItem for the table.
 - `spoolData` (Object): Spool as sent by the server.
 
 **Returns (Object):** SpoolItem.
+
+**`_updateActiveSpoolItem(spoolData)`**
+
+Load spool data into the edited spool item.
+
+**Parameters**
+
+- `spoolData` (Object): Spool data.
 
 **`updateCatalogs(allCatalogs)`**
 
@@ -11307,15 +4376,123 @@ Fills the form from a template spool.
 
 - `spoolItem` (Object): Template SpoolItem.
 
+**`_copySpoolItemForEditing(spoolItem)`**
+
+Start a new spool as copy of another.
+
+**Parameters**
+
+- `spoolItem` (Object): Spool to copy.
+
+**`_dirtyFieldLabel(key)`**
+
+Return the label of a changed field.
+
+**Parameters**
+
+- `key` (string): Field key.
+
+**Returns (string):** Label.
+
+**`_dirtyValueToText(value)`**
+
+Return a changed value as text.
+
+**Parameters**
+
+- `value` (any): Value.
+
+**Returns (string):** Text.
+
+**`_captureFormState()`**
+
+Capture the current form values, to detect unsaved changes.
+
+**Returns (Object):** Values by field.
+
+**`_getUnsavedChanges()`**
+
+Return the fields changed since the form was loaded.
+
+**Returns (Array&lt;Object&gt;):** Changes.
+
 **`refreshUnsavedChangesFlag()`**
 
 Updates whether the form differs from what was loaded.
+
+**`_resetFormSnapshot()`**
+
+Take the current form values as unchanged state.
+
+**`_buildUnsavedChangesMessage(changes)`**
+
+Build the message listing unsaved changes (at most 12).
+
+**Parameters**
+
+- `changes` (Array&lt;Object&gt;): Changes.
+
+**Returns (string):** Message.
+
+**`_closeSpoolDialog()`**
+
+Close the spool dialog without asking.
+
+**`_confirmDiscardUnsavedChanges()`**
+
+Ask before discarding unsaved changes.
+
+**Returns (boolean):** True if the dialog may close now.
+
+**`_collectServerDifferences(currentSpool)`**
+
+Return the fields where the server's spool differs from the form.
+
+**Parameters**
+
+- `currentSpool` (Object): Spool as on the server.
+
+**Returns (Array&lt;Object&gt;):** Differences.
+
+**`_describeConflictChanges(currentSpool)`**
+
+Describe the server's changes for the conflict dialog.
+
+**Parameters**
+
+- `currentSpool` (Object): Spool as on the server.
+
+**Returns (Array&lt;string&gt;):** Descriptions.
+
+**`_applyServerSpool(serverSpool)`**
+
+Load the server's version of the spool into the form.
+
+**Parameters**
+
+- `serverSpool` (Object): Spool as on the server.
+
+**`_refreshSpoolIfChangedElsewhere(onDone)`**
+
+Reload the spool if it was changed elsewhere, then continue.
+
+**Parameters**
+
+- `[onDone]` (Function): Called afterwards.
 
 **`readTagWithCurrentSpool()`**
 
 "Read tag" on the dialog: the tag is compared against the form, so the form has to
 show the database's current state first. Sequential on purpose - the import dialog
 that follows a successful read freezes its comparison rows when it opens.
+
+**`_handleSaveConflict(conflict)`**
+
+Handle a save conflict: the spool was deleted or changed elsewhere.
+
+**Parameters**
+
+- `conflict` (Object): Conflict data.
 
 **`saveSpoolItem(options)`**
 
@@ -11420,7 +4597,7 @@ Closes the dialog and calls the close handler.
 ### `octoprint_SpoolManagerExtended/static/js/SpoolManager-OctoScale.js`
 
 <details>
-<summary>Members (4)</summary>
+<summary>Members (6)</summary>
 
 const **`OCTOSCALE_WEIGHT_POLL_INTERVAL_MS`**
 
@@ -11437,6 +4614,18 @@ HTTP without CORS headers, so the browser cannot reach it directly.
 Polling only runs while a panel is actually visible. Every start() is paired with a stop(),
 and stop() is also called from the dialogs' hide handlers - a forgotten interval would keep
 hitting the device (and the log) for as long as the browser tab stays open.
+
+**`octoscaleFirmwareTooOldReason()`**
+
+Return the message for an OctoScale firmware that is too old.
+
+**Returns (string):** Message.
+
+**`octoscaleFirmwareUnverifiedReason()`**
+
+Return the message for an OctoScale firmware that could not be checked.
+
+**Returns (string):** Message.
 
 **`octoScaleAttachFirmwareVerdict(self)`**
 
@@ -11644,14 +4833,27 @@ Writes the spool onto the tag on the reader and polls until it is written and ve
 
 ### `octoprint_SpoolManagerExtended/static/js/SpoolManager-SpoolItem.js`
 
+Knockout view model of a single spool, shared by the table, the sidebar and
+the dialogs.
+
 <details>
-<summary>Members (4)</summary>
+<summary>Members (9)</summary>
 
 const **`MATERIALS_DENSITY_MAP`**
 
 Note: depends on sources concatenation order as defined in __init__.py & performed by Octoprint.
 If it ever fails because of architectural change in Octoprint,
 consider moving these "imports" to a closure ensured to run after everything loads.
+
+**`_getValueOrZero(x)`**
+
+Return a value as number, or 0.
+
+**Parameters**
+
+- `x` (any): Value.
+
+**Returns (number):** Number.
 
 **`SpoolItem(spoolData, params)`**
 
@@ -11661,6 +4863,38 @@ One spool with an observable per field, shared by table, sidebar, edit dialog an
 
 - `spoolData` (Object): Spool as sent by the server.
 - `params` (Object): `catalogs` for the vendor, material and color lists.
+
+**`createDatePartKO(dateTimeKO)`**
+
+Create a computed for the date part of a date-time observable.
+
+**Parameters**
+
+- `dateTimeKO` (Function): Date-time observable.
+
+**Returns (Function):** Writable computed.
+
+**`createTimePartKO(dateTimeKO)`**
+
+Create a computed for the time part of a date-time observable.
+
+**Parameters**
+
+- `dateTimeKO` (Function): Date-time observable.
+
+**Returns (Function):** Writable computed.
+
+**`composeColor()`**
+
+Compose the spool color code from base and additional colors.
+
+**`onBaseColorPicked(newValue)`**
+
+Take a newly picked base color.
+
+**Parameters**
+
+- `newValue` (string): Color code.
 
 **`applyColorToEditor(colorValue)`**
 
@@ -11689,15 +4923,66 @@ License: AGPLv3
 Spool selection list used by the sidebar and the template selection.
 
 <details>
-<summary>Members (4)</summary>
+<summary>Members (11)</summary>
 
 **`registerSpoolSelectionTableComp()`**
 
 Registers the knockout component `spmx-select-spool-table`.
 
+**`_viewModelFunction(params)`**
+
+View model of the spool selection table component.
+
+**Parameters**
+
+- `params` (Object): Component parameters.
+
 **`clearFilterSelectionQuery()`**
 
 Clears the text filter.
+
+**`_loadFilterSelectionsFromBrowserStorage()`**
+
+Load the filter selections stored in the browser.
+
+**Returns (boolean):** False without local storage.
+
+**`_storeFilterSelectionsToBrowserStorage()`**
+
+Store the filter selections in the browser.
+
+**Returns (boolean):** False without local storage.
+
+**`_stringToArray(stringValues)`**
+
+Split a stored "^"-separated string into values.
+
+**Parameters**
+
+- `stringValues` (string): Stored text.
+
+**Returns (Array&lt;string&gt;):** Values.
+
+**`_arrayToString(arrayValues)`**
+
+Join values into a "^"-separated string for storage.
+
+**Parameters**
+
+- `arrayValues` (Array&lt;string&gt;): Values.
+
+**Returns (string):** Stored text.
+
+**`dateSortCallback(fieldAccessor, sortOrientation)`**
+
+Return a comparator that sorts by a date field.
+
+**Parameters**
+
+- `fieldAccessor` (Function): Returns the date of an item.
+- `sortOrientation` (string): Sort direction.
+
+**Returns (Function):** Comparator.
 
 **`sortSpoolArray(sortField, requestedSortOrder)`**
 
@@ -11718,6 +5003,10 @@ Label of a catalog filter: `(all)` or how many entries are selected.
 
 **Returns (string):** Label.
 
+**`_executeFilter()`**
+
+Apply the filter selection to the spool list.
+
 </details>
 
 ### `octoprint_SpoolManagerExtended/static/js/SpoolManager-mqtt.js`
@@ -11731,7 +5020,7 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (9)</summary>
+<summary>Members (11)</summary>
 
 **`slugify(value)`**
 
@@ -11831,9 +5120,23 @@ Knockout adapter the shared tab template binds to.
 
 **Returns (Object):** Computed fields and `refresh()` for the template.
 
+**`setting(key)`**
+
+Return the value of an MQTT setting by its logical key.
+
+**Parameters**
+
+- `key` (string): Logical key, mapped to a setting name by \`options.keys\`.
+
+**Returns (any):** The setting observable, or null if it is missing.
+
 **`refresh()`**
 
 Load the MQTT status and the instance-name placeholder from the plugin.
+
+**`done()`**
+
+Clear the refreshing flag once the status request has finished.
 
 </details>
 
@@ -11846,6 +5149,21 @@ messages from the server.
 Author: Ajimaru, based on work of OllisGit
 License: AGPLv3
 
+<details>
+<summary>Members (1)</summary>
+
+**`window.spmSpoolColorCss(color)`**
+
+Return the CSS background of a spool color, multi-color as gradient.
+
+**Parameters**
+
+- `color` (any): Color code or observable.
+
+**Returns (string):** CSS value.
+
+</details>
+
 #### `SpoolManagerExtendedViewModel(parameters)`
 
 Spool table, sidebar, dialogs and the plugin's settings page.
@@ -11855,7 +5173,23 @@ Spool table, sidebar, dialogs and the plugin's settings page.
 - `parameters` (Array): loginStateViewModel, settingsViewModel, printerStateViewModel, filesViewModel and printerProfilesViewModel.
 
 <details>
-<summary>Members (87)</summary>
+<summary>Members (106)</summary>
+
+**`loadSettingsFromBrowserStore()`**
+
+Load the table settings stored in the browser.
+
+**Returns (boolean):** False without local storage.
+
+**`formatAnalysisFileSize(bytes)`**
+
+Format a file size for the upload analysis list.
+
+**Parameters**
+
+- `bytes` (number): Size.
+
+**Returns (string):** Size text.
 
 **`showPrinterFileAnalysisStarted(path, size)`**
 
@@ -11875,6 +5209,16 @@ Removes the file analysis notice.
 Typs: error
 Thin delegate: the actual toast (including the dedupe logic) lives in common/dialogs.js
 so that other files can raise the same kind of notification without a viewmodel reference.
+
+**`getUrlParameter(sParam)`**
+
+Return a parameter of the page URL.
+
+**Parameters**
+
+- `sParam` (string): Parameter name.
+
+**Returns (string|boolean|undefined):** Value; true without value.
 
 **`reloadQRCodePreviewImage()`**
 
@@ -11905,6 +5249,14 @@ The database settings from the dialog, to test or use them before saving.
 **`testDatabaseConnection()`**
 
 Tests the external database settings from the dialog.
+
+**`applyFirmwareVerdict(responseData)`**
+
+Take the OctoScale firmware check result.
+
+**Parameters**
+
+- `responseData` (Object): Server response.
 
 **`testOctoScaleConnection()`**
 
@@ -11990,6 +5342,50 @@ auto-downloads). See the createImportBackup route.
 
 Upgrades the database scheme after a backup.
 
+**`_runDatabaseSchemeUpgrade(isExternal)`**
+
+Upgrade the database schema after downloading a backup.
+
+**Parameters**
+
+- `isExternal` (boolean): Whether the external database is upgraded.
+
+**`handleUpgradeResponse(responseData)`**
+
+Show the result of the schema upgrade.
+
+**Parameters**
+
+- `responseData` (Object): Server response.
+
+**`handleDownloadError(error)`**
+
+Stop the upgrade because the backup download failed.
+
+**Parameters**
+
+- `error` (any): Error.
+
+**`pad(value)`**
+
+Pad a number below ten with a leading zero.
+
+**Parameters**
+
+- `value` (number): Number to pad.
+
+**Returns (string):** Two-digit number.
+
+**`formatFileSize(bytes)`**
+
+Format a file size in B, KB or MB.
+
+**Parameters**
+
+- `bytes` (number): Size.
+
+**Returns (string):** Size text.
+
 **`selectAllLegacyFiles()`**
 
 Ticks every file of the old SpoolManager to copy.
@@ -12032,6 +5428,15 @@ Closes the database migration dialog.
 
 Copies the ticked files of the old SpoolManager.
 
+**`_runLegacyMigration(overwriteExisting, fileNames)`**
+
+Migrate the data of the previous SpoolManager install.
+
+**Parameters**
+
+- `overwriteExisting` (boolean): Replace existing spools.
+- `fileNames` (Array&lt;string&gt;): Files to migrate.
+
 **`showLegacySettingsDialog()`**
 
 Opens the settings migration dialog with both plugins side by side.
@@ -12052,6 +5457,16 @@ each from the tab it was started in
 **`undoLegacySettingsAction()`**
 
 Undoes the last settings migration.
+
+**`_undoLegacyMigration(undoKind, title, message)`**
+
+Ask, then undo the legacy migration.
+
+**Parameters**
+
+- `undoKind` (string): "database" or "settings".
+- `title` (string): Dialog title.
+- `message` (string): Dialog message.
 
 **`getDatabaseDumpExportUrl()`**
 
@@ -12079,9 +5494,25 @@ Takes the `.db` file chosen for restore.
 
 Restores the local database from the chosen file after a safety backup.
 
+**`_runDBRestoreFromUpload()`**
+
+Restore the local database from the uploaded file, after a backup.
+
+**`runDbRestore()`**
+
+Send the uploaded database file to the server.
+
 **`performSQLImportFromUpload()`**
 
 Imports the chosen SQL dump after a safety backup.
+
+**`_runSQLImportFromUpload()`**
+
+Import the uploaded SQL dump into the external database, after a backup.
+
+**`runSqlImport()`**
+
+Send the uploaded SQL dump to the server.
 
 **`reloadStorageMetaData()`**
 
@@ -12114,6 +5545,10 @@ Resolves with true when the import may proceed - non-replace modes resolve immed
 
 Imports the chosen CSV file after a safety backup.
 
+**`_runCSVImportFromUpload()`**
+
+Import the uploaded CSV file, after a backup.
+
 **`checkExcludedFromTemplateCopy(fieldName)`**
 
 template stuff
@@ -12138,6 +5573,31 @@ Shows what the selected job needs against the selected spools.
 
 - `requiredFilament` (Object): Result of the remaining check.
 
+**`formatSpoolsWithWeightInSidebar(filament)`**
+
+Format the required filament of a tool for the sidebar.
+
+**Parameters**
+
+- `filament` (Object): Filament of a tool.
+
+**Returns (string):** Text.
+
+**`replaceFilamentView()`**
+
+Replace OctoPrint's filament list in the state panel by the plugin's view.
+
+**`koText(text)`**
+
+Escape a text for a Knockout string literal inside an HTML
+attribute.
+
+**Parameters**
+
+- `text` (string): Text.
+
+**Returns (string):** Escaped text.
+
 **`deselectSpoolForSidebar(toolIndex)`**
 
 Removes the spool from a tool.
@@ -12146,11 +5606,25 @@ Removes the spool from a tool.
 
 - `toolIndex` (number): Tool.
 
+**`_isLazySelectorEnabled()`**
+
+Check whether the lazy spool selector is enabled.
+
+**Returns (boolean):** True if enabled.
+
 **`updateAvailableSpoolSlots()`**
 
 Resizes the sidebar spool slots to match the printer profile's extruder count.
 
 **Returns (boolean):** True if empty slots were added.
+
+**`_applySelectedSpoolsData(spoolsData)`**
+
+Show the selected spools in the sidebar.
+
+**Parameters**
+
+- `spoolsData` (Array&lt;Object&gt;): Spool per tool.
 
 **`loadCurrentSelectedSpoolsData(doneHandler)`**
 
@@ -12203,6 +5677,16 @@ Weight with its display unit.
 
 **Returns (string):** Text.
 
+**`_buildRemainingText(spoolItem)`**
+
+Build the remaining filament text of a spool.
+
+**Parameters**
+
+- `spoolItem` (Object): Spool.
+
+**Returns (string):** Text.
+
 **`remainingText(spoolItem)`**
 
 Remaining weight and length of a spool, such as `(587.5g, 196980mm)`.
@@ -12213,9 +5697,61 @@ Remaining weight and length of a spool, such as `(587.5g, 196980mm)`.
 
 **Returns (string):** Text.
 
+**`_isLengthAttribute(attribute)`**
+
+Check whether a tooltip attribute is a length.
+
+**Parameters**
+
+- `attribute` (string): Attribute name.
+
+**Returns (boolean):** True for lengths.
+
+**`_isWeightAttribute(attribute)`**
+
+Check whether a tooltip attribute is a weight.
+
+**Parameters**
+
+- `attribute` (string): Attribute name.
+
+**Returns (boolean):** True for weights.
+
+**`_formatTooltipAttribute(rawValue, attribute, fallbackUnit)`**
+
+Format a tooltip value according to its attribute.
+
+**Parameters**
+
+- `rawValue` (any): Value.
+- `attribute` (string): Attribute name.
+- `fallback` (string): Text for missing values.
+
+**Returns (string):** Text.
+
 **`buildTooltipForSpoolItem(spoolItem, textPrefix, attribute, unit, textPrefix2, attribute2, unit2)`**
 
 Tooltip with one or two attributes of a spool.
+
+**`_currentSpoolInTool(toolIndex)`**
+
+Return the spool selected for a tool.
+
+**Parameters**
+
+- `toolIndex` (number): Tool index.
+
+**Returns (?Object):** Spool, or null.
+
+**`_findToolHoldingSpool(databaseId)`**
+
+Return the tool a spool is selected for.
+
+**Parameters**
+
+- `databaseId` (number): Spool id.
+
+**Returns (number):** Tool index, or -1.
 
 **`selectSpoolForSidebar(toolIndex, spoolItem)`**
 
@@ -12252,6 +5788,10 @@ Opens the spool selection for a tool.
 - `toolIndex` (number): Tool.
 - `spoolItem` (Object): Spool loaded now.
 
+**`_notifySchemeUpgradeNeeded()`**
+
+Tell the user that the database schema is outdated.
+
 **`addNewSpool()`**
 
 Opens the classic edit dialog for a new spool.
@@ -12260,13 +5800,56 @@ Opens the classic edit dialog for a new spool.
 
 Guided alternative to the dialog above, reached through the dropdown next to "+ Add Spool".
 
+**`_showU1RfidUnknownTagPopUp(data)`**
+
+Offer to assign an unknown tag read by the U1 to a spool.
+
+**Parameters**
+
+- `data` (Object): Tag data.
+
+**`_openSpoolToAssignU1Tag(toolIndex, selectedSpool, tagEntry)`**
+
+Open the spool dialog to assign a U1 tag.
+
+**Parameters**
+
+- `toolIndex` (number): Tool index.
+- `selectedSpool` (?Object): Spool to assign the tag to.
+- `data` (Object): Tag data.
+
+**`_showU1RfidSelectionPopUp(data)`**
+
+Show which spool the U1 selected from its tag.
+
+**Parameters**
+
+- `data` (Object): Selection data.
+
 **`generateInventoryReport(reportFormat)`**
 
 Downloads an inventory report (pdf/csv/xlsx) honoring the current tab filter/sort state.
 
+</details>
+
+#### `TableAttributeVisibility()`
+
+Visibility of the spool table columns.
+
+<details>
+<summary>Members (20)</summary>
+
 **`initTableVisibilities()`**
 
 Restores the table's visible columns from the browser storage.
+
+**`assignVisibility(attributeName)`**
+
+Load the visibility of a table column, default visible.
+
+**Parameters**
+
+- `attributeName` (string): Column attribute.
 
 **`handleNoteClick(event)`**
 
@@ -12284,10 +5867,47 @@ Opens the edit dialog of a spool.
 
 - `selectedSpoolItem` (Object): SpoolItem.
 
+**`newStartPrintFunction()`**
+
+Replacement of the print button action: check the spools before printing.
+
+**`buildSpoolLabel(item, withToolPrefix)`**
+
+Build the label of a spool in a warning.
+
+**Parameters**
+
+- `item` (Object): Warning item.
+- `[withToolPrefix]` (boolean): Prefix the tool index.
+
+**Returns (string):** Label.
+
+**`askNoSpoolSelected()`**
+
+Ask whether to print although tools have no spool.
+
+**Returns (Promise&lt;boolean&gt;):** True to go on.
+
+**`askFilamentNotEnough()`**
+
+Ask whether to print although a spool has too little filament.
+
+**Returns (Promise&lt;boolean&gt;):** True to go on.
+
+**`askReminderSpoolSelection()`**
+
+Remind the user to check the selected spools.
+
+**Returns (Promise&lt;boolean&gt;):** True to go on.
+
 **`api_getSelectedSpoolInformations()`**
 
 ////////////////////////////////////////////////////////////////////////////////////// PUBLIC VIEWMODEL - APIs
 e.g. for CostEstaminator-Plugin
+
+**`onStartup()`**
+
+Replace the filament view once OctoPrint has started.
 
 **`onBeforeBinding()`**
 
@@ -12316,6 +5936,15 @@ Loads the table on the first visit when lazy loading is on.
 **Parameters**
 
 - `next` (string): Tab shown next.
+
+**`_showQRCodeSelectionPopUp(status, spoolData)`**
+
+Show the result of a spool selection by QR code.
+
+**Parameters**
+
+- `status` (string): Selection status.
+- `spoolData` (?Object): Selected spool.
 
 **`onAfterTabChange()`**
 
@@ -12354,12 +5983,27 @@ changes.
 - `storageKeyPrefix` (string): Prefix of the browser storage keys.
 
 <details>
-<summary>Members (14)</summary>
+<summary>Members (16)</summary>
+
+**`_evalFilter(allItems, selectedItems)`**
+
+Return ["all"] if every item is selected, else the selected items.
+
+**Parameters**
+
+- `allItems` (Array): All items.
+- `selectedItems` (Array): Selected items.
+
+**Returns (Array):** Filter values.
 
 **`buildTableQuery()`**
 
 Builds the query object describing the current sort/filter state.
 Reused by the table loader and by external consumers (e.g. inventory report export).
+
+**`_loadItems()`**
+
+Load the current table page, unless loading is disabled.
 
 **`reloadItems()`**
 
@@ -12458,7 +6102,7 @@ Shows the next page.
 Defined without specifier to be globally accessible
 
 <details>
-<summary>Members (2)</summary>
+<summary>Members (7)</summary>
 
 **`create(container, options)`**
 
@@ -12470,6 +6114,43 @@ Creates a picker inside the given container.
 - `[options]` (Object): { initialColor: "#rrggbb" }
 
 **Returns (Object):** { selectedColor: ko.observable, destroy: function }
+
+**`buildSlider(label, max)`**
+
+Build a labelled slider of the color picker.
+
+**Parameters**
+
+- `label` (string): Label.
+- `max` (number): Maximum value.
+
+**Returns (Object):** Row and input elements.
+
+**`renderColor(hexValue, options)`**
+
+Show a color in the picker's swatch, hex input and sliders.
+
+**Parameters**
+
+- `hexValue` (string): Color.
+- `[options]` (Object): \`skipHexInput\`, \`skipSliders\`.
+
+**`commitColor(hexValue, renderOptions)`**
+
+Take a color: normalize it, show it and pass it to the observable.
+
+**Parameters**
+
+- `hexValue` (string): Color.
+- `[renderOptions]` (Object): Options for renderColor.
+
+**`closeMenu()`**
+
+Close the color picker menu.
+
+**`onSliderInput()`**
+
+Take the color set with the HSL sliders.
 
 **`destroy()`**
 
@@ -12486,7 +6167,7 @@ Defined without specifier to be globally accessible
 Defined without specifier to be globally accessible
 
 <details>
-<summary>Members (9)</summary>
+<summary>Members (10)</summary>
 
 **`escapeHtml(value)`**
 
@@ -12509,6 +6190,14 @@ were "\n- " joined plain text.
 Internal: wraps showConfirmationDialog in a promise.
 Resolves with the pressed proceed-button index, or null when cancelled/dismissed.
 Never rejects, so call sites do not need a .catch().
+
+**`settle(value)`**
+
+Resolve the dialog's promise once.
+
+**Parameters**
+
+- `value` (any): Result.
 
 **`confirm(options)`**
 
@@ -12560,7 +6249,7 @@ note links and vendor tag data. Defined without specifier to be globally accessi
 `SPOOLMANAGER_UTILS`.
 
 <details>
-<summary>Members (37)</summary>
+<summary>Members (42)</summary>
 
 **`getDateFromAttribute(data, attributeName)`**
 
@@ -12775,6 +6464,15 @@ so there is exactly one place that owns the derivation rule.
 `options.applyColor` receives the composed color code, because the two dialogs
 drive their color pickers differently.
 
+**`setIfPresent(fieldName, value)`**
+
+Set a spool field unless the tag value is empty.
+
+**Parameters**
+
+- `fieldName` (string): Field.
+- `value` (any): Tag value.
+
 **`applyTagFieldsToSpoolItem(spoolItem, fields, uid, rfidTagKey, options)`**
 
 Applies vendor tag fields (from POST /octoscale/readTag) onto a spool item.
@@ -12784,6 +6482,15 @@ takes the Snapmaker U1's own metadata keys (HOTEND_MAX_TEMP, RGB_1, ...), this o
 takes the flat camelCase field names the backend already speaks - the same names
 _buildFullSpoolPayload() writes to a tag. Same "suggestion, not a takeover" rule:
 only fields the tag actually carries are written, nothing is ever cleared.
+
+**`setIfPresent(fieldName, value)`**
+
+Set a spool field unless the tag value is empty.
+
+**Parameters**
+
+- `fieldName` (string): Field.
+- `value` (any): Tag value.
 
 **`applySelectedTagFieldsToSpoolItem(spoolItem, fields, selectedKeys, uid, rfidTagKey, options)`**
 
@@ -12798,6 +6505,35 @@ applyTagFieldsToSpoolItem: that one's "suggestion, not a takeover" semantics
 flow, but would make an unchecked box indistinguishable from a tag that simply didn't
 carry that field - the selection has to be checked *before* falling back to "tag
 didn't have it", not folded into the same condition.
+
+**`isSelected(key)`**
+
+Check whether a field is in the selected list.
+
+**Parameters**
+
+- `key` (string): Field.
+
+**Returns (boolean):** True if selected.
+
+**`isSelected(key)`**
+
+Check whether a field is selected in the selection map.
+
+**Parameters**
+
+- `key` (string): Field.
+
+**Returns (boolean):** True if selected.
+
+**`setIfSelected(fieldName, value)`**
+
+Set a spool field if it is selected and the tag value is not empty.
+
+**Parameters**
+
+- `fieldName` (string): Field.
+- `value` (any): Tag value.
 
 **`buildColorName(colorValue)`**
 
