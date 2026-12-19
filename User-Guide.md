@@ -13,7 +13,8 @@ The interface follows OctoPrint's language setting; English and German are inclu
 ## Requirements
 
 - **OctoPrint 2.0.0 or newer.** The plugin does not load on a 1.x core.
-- **Python 3.9 to 3.15**, the versions OctoPrint 2.x runs on.
+- **Python 3.10 to 3.15.** OctoPrint 2.x also runs on 3.9, but the PDF export of the
+  inventory report (reportlab) needs 3.10 or newer.
 - Optional: an [OctoScale](https://github.com/Ajimaru/OctoScale) (firmware 0.0.6 or newer) for
   weighing and NFC tags, and [OctoPrint-MQTT](https://plugins.octoprint.org/plugins/mqtt/)
   for [MQTT](MQTT).
@@ -28,14 +29,14 @@ printers through the Bambu connector (such as Snapmaker U1 and A1 mini).
 
 ## Sidebar
 
-![Sidebar with the spools of two tools](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/f8f65020bd00bd6d3f91971609242e82efc7677c/assets/img/sidebar.png)
+![Sidebar with the spools of two tools](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/0140f516ba959f8f06bb911c806b8676ce396f03/assets/img/sidebar.png)
 
 The **Spools** panel shows one line per tool of the printer profile: the selected spool with
 its color, material, name and vendor, the remaining weight and length, and a bar for what is
 left. The buttons edit the spool, remove it from the tool (✖) and open the spool selection
 (…).
 
-![Select Spool dialog](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/f8f65020bd00bd6d3f91971609242e82efc7677c/assets/img/select-spool.png)
+![Select Spool dialog](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/0140f516ba959f8f06bb911c806b8676ce396f03/assets/img/select-spool.png)
 
 The selection lists the spools with what is left and when they were last and first used. A
 text filter, sorting and filters by material, vendor and color narrow the list; empty and
@@ -43,7 +44,7 @@ inactive spools are hidden by default. Clicking a spool loads it into the tool.
 
 ## Spool table
 
-![Spool table on the SpoolManager tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/f8f65020bd00bd6d3f91971609242e82efc7677c/assets/img/spool-table.png)
+![Spool table on the SpoolManager tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/0140f516ba959f8f06bb911c806b8676ce396f03/assets/img/spool-table.png)
 
 The **SpoolManager** tab lists all spools: name and vendor, color and material, last and
 first use, remaining and used weight (with the share used) and the note.
@@ -59,7 +60,7 @@ first use, remaining and used weight (with the share used) and the note.
 
 ## Adding a spool
 
-![Add Spool Wizard, first step](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/f8f65020bd00bd6d3f91971609242e82efc7677c/assets/img/wizard-start.png)
+![Add Spool Wizard, first step](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/0140f516ba959f8f06bb911c806b8676ce396f03/assets/img/wizard-start.png)
 
 The wizard asks first how much you want to fill in: **Essentials only** (name, color,
 material, filament properties and weight) or **All details** (adds temperatures, purchase
@@ -68,7 +69,7 @@ temperatures, purchase and further details, and a review. With an OctoScale and 
 reading on, a first step reads the manufacturer tag of the spool and fills in what it
 carries; a last step writes the new spool onto an NFC tag.
 
-![Weight step of the wizard with a live OctoScale reading](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/f8f65020bd00bd6d3f91971609242e82efc7677c/assets/img/wizard-weight.png)
+![Weight step of the wizard with a live OctoScale reading](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/0140f516ba959f8f06bb911c806b8676ce396f03/assets/img/wizard-weight.png)
 
 In the weight step the total weight is the full spool as it comes off the scale (empty spool
 plus filament). With an OctoScale, **Read weight** shows the live reading, **Tare** zeroes
@@ -76,7 +77,7 @@ the scale and **Use this value** takes the reading.
 
 ## Editing a spool
 
-![Edit dialog in the simple view, with a live OctoScale reading](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/f8f65020bd00bd6d3f91971609242e82efc7677c/assets/img/edit-spool.png)
+![Edit dialog in the simple view, with a live OctoScale reading](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/0140f516ba959f8f06bb911c806b8676ce396f03/assets/img/edit-spool.png)
 
 The edit dialog opens in the **Simple view** (switchable in
 [Configuration](Configuration#general)): name, color (with rainbow and transparent
@@ -87,7 +88,7 @@ The **Full view** adds temperatures and offsets, flow rate compensation, drying,
 code and database ID, use and purchase dates, cost, serial and batch number, and the weight
 calculation:
 
-![Edit dialog in the full view](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/f8f65020bd00bd6d3f91971609242e82efc7677c/assets/img/edit-spool-full.png)
+![Edit dialog in the full view](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/0140f516ba959f8f06bb911c806b8676ce396f03/assets/img/edit-spool-full.png)
 
 - **Auto calculation for** picks which value follows from the others (for example the
   combined weight of spool and filament); that field cannot be edited.
@@ -103,7 +104,7 @@ calculation:
 
 ## Printing
 
-![Confirmation of the spools before a print starts](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/f8f65020bd00bd6d3f91971609242e82efc7677c/assets/img/print-start-check.png)
+![Confirmation of the spools before a print starts](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/0140f516ba959f8f06bb911c806b8676ce396f03/assets/img/print-start-check.png)
 
 When a print is started in OctoPrint, the plugin checks the job against the selected
 spools (each check can be turned off in [Configuration](Configuration#general)):
