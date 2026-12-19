@@ -1,10 +1,10 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`5d57b57`](https://github.com/Ajimaru/OctoPrint-SpoolManagerExtended/commit/5d57b57621bf3f25bfab92985932c7c1a36dc2d9)
+> Generated from the Python docstrings and JSDoc comments at commit [`f8f6502`](https://github.com/Ajimaru/OctoPrint-SpoolManagerExtended/commit/f8f65020bd00bd6d3f91971609242e82efc7677c)
 > on every wiki sync. Edit the source code, not this page.
 
-**Python:** [`octoprint_SpoolManagerExtended.DatabaseManager`](#octoprint_spoolmanagerextendeddatabasemanager) · [`octoprint_SpoolManagerExtended.MqttManager`](#octoprint_spoolmanagerextendedmqttmanager) · [`octoprint_SpoolManagerExtended.PrinterUploadAnalysis`](#octoprint_spoolmanagerextendedprinteruploadanalysis) · [`octoprint_SpoolManagerExtended.U1RfidManager`](#octoprint_spoolmanagerextendedu1rfidmanager) · [`octoprint_SpoolManagerExtended.WrappedLoggingHandler`](#octoprint_spoolmanagerextendedwrappedlogginghandler) · [`octoprint_SpoolManagerExtended`](#octoprint_spoolmanagerextended) · [`octoprint_SpoolManagerExtended.api.SpoolManagerAPI`](#octoprint_spoolmanagerextendedapispoolmanagerapi) · [`octoprint_SpoolManagerExtended.api.Transformer`](#octoprint_spoolmanagerextendedapitransformer) · [`octoprint_SpoolManagerExtended.common.CSVExportImporter`](#octoprint_spoolmanagerextendedcommoncsvexportimporter) · [`octoprint_SpoolManagerExtended.common.ErrorMessages`](#octoprint_spoolmanagerextendedcommonerrormessages) · [`octoprint_SpoolManagerExtended.common.EventBusKeys`](#octoprint_spoolmanagerextendedcommoneventbuskeys) · [`octoprint_SpoolManagerExtended.common.FilamentDatabaseService`](#octoprint_spoolmanagerextendedcommonfilamentdatabaseservice) · [`octoprint_SpoolManagerExtended.common.FilamentTagBinary`](#octoprint_spoolmanagerextendedcommonfilamenttagbinary) · [`octoprint_SpoolManagerExtended.common.FilamentTagConstants`](#octoprint_spoolmanagerextendedcommonfilamenttagconstants) · [`octoprint_SpoolManagerExtended.common.FilamentTagKeys`](#octoprint_spoolmanagerextendedcommonfilamenttagkeys) · [`octoprint_SpoolManagerExtended.common.FilamentTagModel`](#octoprint_spoolmanagerextendedcommonfilamenttagmodel) · [`octoprint_SpoolManagerExtended.common.FilamentTagNdef`](#octoprint_spoolmanagerextendedcommonfilamenttagndef) · [`octoprint_SpoolManagerExtended.common.FilamentTagParsers`](#octoprint_spoolmanagerextendedcommonfilamenttagparsers) · [`octoprint_SpoolManagerExtended.common.FilamentTagReader`](#octoprint_spoolmanagerextendedcommonfilamenttagreader) · [`octoprint_SpoolManagerExtended.common.FilamentTagToSpool`](#octoprint_spoolmanagerextendedcommonfilamenttagtospool) · [`octoprint_SpoolManagerExtended.common.InventoryReport`](#octoprint_spoolmanagerextendedcommoninventoryreport) · [`octoprint_SpoolManagerExtended.common.NoteSanitizer`](#octoprint_spoolmanagerextendedcommonnotesanitizer) · [`octoprint_SpoolManagerExtended.common.OctoScaleFirmware`](#octoprint_spoolmanagerextendedcommonoctoscalefirmware) · [`octoprint_SpoolManagerExtended.common.OctoScaleUrl`](#octoprint_spoolmanagerextendedcommonoctoscaleurl) · [`octoprint_SpoolManagerExtended.common.OctoScaleWeight`](#octoprint_spoolmanagerextendedcommonoctoscaleweight) · [`octoprint_SpoolManagerExtended.common.OpenPrintTag`](#octoprint_spoolmanagerextendedcommonopenprinttag) · [`octoprint_SpoolManagerExtended.common.RfidKeyCollision`](#octoprint_spoolmanagerextendedcommonrfidkeycollision) · [`octoprint_SpoolManagerExtended.common.RfidTeachIn`](#octoprint_spoolmanagerextendedcommonrfidteachin) · [`octoprint_SpoolManagerExtended.common.SettingsKeys`](#octoprint_spoolmanagerextendedcommonsettingskeys) · [`octoprint_SpoolManagerExtended.common.StringUtils`](#octoprint_spoolmanagerextendedcommonstringutils) · [`octoprint_SpoolManagerExtended.common.TagFormats`](#octoprint_spoolmanagerextendedcommontagformats) · [`octoprint_SpoolManagerExtended.common.TigerTagIdService`](#octoprint_spoolmanagerextendedcommontigertagidservice) · [`octoprint_SpoolManagerExtended.common.UnverifiableSpoolId`](#octoprint_spoolmanagerextendedcommonunverifiablespoolid) · [`octoprint_SpoolManagerExtended.models.BaseModel`](#octoprint_spoolmanagerextendedmodelsbasemodel) · [`octoprint_SpoolManagerExtended.models.PluginMetaDataModel`](#octoprint_spoolmanagerextendedmodelspluginmetadatamodel) · [`octoprint_SpoolManagerExtended.models.SpoolModel`](#octoprint_spoolmanagerextendedmodelsspoolmodel) · [`octoprint_SpoolManagerExtended.mqttcore`](#octoprint_spoolmanagerextendedmqttcore) · [`octoprint_SpoolManagerExtended.newodometer`](#octoprint_spoolmanagerextendednewodometer) · [`octoprint_SpoolManagerExtended.test.test_AdminDatabaseOperations`](#octoprint_spoolmanagerextendedtesttest_admindatabaseoperations) · [`octoprint_SpoolManagerExtended.test.test_AllowedToPrintWithoutMetadata`](#octoprint_spoolmanagerextendedtesttest_allowedtoprintwithoutmetadata) · [`octoprint_SpoolManagerExtended.test.test_CatalogFilters`](#octoprint_spoolmanagerextendedtesttest_catalogfilters) · [`octoprint_SpoolManagerExtended.test.test_DatabaseConnectionThreads`](#octoprint_spoolmanagerextendedtesttest_databaseconnectionthreads) · [`octoprint_SpoolManagerExtended.test.test_DatabaseManager`](#octoprint_spoolmanagerextendedtesttest_databasemanager) · [`octoprint_SpoolManagerExtended.test.test_DumpImportValidation`](#octoprint_spoolmanagerextendedtesttest_dumpimportvalidation) · [`octoprint_SpoolManagerExtended.test.test_ErrorMessages`](#octoprint_spoolmanagerextendedtesttest_errormessages) · [`octoprint_SpoolManagerExtended.test.test_FilamentDatabaseService`](#octoprint_spoolmanagerextendedtesttest_filamentdatabaseservice) · [`octoprint_SpoolManagerExtended.test.test_FilamentTagParsers`](#octoprint_spoolmanagerextendedtesttest_filamenttagparsers) · [`octoprint_SpoolManagerExtended.test.test_FilamentTagToSpool`](#octoprint_spoolmanagerextendedtesttest_filamenttagtospool) · [`octoprint_SpoolManagerExtended.test.test_FirstStart`](#octoprint_spoolmanagerextendedtesttest_firststart) · [`octoprint_SpoolManagerExtended.test.test_JobUsageAcrossPauses`](#octoprint_spoolmanagerextendedtesttest_jobusageacrosspauses) · [`octoprint_SpoolManagerExtended.test.test_LegacyMigration`](#octoprint_spoolmanagerextendedtesttest_legacymigration) · [`octoprint_SpoolManagerExtended.test.test_LoadSpoolsByQueryValidation`](#octoprint_spoolmanagerextendedtesttest_loadspoolsbyqueryvalidation) · [`octoprint_SpoolManagerExtended.test.test_MoonrakerFilamentMetaData`](#octoprint_spoolmanagerextendedtesttest_moonrakerfilamentmetadata) · [`octoprint_SpoolManagerExtended.test.test_MoonrakerPrintUsage`](#octoprint_spoolmanagerextendedtesttest_moonrakerprintusage) · [`octoprint_SpoolManagerExtended.test.test_MqttManager`](#octoprint_spoolmanagerextendedtesttest_mqttmanager) · [`octoprint_SpoolManagerExtended.test.test_NoteSanitizer`](#octoprint_spoolmanagerextendedtesttest_notesanitizer) · [`octoprint_SpoolManagerExtended.test.test_NumericFieldValidation`](#octoprint_spoolmanagerextendedtesttest_numericfieldvalidation) · [`octoprint_SpoolManagerExtended.test.test_OctoScaleFirmware`](#octoprint_spoolmanagerextendedtesttest_octoscalefirmware) · [`octoprint_SpoolManagerExtended.test.test_OctoScaleFirmwareCache`](#octoprint_spoolmanagerextendedtesttest_octoscalefirmwarecache) · [`octoprint_SpoolManagerExtended.test.test_OctoScaleUrl`](#octoprint_spoolmanagerextendedtesttest_octoscaleurl) · [`octoprint_SpoolManagerExtended.test.test_OpenPrintTag`](#octoprint_spoolmanagerextendedtesttest_openprinttag) · [`octoprint_SpoolManagerExtended.test.test_PauseByPrinterState`](#octoprint_spoolmanagerextendedtesttest_pausebyprinterstate) · [`octoprint_SpoolManagerExtended.test.test_PlainGcodeFilamentMetaData`](#octoprint_spoolmanagerextendedtesttest_plaingcodefilamentmetadata) · [`octoprint_SpoolManagerExtended.test.test_PrintUsageEventPayload`](#octoprint_spoolmanagerextendedtesttest_printusageeventpayload) · [`octoprint_SpoolManagerExtended.test.test_PrinterUploadAnalysis`](#octoprint_spoolmanagerextendedtesttest_printeruploadanalysis) · [`octoprint_SpoolManagerExtended.test.test_ProgressPrintUsage`](#octoprint_spoolmanagerextendedtesttest_progressprintusage) · [`octoprint_SpoolManagerExtended.test.test_ReadTagMatch`](#octoprint_spoolmanagerextendedtesttest_readtagmatch) · [`octoprint_SpoolManagerExtended.test.test_RfidKeyCollision`](#octoprint_spoolmanagerextendedtesttest_rfidkeycollision) · [`octoprint_SpoolManagerExtended.test.test_RfidTagKeySource`](#octoprint_spoolmanagerextendedtesttest_rfidtagkeysource) · [`octoprint_SpoolManagerExtended.test.test_RfidTagUid`](#octoprint_spoolmanagerextendedtesttest_rfidtaguid) · [`octoprint_SpoolManagerExtended.test.test_RfidTeachIn`](#octoprint_spoolmanagerextendedtesttest_rfidteachin) · [`octoprint_SpoolManagerExtended.test.test_SaveSpoolRoundTrip`](#octoprint_spoolmanagerextendedtesttest_savespoolroundtrip) · [`octoprint_SpoolManagerExtended.test.test_SchemeVersionParsing`](#octoprint_spoolmanagerextendedtesttest_schemeversionparsing) · [`octoprint_SpoolManagerExtended.test.test_SdPositionPrintUsage`](#octoprint_spoolmanagerextendedtesttest_sdpositionprintusage) · [`octoprint_SpoolManagerExtended.test.test_SettingsOnlyEndpoints`](#octoprint_spoolmanagerextendedtesttest_settingsonlyendpoints) · [`octoprint_SpoolManagerExtended.test.test_ShortJobEndLog`](#octoprint_spoolmanagerextendedtesttest_shortjobendlog) · [`octoprint_SpoolManagerExtended.test.test_SpoolSelectionEvents`](#octoprint_spoolmanagerextendedtesttest_spoolselectionevents) · [`octoprint_SpoolManagerExtended.test.test_SpoolsOnUnusedTools`](#octoprint_spoolmanagerextendedtesttest_spoolsonunusedtools) · [`octoprint_SpoolManagerExtended.test.test_TableQueryFilters`](#octoprint_spoolmanagerextendedtesttest_tablequeryfilters) · [`octoprint_SpoolManagerExtended.test.test_TagFormatDates`](#octoprint_spoolmanagerextendedtesttest_tagformatdates) · [`octoprint_SpoolManagerExtended.test.test_TagFormats`](#octoprint_spoolmanagerextendedtesttest_tagformats) · [`octoprint_SpoolManagerExtended.test.test_TigerTagIdService`](#octoprint_spoolmanagerextendedtesttest_tigertagidservice) · [`octoprint_SpoolManagerExtended.test.test_U1RfidManager`](#octoprint_spoolmanagerextendedtesttest_u1rfidmanager) · [`octoprint_SpoolManagerExtended.test.test_UnslicedJobFileResponse`](#octoprint_spoolmanagerextendedtesttest_unslicedjobfileresponse) · [`octoprint_SpoolManagerExtended.test.test_UnverifiableSpoolId`](#octoprint_spoolmanagerextendedtesttest_unverifiablespoolid) · [`octoprint_SpoolManagerExtended.test.test_databaseSchemeChain`](#octoprint_spoolmanagerextendedtesttest_databaseschemechain) · [`octoprint_SpoolManagerExtended.test.test_databaseSchemeV12`](#octoprint_spoolmanagerextendedtesttest_databaseschemev12) · [`octoprint_SpoolManagerExtended.test.test_databaseSchemeV14`](#octoprint_spoolmanagerextendedtesttest_databaseschemev14) · [`octoprint_SpoolManagerExtended.test.test_loadSpoolByCode`](#octoprint_spoolmanagerextendedtesttest_loadspoolbycode) · [`octoprint_SpoolManagerExtended.test.test_loadSpoolByRfidTagKey`](#octoprint_spoolmanagerextendedtesttest_loadspoolbyrfidtagkey) · [`octoprint_SpoolManagerExtended.test.test_mqttcore`](#octoprint_spoolmanagerextendedtesttest_mqttcore)
+**Python:** [`octoprint_SpoolManagerExtended.DatabaseManager`](#octoprint_spoolmanagerextendeddatabasemanager) · [`octoprint_SpoolManagerExtended.MqttManager`](#octoprint_spoolmanagerextendedmqttmanager) · [`octoprint_SpoolManagerExtended.PrinterUploadAnalysis`](#octoprint_spoolmanagerextendedprinteruploadanalysis) · [`octoprint_SpoolManagerExtended.U1RfidManager`](#octoprint_spoolmanagerextendedu1rfidmanager) · [`octoprint_SpoolManagerExtended.WrappedLoggingHandler`](#octoprint_spoolmanagerextendedwrappedlogginghandler) · [`octoprint_SpoolManagerExtended`](#octoprint_spoolmanagerextended) · [`octoprint_SpoolManagerExtended.api.SpoolManagerAPI`](#octoprint_spoolmanagerextendedapispoolmanagerapi) · [`octoprint_SpoolManagerExtended.api.Transformer`](#octoprint_spoolmanagerextendedapitransformer) · [`octoprint_SpoolManagerExtended.common.CSVExportImporter`](#octoprint_spoolmanagerextendedcommoncsvexportimporter) · [`octoprint_SpoolManagerExtended.common.ErrorMessages`](#octoprint_spoolmanagerextendedcommonerrormessages) · [`octoprint_SpoolManagerExtended.common.EventBusKeys`](#octoprint_spoolmanagerextendedcommoneventbuskeys) · [`octoprint_SpoolManagerExtended.common.FilamentDatabaseService`](#octoprint_spoolmanagerextendedcommonfilamentdatabaseservice) · [`octoprint_SpoolManagerExtended.common.FilamentTagBinary`](#octoprint_spoolmanagerextendedcommonfilamenttagbinary) · [`octoprint_SpoolManagerExtended.common.FilamentTagConstants`](#octoprint_spoolmanagerextendedcommonfilamenttagconstants) · [`octoprint_SpoolManagerExtended.common.FilamentTagKeys`](#octoprint_spoolmanagerextendedcommonfilamenttagkeys) · [`octoprint_SpoolManagerExtended.common.FilamentTagModel`](#octoprint_spoolmanagerextendedcommonfilamenttagmodel) · [`octoprint_SpoolManagerExtended.common.FilamentTagNdef`](#octoprint_spoolmanagerextendedcommonfilamenttagndef) · [`octoprint_SpoolManagerExtended.common.FilamentTagParsers`](#octoprint_spoolmanagerextendedcommonfilamenttagparsers) · [`octoprint_SpoolManagerExtended.common.FilamentTagReader`](#octoprint_spoolmanagerextendedcommonfilamenttagreader) · [`octoprint_SpoolManagerExtended.common.FilamentTagToSpool`](#octoprint_spoolmanagerextendedcommonfilamenttagtospool) · [`octoprint_SpoolManagerExtended.common.InventoryReport`](#octoprint_spoolmanagerextendedcommoninventoryreport) · [`octoprint_SpoolManagerExtended.common.NoteSanitizer`](#octoprint_spoolmanagerextendedcommonnotesanitizer) · [`octoprint_SpoolManagerExtended.common.OctoScaleFirmware`](#octoprint_spoolmanagerextendedcommonoctoscalefirmware) · [`octoprint_SpoolManagerExtended.common.OctoScaleUrl`](#octoprint_spoolmanagerextendedcommonoctoscaleurl) · [`octoprint_SpoolManagerExtended.common.OctoScaleWeight`](#octoprint_spoolmanagerextendedcommonoctoscaleweight) · [`octoprint_SpoolManagerExtended.common.OpenPrintTag`](#octoprint_spoolmanagerextendedcommonopenprinttag) · [`octoprint_SpoolManagerExtended.common.RfidKeyCollision`](#octoprint_spoolmanagerextendedcommonrfidkeycollision) · [`octoprint_SpoolManagerExtended.common.RfidTeachIn`](#octoprint_spoolmanagerextendedcommonrfidteachin) · [`octoprint_SpoolManagerExtended.common.SettingsKeys`](#octoprint_spoolmanagerextendedcommonsettingskeys) · [`octoprint_SpoolManagerExtended.common.StringUtils`](#octoprint_spoolmanagerextendedcommonstringutils) · [`octoprint_SpoolManagerExtended.common.TagFormats`](#octoprint_spoolmanagerextendedcommontagformats) · [`octoprint_SpoolManagerExtended.common.TigerTagIdService`](#octoprint_spoolmanagerextendedcommontigertagidservice) · [`octoprint_SpoolManagerExtended.common.UnverifiableSpoolId`](#octoprint_spoolmanagerextendedcommonunverifiablespoolid) · [`octoprint_SpoolManagerExtended.models.BaseModel`](#octoprint_spoolmanagerextendedmodelsbasemodel) · [`octoprint_SpoolManagerExtended.models.PluginMetaDataModel`](#octoprint_spoolmanagerextendedmodelspluginmetadatamodel) · [`octoprint_SpoolManagerExtended.models.SpoolModel`](#octoprint_spoolmanagerextendedmodelsspoolmodel) · [`octoprint_SpoolManagerExtended.mqttcore`](#octoprint_spoolmanagerextendedmqttcore) · [`octoprint_SpoolManagerExtended.newodometer`](#octoprint_spoolmanagerextendednewodometer) · [`octoprint_SpoolManagerExtended.test.test_AdminDatabaseOperations`](#octoprint_spoolmanagerextendedtesttest_admindatabaseoperations) · [`octoprint_SpoolManagerExtended.test.test_AllowedToPrintWithoutMetadata`](#octoprint_spoolmanagerextendedtesttest_allowedtoprintwithoutmetadata) · [`octoprint_SpoolManagerExtended.test.test_Bambu3mfAndOffsets`](#octoprint_spoolmanagerextendedtesttest_bambu3mfandoffsets) · [`octoprint_SpoolManagerExtended.test.test_CSVRoundTrip`](#octoprint_spoolmanagerextendedtesttest_csvroundtrip) · [`octoprint_SpoolManagerExtended.test.test_CatalogFilters`](#octoprint_spoolmanagerextendedtesttest_catalogfilters) · [`octoprint_SpoolManagerExtended.test.test_DatabaseConnectionThreads`](#octoprint_spoolmanagerextendedtesttest_databaseconnectionthreads) · [`octoprint_SpoolManagerExtended.test.test_DatabaseManager`](#octoprint_spoolmanagerextendedtesttest_databasemanager) · [`octoprint_SpoolManagerExtended.test.test_DumpImportValidation`](#octoprint_spoolmanagerextendedtesttest_dumpimportvalidation) · [`octoprint_SpoolManagerExtended.test.test_ErrorMessages`](#octoprint_spoolmanagerextendedtesttest_errormessages) · [`octoprint_SpoolManagerExtended.test.test_FilamentDatabaseService`](#octoprint_spoolmanagerextendedtesttest_filamentdatabaseservice) · [`octoprint_SpoolManagerExtended.test.test_FilamentTagParsers`](#octoprint_spoolmanagerextendedtesttest_filamenttagparsers) · [`octoprint_SpoolManagerExtended.test.test_FilamentTagToSpool`](#octoprint_spoolmanagerextendedtesttest_filamenttagtospool) · [`octoprint_SpoolManagerExtended.test.test_FirstStart`](#octoprint_spoolmanagerextendedtesttest_firststart) · [`octoprint_SpoolManagerExtended.test.test_InventoryReport`](#octoprint_spoolmanagerextendedtesttest_inventoryreport) · [`octoprint_SpoolManagerExtended.test.test_JobUsageAcrossPauses`](#octoprint_spoolmanagerextendedtesttest_jobusageacrosspauses) · [`octoprint_SpoolManagerExtended.test.test_LegacyMigration`](#octoprint_spoolmanagerextendedtesttest_legacymigration) · [`octoprint_SpoolManagerExtended.test.test_LoadSpoolsByQueryValidation`](#octoprint_spoolmanagerextendedtesttest_loadspoolsbyqueryvalidation) · [`octoprint_SpoolManagerExtended.test.test_MoonrakerFilamentMetaData`](#octoprint_spoolmanagerextendedtesttest_moonrakerfilamentmetadata) · [`octoprint_SpoolManagerExtended.test.test_MoonrakerPrintUsage`](#octoprint_spoolmanagerextendedtesttest_moonrakerprintusage) · [`octoprint_SpoolManagerExtended.test.test_MqttManager`](#octoprint_spoolmanagerextendedtesttest_mqttmanager) · [`octoprint_SpoolManagerExtended.test.test_NoteSanitizer`](#octoprint_spoolmanagerextendedtesttest_notesanitizer) · [`octoprint_SpoolManagerExtended.test.test_NumericFieldValidation`](#octoprint_spoolmanagerextendedtesttest_numericfieldvalidation) · [`octoprint_SpoolManagerExtended.test.test_OctoScaleFirmware`](#octoprint_spoolmanagerextendedtesttest_octoscalefirmware) · [`octoprint_SpoolManagerExtended.test.test_OctoScaleFirmwareCache`](#octoprint_spoolmanagerextendedtesttest_octoscalefirmwarecache) · [`octoprint_SpoolManagerExtended.test.test_OctoScaleUrl`](#octoprint_spoolmanagerextendedtesttest_octoscaleurl) · [`octoprint_SpoolManagerExtended.test.test_OpenPrintTag`](#octoprint_spoolmanagerextendedtesttest_openprinttag) · [`octoprint_SpoolManagerExtended.test.test_PauseByPrinterState`](#octoprint_spoolmanagerextendedtesttest_pausebyprinterstate) · [`octoprint_SpoolManagerExtended.test.test_PlainGcodeFilamentMetaData`](#octoprint_spoolmanagerextendedtesttest_plaingcodefilamentmetadata) · [`octoprint_SpoolManagerExtended.test.test_PrintUsageEventPayload`](#octoprint_spoolmanagerextendedtesttest_printusageeventpayload) · [`octoprint_SpoolManagerExtended.test.test_PrinterUploadAnalysis`](#octoprint_spoolmanagerextendedtesttest_printeruploadanalysis) · [`octoprint_SpoolManagerExtended.test.test_ProgressPrintUsage`](#octoprint_spoolmanagerextendedtesttest_progressprintusage) · [`octoprint_SpoolManagerExtended.test.test_QRCodeLabels`](#octoprint_spoolmanagerextendedtesttest_qrcodelabels) · [`octoprint_SpoolManagerExtended.test.test_ReadTagMatch`](#octoprint_spoolmanagerextendedtesttest_readtagmatch) · [`octoprint_SpoolManagerExtended.test.test_RequiredWeight`](#octoprint_spoolmanagerextendedtesttest_requiredweight) · [`octoprint_SpoolManagerExtended.test.test_RfidKeyCollision`](#octoprint_spoolmanagerextendedtesttest_rfidkeycollision) · [`octoprint_SpoolManagerExtended.test.test_RfidTagKeySource`](#octoprint_spoolmanagerextendedtesttest_rfidtagkeysource) · [`octoprint_SpoolManagerExtended.test.test_RfidTagUid`](#octoprint_spoolmanagerextendedtesttest_rfidtaguid) · [`octoprint_SpoolManagerExtended.test.test_RfidTeachIn`](#octoprint_spoolmanagerextendedtesttest_rfidteachin) · [`octoprint_SpoolManagerExtended.test.test_SaveSpoolRoundTrip`](#octoprint_spoolmanagerextendedtesttest_savespoolroundtrip) · [`octoprint_SpoolManagerExtended.test.test_SchemeVersionParsing`](#octoprint_spoolmanagerextendedtesttest_schemeversionparsing) · [`octoprint_SpoolManagerExtended.test.test_SdPositionPrintUsage`](#octoprint_spoolmanagerextendedtesttest_sdpositionprintusage) · [`octoprint_SpoolManagerExtended.test.test_SettingsOnlyEndpoints`](#octoprint_spoolmanagerextendedtesttest_settingsonlyendpoints) · [`octoprint_SpoolManagerExtended.test.test_ShortJobEndLog`](#octoprint_spoolmanagerextendedtesttest_shortjobendlog) · [`octoprint_SpoolManagerExtended.test.test_SpoolSelectionEvents`](#octoprint_spoolmanagerextendedtesttest_spoolselectionevents) · [`octoprint_SpoolManagerExtended.test.test_SpoolsOnUnusedTools`](#octoprint_spoolmanagerextendedtesttest_spoolsonunusedtools) · [`octoprint_SpoolManagerExtended.test.test_StringUtilsConversions`](#octoprint_spoolmanagerextendedtesttest_stringutilsconversions) · [`octoprint_SpoolManagerExtended.test.test_TableQueryFilters`](#octoprint_spoolmanagerextendedtesttest_tablequeryfilters) · [`octoprint_SpoolManagerExtended.test.test_TagFormatDates`](#octoprint_spoolmanagerextendedtesttest_tagformatdates) · [`octoprint_SpoolManagerExtended.test.test_TagFormats`](#octoprint_spoolmanagerextendedtesttest_tagformats) · [`octoprint_SpoolManagerExtended.test.test_TigerTagIdService`](#octoprint_spoolmanagerextendedtesttest_tigertagidservice) · [`octoprint_SpoolManagerExtended.test.test_U1RfidManager`](#octoprint_spoolmanagerextendedtesttest_u1rfidmanager) · [`octoprint_SpoolManagerExtended.test.test_UnslicedJobFileResponse`](#octoprint_spoolmanagerextendedtesttest_unslicedjobfileresponse) · [`octoprint_SpoolManagerExtended.test.test_UnverifiableSpoolId`](#octoprint_spoolmanagerextendedtesttest_unverifiablespoolid) · [`octoprint_SpoolManagerExtended.test.test_databaseSchemeChain`](#octoprint_spoolmanagerextendedtesttest_databaseschemechain) · [`octoprint_SpoolManagerExtended.test.test_databaseSchemeV12`](#octoprint_spoolmanagerextendedtesttest_databaseschemev12) · [`octoprint_SpoolManagerExtended.test.test_databaseSchemeV14`](#octoprint_spoolmanagerextendedtesttest_databaseschemev14) · [`octoprint_SpoolManagerExtended.test.test_loadSpoolByCode`](#octoprint_spoolmanagerextendedtesttest_loadspoolbycode) · [`octoprint_SpoolManagerExtended.test.test_loadSpoolByRfidTagKey`](#octoprint_spoolmanagerextendedtesttest_loadspoolbyrfidtagkey) · [`octoprint_SpoolManagerExtended.test.test_mqttcore`](#octoprint_spoolmanagerextendedtesttest_mqttcore)
 
 **JavaScript:** [`octoprint_SpoolManagerExtended/static/js/ComponentFactory.js`](#octoprint_spoolmanagerextendedstaticjscomponentfactoryjs) · [`octoprint_SpoolManagerExtended/static/js/ResetSettingsUtilV3.js`](#octoprint_spoolmanagerextendedstaticjsresetsettingsutilv3js) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-APIClient.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-apiclientjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-AddSpoolWizard.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-addspoolwizardjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-DatabaseConnectionProblemDialog.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-databaseconnectionproblemdialogjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-EditSpoolDialog.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-editspooldialogjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-ImportDialog.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-importdialogjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-OctoScale.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-octoscalejs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-SpoolItem.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-spoolitemjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-SpoolSelectionTableComp.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-spoolselectiontablecompjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-mqtt.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-mqttjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanagerjs) · [`octoprint_SpoolManagerExtended/static/js/TableItemHelper.js`](#octoprint_spoolmanagerextendedstaticjstableitemhelperjs) · [`octoprint_SpoolManagerExtended/static/js/common/colorPicker.js`](#octoprint_spoolmanagerextendedstaticjscommoncolorpickerjs) · [`octoprint_SpoolManagerExtended/static/js/common/constants.js`](#octoprint_spoolmanagerextendedstaticjscommonconstantsjs) · [`octoprint_SpoolManagerExtended/static/js/common/dialogs.js`](#octoprint_spoolmanagerextendedstaticjscommondialogsjs) · [`octoprint_SpoolManagerExtended/static/js/common/utils.js`](#octoprint_spoolmanagerextendedstaticjscommonutilsjs)
 
@@ -2879,6 +2879,147 @@ _No docstring._
 
 </details>
 
+### `octoprint_SpoolManagerExtended.test.test_Bambu3mfAndOffsets`
+
+Filament usage from Bambu .gcode.3mf files, and the spool temperature offsets.
+
+#### class `FakeSettings`
+
+<details>
+<summary>Methods (1)</summary>
+
+**`get_boolean(path, *args, **kwargs)`**
+
+_No docstring._
+
+</details>
+
+#### Functions
+
+<details>
+<summary>Functions (12)</summary>
+
+**`plugin()`**
+
+_No docstring._
+
+**`three_mf(entries)`**
+
+_No docstring._
+
+**`test_first_plate_by_default(plugin)`**
+
+_No docstring._
+
+**`test_selected_plate_and_tool_numbering(plugin)`**
+
+_No docstring._
+
+**`test_invalid_plate_falls_back_to_the_first(plugin)`**
+
+_No docstring._
+
+**`test_plate_without_index_is_used(plugin)`**
+
+_No docstring._
+
+**`test_files_without_usage_give_nothing(plugin, archive)`**
+
+_No docstring._
+
+**`spool_with_offsets(tool=5, bed=-3, enclosure=2)`**
+
+_No docstring._
+
+**`test_spool_offsets_are_applied(plugin)`**
+
+_No docstring._
+
+**`test_only_enabled_and_known_offsets_are_applied(plugin)`**
+
+_No docstring._
+
+**`test_offsets_are_cleared_for_every_tool(plugin)`**
+
+_No docstring._
+
+**`test_nothing_to_clear_without_enabled_offsets(plugin)`**
+
+_No docstring._
+
+</details>
+
+### `octoprint_SpoolManagerExtended.test.test_CSVRoundTrip`
+
+CSV export of spools and the import that reads it back, including its error reports.
+
+#### Functions
+
+<details>
+<summary>Functions (15)</summary>
+
+**`write_csv(path, spools)`**
+
+_No docstring._
+
+**`parse(path, delete=False)`**
+
+_No docstring._
+
+**`test_exported_sample_spool_reads_back(tmp_path)`**
+
+_No docstring._
+
+**`test_header_only_file_imports_nothing(tmp_path)`**
+
+_No docstring._
+
+**`test_date_only_values_and_numbers_are_parsed(tmp_path)`**
+
+_No docstring._
+
+**`test_unknown_files_are_rejected(tmp_path)`**
+
+_No docstring._
+
+**`test_missing_mandatory_column(tmp_path)`**
+
+_No docstring._
+
+**`test_missing_mandatory_value(tmp_path)`**
+
+_No docstring._
+
+**`test_bad_numbers_are_reported_escaped(tmp_path)`**
+
+_No docstring._
+
+**`test_unreadable_file_is_reported(tmp_path)`**
+
+_No docstring._
+
+**`test_uploaded_file_is_removed_after_parsing(tmp_path)`**
+
+_No docstring._
+
+**`test_removing_a_vanished_upload_is_ignored(tmp_path)`**
+
+_No docstring._
+
+**`test_value_formatting(parser)`**
+
+_No docstring._
+
+**`test_date_formatting()`**
+
+_No docstring._
+
+**`test_placeholder_values_are_not_assigned(parser)`**
+
+_No docstring._
+
+</details>
+
 ### `octoprint_SpoolManagerExtended.test.test_CatalogFilters`
 
 #### class `TestCatalogFilters`
@@ -4951,6 +5092,98 @@ _No docstring._
 _No docstring._
 
 **`test_new_database_is_created_without_error()`**
+
+_No docstring._
+
+</details>
+
+### `octoprint_SpoolManagerExtended.test.test_InventoryReport`
+
+The inventory report of the spools tab: shared rows and the CSV, XLSX and PDF output.
+
+#### class `FakeSettings`
+
+<details>
+<summary>Methods (1)</summary>
+
+**`global_get(path, *args, **kwargs)`**
+
+_No docstring._
+
+</details>
+
+#### class `FakeReportPlugin`
+
+#### Functions
+
+<details>
+<summary>Functions (17)</summary>
+
+**`spool(material='PLA', colorName='Red', vendor='Acme', used=250.0, total=1000.0, note=None)`**
+
+_No docstring._
+
+**`require_reportlab()`**
+
+Skip where reportlab is missing or refuses this Python (it needs 3.10+).
+
+**`database_settings(useExternal, host='db.example', name='spools')`**
+
+_No docstring._
+
+**`test_rows_without_notes()`**
+
+_No docstring._
+
+**`test_notes_column_appears_once_any_spool_has_notes()`**
+
+_No docstring._
+
+**`test_no_spools()`**
+
+_No docstring._
+
+**`test_context_for_the_internal_database()`**
+
+_No docstring._
+
+**`test_context_for_an_external_database()`**
+
+_No docstring._
+
+**`test_loopback_host_is_replaced_by_the_lan_address()`**
+
+_No docstring._
+
+**`test_loopback_host_stays_when_there_is_no_network()`**
+
+_No docstring._
+
+**`test_csv_report()`**
+
+_No docstring._
+
+**`test_xlsx_report()`**
+
+_No docstring._
+
+**`test_pdf_report(note)`**
+
+_No docstring._
+
+**`report_plugin()`**
+
+_No docstring._
+
+**`test_report_route(report_plugin, report_format, mimetype, extension, magic)`**
+
+_No docstring._
+
+**`test_report_route_lists_every_filtered_spool(report_plugin)`**
+
+_No docstring._
+
+**`test_report_route_rejects_other_formats(report_plugin)`**
 
 _No docstring._
 
@@ -7686,6 +7919,86 @@ _No docstring._
 
 </details>
 
+### `octoprint_SpoolManagerExtended.test.test_QRCodeLabels`
+
+QR code image, printable label view and the colour swatch CSS behind it.
+
+#### class `FakeSettings`
+
+<details>
+<summary>Methods (2)</summary>
+
+**`get(path, *args, **kwargs)`**
+
+_No docstring._
+
+**`get_boolean(path, *args, **kwargs)`**
+
+_No docstring._
+
+</details>
+
+#### class `FakePlugin`
+
+#### Functions
+
+<details>
+<summary>Functions (13)</summary>
+
+**`database_manager()`**
+
+_No docstring._
+
+**`app()`**
+
+_No docstring._
+
+**`store_spool(manager, **values)`**
+
+_No docstring._
+
+**`image_bytes(response)`**
+
+_No docstring._
+
+**`test_color_css(color, css)`**
+
+_No docstring._
+
+**`test_special_color_css()`**
+
+_No docstring._
+
+**`test_label_view_of_a_spool(database_manager, app)`**
+
+_No docstring._
+
+**`test_label_view_falls_back_to_the_default_label_size(database_manager, app, width, height)`**
+
+_No docstring._
+
+**`test_label_view_without_color(database_manager, app)`**
+
+_No docstring._
+
+**`test_preview_qr_code_with_colors_from_the_request(database_manager, app)`**
+
+_No docstring._
+
+**`test_qr_code_with_a_url_prefix_from_the_request(database_manager, app)`**
+
+_No docstring._
+
+**`test_qr_code_with_the_configured_url_prefix(database_manager, app)`**
+
+_No docstring._
+
+**`test_qr_code_for_an_unknown_spool(database_manager, app)`**
+
+_No docstring._
+
+</details>
+
 ### `octoprint_SpoolManagerExtended.test.test_ReadTagMatch`
 
 #### class `TestReadTagMatch`
@@ -7728,6 +8041,76 @@ _No docstring._
 _No docstring._
 
 **`test_no_spool_at_all()`**
+
+_No docstring._
+
+</details>
+
+### `octoprint_SpoolManagerExtended.test.test_RequiredWeight`
+
+Whether the selected spools hold enough filament for the sliced job.
+
+#### class `FakeSettings`
+
+<details>
+<summary>Methods (1)</summary>
+
+**`get_int(path, *args, **kwargs)`**
+
+_No docstring._
+
+</details>
+
+#### Functions
+
+<details>
+<summary>Functions (12)</summary>
+
+**`plugin()`**
+
+_No docstring._
+
+**`spool(name='PLA', diameter=1.75, density=1.24, total=1000.0, used=0.0)`**
+
+_No docstring._
+
+**`weight(length, diameter=1.75, density=1.24)`**
+
+_No docstring._
+
+**`messages(plugin)`**
+
+_No docstring._
+
+**`test_job_without_filament_figures(plugin)`**
+
+_No docstring._
+
+**`test_unsliced_project_file_is_reported(plugin)`**
+
+_No docstring._
+
+**`test_enough_filament_and_an_empty_tool(plugin)`**
+
+_No docstring._
+
+**`test_not_enough_including_the_safety_length(plugin)`**
+
+_No docstring._
+
+**`test_missing_spool_attributes_are_reported(plugin)`**
+
+_No docstring._
+
+**`test_values_that_are_not_numbers_are_reported(plugin)`**
+
+_No docstring._
+
+**`test_problems_are_silent_without_warning(plugin)`**
+
+_No docstring._
+
+**`test_single_tool_check(plugin)`**
 
 _No docstring._
 
@@ -8661,6 +9044,61 @@ _No docstring._
 _No docstring._
 
 **`test_hintSuppressedWhenWarningDisabled()`**
+
+_No docstring._
+
+</details>
+
+### `octoprint_SpoolManagerExtended.test.test_StringUtilsConversions`
+
+Formatting and conversion helpers of StringUtils.
+
+#### Functions
+
+<details>
+<summary>Functions (11)</summary>
+
+**`test_multiple_replace()`**
+
+_No docstring._
+
+**`test_seconds_to_text(seconds, text)`**
+
+_No docstring._
+
+**`test_format_time_delta()`**
+
+_No docstring._
+
+**`test_compact_time_delta(delta, text)`**
+
+_No docstring._
+
+**`test_compact_time_delta_needs_a_timedelta()`**
+
+_No docstring._
+
+**`test_format_save()`**
+
+_No docstring._
+
+**`test_format_date_time(capsys)`**
+
+_No docstring._
+
+**`test_number_formatting(value, as_float, as_int)`**
+
+_No docstring._
+
+**`test_date_parsing()`**
+
+_No docstring._
+
+**`test_empty_checks()`**
+
+_No docstring._
+
+**`test_byte_and_text_conversions()`**
 
 _No docstring._
 
