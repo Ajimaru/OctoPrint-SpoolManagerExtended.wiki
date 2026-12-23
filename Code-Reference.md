@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`f3c1b23`](https://github.com/Ajimaru/OctoPrint-SpoolManagerExtended/commit/f3c1b238458b062a7b25414025fd1cfd69bef3b6)
+> Generated from the Python docstrings and JSDoc comments at commit [`21e529c`](https://github.com/Ajimaru/OctoPrint-SpoolManagerExtended/commit/21e529c96385998e0a41e6f48faa9ae56621e071)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_SpoolManagerExtended.DatabaseManager`](#octoprint_spoolmanagerextendeddatabasemanager) · [`octoprint_SpoolManagerExtended.MqttManager`](#octoprint_spoolmanagerextendedmqttmanager) · [`octoprint_SpoolManagerExtended.PrinterUploadAnalysis`](#octoprint_spoolmanagerextendedprinteruploadanalysis) · [`octoprint_SpoolManagerExtended.U1RfidManager`](#octoprint_spoolmanagerextendedu1rfidmanager) · [`octoprint_SpoolManagerExtended.WrappedLoggingHandler`](#octoprint_spoolmanagerextendedwrappedlogginghandler) · [`octoprint_SpoolManagerExtended`](#octoprint_spoolmanagerextended) · [`octoprint_SpoolManagerExtended.api.SpoolManagerAPI`](#octoprint_spoolmanagerextendedapispoolmanagerapi) · [`octoprint_SpoolManagerExtended.api.Transformer`](#octoprint_spoolmanagerextendedapitransformer) · [`octoprint_SpoolManagerExtended.api`](#octoprint_spoolmanagerextendedapi) · [`octoprint_SpoolManagerExtended.common.CSVExportImporter`](#octoprint_spoolmanagerextendedcommoncsvexportimporter) · [`octoprint_SpoolManagerExtended.common.ErrorMessages`](#octoprint_spoolmanagerextendedcommonerrormessages) · [`octoprint_SpoolManagerExtended.common.EventBusKeys`](#octoprint_spoolmanagerextendedcommoneventbuskeys) · [`octoprint_SpoolManagerExtended.common.FilamentDatabaseService`](#octoprint_spoolmanagerextendedcommonfilamentdatabaseservice) · [`octoprint_SpoolManagerExtended.common.FilamentTagBinary`](#octoprint_spoolmanagerextendedcommonfilamenttagbinary) · [`octoprint_SpoolManagerExtended.common.FilamentTagConstants`](#octoprint_spoolmanagerextendedcommonfilamenttagconstants) · [`octoprint_SpoolManagerExtended.common.FilamentTagKeys`](#octoprint_spoolmanagerextendedcommonfilamenttagkeys) · [`octoprint_SpoolManagerExtended.common.FilamentTagModel`](#octoprint_spoolmanagerextendedcommonfilamenttagmodel) · [`octoprint_SpoolManagerExtended.common.FilamentTagNdef`](#octoprint_spoolmanagerextendedcommonfilamenttagndef) · [`octoprint_SpoolManagerExtended.common.FilamentTagParsers`](#octoprint_spoolmanagerextendedcommonfilamenttagparsers) · [`octoprint_SpoolManagerExtended.common.FilamentTagReader`](#octoprint_spoolmanagerextendedcommonfilamenttagreader) · [`octoprint_SpoolManagerExtended.common.FilamentTagToSpool`](#octoprint_spoolmanagerextendedcommonfilamenttagtospool) · [`octoprint_SpoolManagerExtended.common.InventoryReport`](#octoprint_spoolmanagerextendedcommoninventoryreport) · [`octoprint_SpoolManagerExtended.common.NoteSanitizer`](#octoprint_spoolmanagerextendedcommonnotesanitizer) · [`octoprint_SpoolManagerExtended.common.OctoScaleFirmware`](#octoprint_spoolmanagerextendedcommonoctoscalefirmware) · [`octoprint_SpoolManagerExtended.common.OctoScaleUrl`](#octoprint_spoolmanagerextendedcommonoctoscaleurl) · [`octoprint_SpoolManagerExtended.common.OctoScaleWeight`](#octoprint_spoolmanagerextendedcommonoctoscaleweight) · [`octoprint_SpoolManagerExtended.common.OpenPrintTag`](#octoprint_spoolmanagerextendedcommonopenprinttag) · [`octoprint_SpoolManagerExtended.common.RfidKeyCollision`](#octoprint_spoolmanagerextendedcommonrfidkeycollision) · [`octoprint_SpoolManagerExtended.common.RfidTeachIn`](#octoprint_spoolmanagerextendedcommonrfidteachin) · [`octoprint_SpoolManagerExtended.common.SettingsKeys`](#octoprint_spoolmanagerextendedcommonsettingskeys) · [`octoprint_SpoolManagerExtended.common.StringUtils`](#octoprint_spoolmanagerextendedcommonstringutils) · [`octoprint_SpoolManagerExtended.common.TagFormats`](#octoprint_spoolmanagerextendedcommontagformats) · [`octoprint_SpoolManagerExtended.common.TigerTagIdService`](#octoprint_spoolmanagerextendedcommontigertagidservice) · [`octoprint_SpoolManagerExtended.common.UnverifiableSpoolId`](#octoprint_spoolmanagerextendedcommonunverifiablespoolid) · [`octoprint_SpoolManagerExtended.common`](#octoprint_spoolmanagerextendedcommon) · [`octoprint_SpoolManagerExtended.models.BaseModel`](#octoprint_spoolmanagerextendedmodelsbasemodel) · [`octoprint_SpoolManagerExtended.models.PluginMetaDataModel`](#octoprint_spoolmanagerextendedmodelspluginmetadatamodel) · [`octoprint_SpoolManagerExtended.models.SpoolModel`](#octoprint_spoolmanagerextendedmodelsspoolmodel) · [`octoprint_SpoolManagerExtended.models`](#octoprint_spoolmanagerextendedmodels) · [`octoprint_SpoolManagerExtended.mqttcore`](#octoprint_spoolmanagerextendedmqttcore) · [`octoprint_SpoolManagerExtended.newodometer`](#octoprint_spoolmanagerextendednewodometer)
@@ -347,7 +347,11 @@ print the printer runs by itself and ends early can be booked up to the position
 the file it reported last (M27).
 
 <details>
-<summary>Methods (8)</summary>
+<summary>Methods (9)</summary>
+
+**`set_g90_extruder(flag)`**
+
+Set whether G90/G91 switch the extruder too, for the analyses from now on.
 
 **`wrapUpload(path, fileObject)`**
 
@@ -2847,7 +2851,7 @@ Measure the extruded filament per tool from the G-code sent to the printer.
 Count the extruded filament per tool from G-code lines.
 
 <details>
-<summary>Methods (6)</summary>
+<summary>Methods (8)</summary>
 
 **`set_g90_extruder(flag=False)`**
 
@@ -2856,6 +2860,14 @@ Set whether G90/G91 also switch the extruder between absolute and relative.
 **`reset()`**
 
 Reset position and extrusion of all tools.
+
+**`start_file()`**
+
+Take on what a file may expect at its start: tool 0, absolute, E at zero.
+
+**`start_count()`**
+
+Count from zero again; modes, active tool and position stay.
 
 **`reset_extruded_length()`**
 
