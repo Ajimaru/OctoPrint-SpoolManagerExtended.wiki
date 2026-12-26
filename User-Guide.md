@@ -1,6 +1,6 @@
 # User Guide
 
-SpoolManagerExtended manages your filament spools (vendor, material, color, remaining weight,
+Spool Manager Extended manages your filament spools (vendor, material, color, remaining weight,
 RFID and QR tags and more), selects them per tool and books the filament every print uses.
 The data is stored in a database: SQLite by default, PostgreSQL or MySQL experimentally.
 
@@ -29,14 +29,14 @@ printers through the Bambu connector (such as Snapmaker U1 and A1 mini).
 
 ## Sidebar
 
-![Sidebar with the spools of two tools](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/61ccbcfea88d2461d7a5e7f1241abb1019d689db/assets/img/sidebar.png)
+![Sidebar with the spools of two tools](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/e87bb55ccea08d5337309f12d1b0fec96ddfd36c/assets/img/sidebar.png)
 
 The **Spools** panel shows one line per tool of the printer profile: the selected spool with
 its color, material, name and vendor, the remaining weight and length, and a bar for what is
 left. The buttons edit the spool, remove it from the tool (✖) and open the spool selection
 (…).
 
-![Select Spool dialog](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/61ccbcfea88d2461d7a5e7f1241abb1019d689db/assets/img/select-spool.png)
+![Select Spool dialog](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/e87bb55ccea08d5337309f12d1b0fec96ddfd36c/assets/img/select-spool.png)
 
 The selection lists the spools with what is left and when they were last and first used. A
 text filter, sorting and filters by material, vendor and color narrow the list; empty and
@@ -44,7 +44,7 @@ inactive spools are hidden by default. Clicking a spool loads it into the tool.
 
 ## Spool table
 
-![Spool table on the SpoolManager tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/61ccbcfea88d2461d7a5e7f1241abb1019d689db/assets/img/spool-table.png)
+![Spool table on the SpoolManager tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/e87bb55ccea08d5337309f12d1b0fec96ddfd36c/assets/img/spool-table.png)
 
 The **SpoolManager** tab lists all spools: name and vendor, color and material, last and
 first use, remaining and used weight (with the share used) and the note.
@@ -60,7 +60,7 @@ first use, remaining and used weight (with the share used) and the note.
 
 ## Adding a spool
 
-![Add Spool Wizard, first step](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/61ccbcfea88d2461d7a5e7f1241abb1019d689db/assets/img/wizard-start.png)
+![Add Spool Wizard, first step](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/e87bb55ccea08d5337309f12d1b0fec96ddfd36c/assets/img/wizard-start.png)
 
 The wizard asks first how much you want to fill in: **Essentials only** (name, color,
 material, filament properties and weight) or **All details** (adds temperatures, purchase
@@ -69,7 +69,7 @@ temperatures, purchase and further details, and a review. With an OctoScale and 
 reading on, a first step reads the manufacturer tag of the spool and fills in what it
 carries; a last step writes the new spool onto an NFC tag.
 
-![Weight step of the wizard with a live OctoScale reading](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/61ccbcfea88d2461d7a5e7f1241abb1019d689db/assets/img/wizard-weight.png)
+![Weight step of the wizard with a live OctoScale reading](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/e87bb55ccea08d5337309f12d1b0fec96ddfd36c/assets/img/wizard-weight.png)
 
 In the weight step the total weight is the full spool as it comes off the scale (empty spool
 plus filament). With an OctoScale, **Read weight** shows the live reading, **Tare** zeroes
@@ -77,7 +77,7 @@ the scale and **Use this value** takes the reading.
 
 ## Editing a spool
 
-![Edit dialog in the simple view, with a live OctoScale reading](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/61ccbcfea88d2461d7a5e7f1241abb1019d689db/assets/img/edit-spool.png)
+![Edit dialog in the simple view, with a live OctoScale reading](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/e87bb55ccea08d5337309f12d1b0fec96ddfd36c/assets/img/edit-spool.png)
 
 The edit dialog opens in the **Simple view** (switchable in
 [Configuration](Configuration#general)): name, color (with rainbow and transparent
@@ -88,7 +88,7 @@ The **Full view** adds temperatures and offsets, flow rate compensation, drying,
 code and database ID, use and purchase dates, cost, serial and batch number, and the weight
 calculation:
 
-![Edit dialog in the full view](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/61ccbcfea88d2461d7a5e7f1241abb1019d689db/assets/img/edit-spool-full.png)
+![Edit dialog in the full view](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/e87bb55ccea08d5337309f12d1b0fec96ddfd36c/assets/img/edit-spool-full.png)
 
 - **Auto calculation for** picks which value follows from the others (for example the
   combined weight of spool and filament); that field cannot be edited.
@@ -104,7 +104,7 @@ calculation:
 
 ## Printing
 
-![Confirmation of the spools before a print starts](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/61ccbcfea88d2461d7a5e7f1241abb1019d689db/assets/img/print-start-check.png)
+![Confirmation of the spools before a print starts](https://raw.githubusercontent.com/Ajimaru/OctoPrint-SpoolManagerExtended/e87bb55ccea08d5337309f12d1b0fec96ddfd36c/assets/img/print-start-check.png)
 
 When a print is started in OctoPrint, the plugin checks the job against the selected
 spools (each check can be turned off in [Configuration](Configuration#general)):
@@ -159,7 +159,7 @@ for example) the sliced figures times the progress the printer reported.
 ```mermaid
 sequenceDiagram
     participant B as Browser
-    participant P as SpoolManagerExtended
+    participant P as Spool Manager Extended
     participant S as OctoScale
     B->>P: Read weight (polls every second)
     P->>S: GET /weight

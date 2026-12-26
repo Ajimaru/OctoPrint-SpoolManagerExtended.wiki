@@ -1,12 +1,12 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`61ccbcf`](https://github.com/Ajimaru/OctoPrint-SpoolManagerExtended/commit/61ccbcfea88d2461d7a5e7f1241abb1019d689db)
+> Generated from the Python docstrings and JSDoc comments at commit [`e87bb55`](https://github.com/Ajimaru/OctoPrint-SpoolManagerExtended/commit/e87bb55ccea08d5337309f12d1b0fec96ddfd36c)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_SpoolManagerExtended.DatabaseManager`](#octoprint_spoolmanagerextendeddatabasemanager) · [`octoprint_SpoolManagerExtended.MqttManager`](#octoprint_spoolmanagerextendedmqttmanager) · [`octoprint_SpoolManagerExtended.PrinterUploadAnalysis`](#octoprint_spoolmanagerextendedprinteruploadanalysis) · [`octoprint_SpoolManagerExtended.U1RfidManager`](#octoprint_spoolmanagerextendedu1rfidmanager) · [`octoprint_SpoolManagerExtended.WrappedLoggingHandler`](#octoprint_spoolmanagerextendedwrappedlogginghandler) · [`octoprint_SpoolManagerExtended`](#octoprint_spoolmanagerextended) · [`octoprint_SpoolManagerExtended.api.SpoolManagerAPI`](#octoprint_spoolmanagerextendedapispoolmanagerapi) · [`octoprint_SpoolManagerExtended.api.Transformer`](#octoprint_spoolmanagerextendedapitransformer) · [`octoprint_SpoolManagerExtended.api`](#octoprint_spoolmanagerextendedapi) · [`octoprint_SpoolManagerExtended.common.CSVExportImporter`](#octoprint_spoolmanagerextendedcommoncsvexportimporter) · [`octoprint_SpoolManagerExtended.common.ErrorMessages`](#octoprint_spoolmanagerextendedcommonerrormessages) · [`octoprint_SpoolManagerExtended.common.EventBusKeys`](#octoprint_spoolmanagerextendedcommoneventbuskeys) · [`octoprint_SpoolManagerExtended.common.FilamentDatabaseService`](#octoprint_spoolmanagerextendedcommonfilamentdatabaseservice) · [`octoprint_SpoolManagerExtended.common.FilamentTagBinary`](#octoprint_spoolmanagerextendedcommonfilamenttagbinary) · [`octoprint_SpoolManagerExtended.common.FilamentTagConstants`](#octoprint_spoolmanagerextendedcommonfilamenttagconstants) · [`octoprint_SpoolManagerExtended.common.FilamentTagKeys`](#octoprint_spoolmanagerextendedcommonfilamenttagkeys) · [`octoprint_SpoolManagerExtended.common.FilamentTagModel`](#octoprint_spoolmanagerextendedcommonfilamenttagmodel) · [`octoprint_SpoolManagerExtended.common.FilamentTagNdef`](#octoprint_spoolmanagerextendedcommonfilamenttagndef) · [`octoprint_SpoolManagerExtended.common.FilamentTagParsers`](#octoprint_spoolmanagerextendedcommonfilamenttagparsers) · [`octoprint_SpoolManagerExtended.common.FilamentTagReader`](#octoprint_spoolmanagerextendedcommonfilamenttagreader) · [`octoprint_SpoolManagerExtended.common.FilamentTagToSpool`](#octoprint_spoolmanagerextendedcommonfilamenttagtospool) · [`octoprint_SpoolManagerExtended.common.InventoryReport`](#octoprint_spoolmanagerextendedcommoninventoryreport) · [`octoprint_SpoolManagerExtended.common.NoteSanitizer`](#octoprint_spoolmanagerextendedcommonnotesanitizer) · [`octoprint_SpoolManagerExtended.common.OctoScaleFirmware`](#octoprint_spoolmanagerextendedcommonoctoscalefirmware) · [`octoprint_SpoolManagerExtended.common.OctoScaleUrl`](#octoprint_spoolmanagerextendedcommonoctoscaleurl) · [`octoprint_SpoolManagerExtended.common.OctoScaleWeight`](#octoprint_spoolmanagerextendedcommonoctoscaleweight) · [`octoprint_SpoolManagerExtended.common.OpenPrintTag`](#octoprint_spoolmanagerextendedcommonopenprinttag) · [`octoprint_SpoolManagerExtended.common.RfidKeyCollision`](#octoprint_spoolmanagerextendedcommonrfidkeycollision) · [`octoprint_SpoolManagerExtended.common.RfidTeachIn`](#octoprint_spoolmanagerextendedcommonrfidteachin) · [`octoprint_SpoolManagerExtended.common.SettingsKeys`](#octoprint_spoolmanagerextendedcommonsettingskeys) · [`octoprint_SpoolManagerExtended.common.StringUtils`](#octoprint_spoolmanagerextendedcommonstringutils) · [`octoprint_SpoolManagerExtended.common.TagFormats`](#octoprint_spoolmanagerextendedcommontagformats) · [`octoprint_SpoolManagerExtended.common.TigerTagIdService`](#octoprint_spoolmanagerextendedcommontigertagidservice) · [`octoprint_SpoolManagerExtended.common.UnverifiableSpoolId`](#octoprint_spoolmanagerextendedcommonunverifiablespoolid) · [`octoprint_SpoolManagerExtended.common`](#octoprint_spoolmanagerextendedcommon) · [`octoprint_SpoolManagerExtended.models.BaseModel`](#octoprint_spoolmanagerextendedmodelsbasemodel) · [`octoprint_SpoolManagerExtended.models.PluginMetaDataModel`](#octoprint_spoolmanagerextendedmodelspluginmetadatamodel) · [`octoprint_SpoolManagerExtended.models.SpoolModel`](#octoprint_spoolmanagerextendedmodelsspoolmodel) · [`octoprint_SpoolManagerExtended.models`](#octoprint_spoolmanagerextendedmodels) · [`octoprint_SpoolManagerExtended.mqttcore`](#octoprint_spoolmanagerextendedmqttcore) · [`octoprint_SpoolManagerExtended.newodometer`](#octoprint_spoolmanagerextendednewodometer)
 
-**JavaScript:** [`octoprint_SpoolManagerExtended/static/js/ComponentFactory.js`](#octoprint_spoolmanagerextendedstaticjscomponentfactoryjs) · [`octoprint_SpoolManagerExtended/static/js/ResetSettingsUtilV3.js`](#octoprint_spoolmanagerextendedstaticjsresetsettingsutilv3js) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-APIClient.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-apiclientjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-AddSpoolWizard.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-addspoolwizardjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-DatabaseConnectionProblemDialog.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-databaseconnectionproblemdialogjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-EditSpoolDialog.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-editspooldialogjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-ImportDialog.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-importdialogjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-OctoScale.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-octoscalejs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-SpoolItem.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-spoolitemjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-SpoolSelectionTableComp.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-spoolselectiontablecompjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-mqtt.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-mqttjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanagerjs) · [`octoprint_SpoolManagerExtended/static/js/TableItemHelper.js`](#octoprint_spoolmanagerextendedstaticjstableitemhelperjs) · [`octoprint_SpoolManagerExtended/static/js/common/colorPicker.js`](#octoprint_spoolmanagerextendedstaticjscommoncolorpickerjs) · [`octoprint_SpoolManagerExtended/static/js/common/constants.js`](#octoprint_spoolmanagerextendedstaticjscommonconstantsjs) · [`octoprint_SpoolManagerExtended/static/js/common/dialogs.js`](#octoprint_spoolmanagerextendedstaticjscommondialogsjs) · [`octoprint_SpoolManagerExtended/static/js/common/utils.js`](#octoprint_spoolmanagerextendedstaticjscommonutilsjs)
+**JavaScript:** [`octoprint_SpoolManagerExtended/static/js/ComponentFactory.js`](#octoprint_spoolmanagerextendedstaticjscomponentfactoryjs) · [`octoprint_SpoolManagerExtended/static/js/ResetSettingsUtilV3.js`](#octoprint_spoolmanagerextendedstaticjsresetsettingsutilv3js) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-APIClient.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-apiclientjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-AddSpoolWizard.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-addspoolwizardjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-DatabaseConnectionProblemDialog.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-databaseconnectionproblemdialogjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-EditSpoolDialog.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-editspooldialogjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-ImportDialog.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-importdialogjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-OctoScale.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-octoscalejs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-SpoolItem.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-spoolitemjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-SpoolSelectionTableComp.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-spoolselectiontablecompjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager-mqtt.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanager-mqttjs) · [`octoprint_SpoolManagerExtended/static/js/SpoolManager.js`](#octoprint_spoolmanagerextendedstaticjsspoolmanagerjs) · [`octoprint_SpoolManagerExtended/static/js/TableItemHelper.js`](#octoprint_spoolmanagerextendedstaticjstableitemhelperjs) · [`octoprint_SpoolManagerExtended/static/js/common/colorPicker.js`](#octoprint_spoolmanagerextendedstaticjscommoncolorpickerjs) · [`octoprint_SpoolManagerExtended/static/js/common/constants.js`](#octoprint_spoolmanagerextendedstaticjscommonconstantsjs) · [`octoprint_SpoolManagerExtended/static/js/common/dialogs.js`](#octoprint_spoolmanagerextendedstaticjscommondialogsjs) · [`octoprint_SpoolManagerExtended/static/js/common/utils.js`](#octoprint_spoolmanagerextendedstaticjscommonutilsjs) · [`octoprint_SpoolManagerExtended/static/js/settings_help.js`](#octoprint_spoolmanagerextendedstaticjssettings_helpjs)
 
 ## Python
 
@@ -571,7 +571,7 @@ Bases: `SpoolManagerAPI`, `octoprint.plugin.SimpleApiPlugin`, `octoprint.plugin.
 OctoPrint plugin that manages filament spools.
 
 <details>
-<summary>Methods (26)</summary>
+<summary>Methods (27)</summary>
 
 **`initialize()`**
 
@@ -707,6 +707,10 @@ Return the default plugin settings.
 **`get_template_configs()`**
 
 Register the plugin's tab, settings and sidebar templates.
+
+**`get_template_vars()`**
+
+Expose the plugin version to the settings header.
 
 **`is_template_autoescaped()`**
 
@@ -6577,5 +6581,45 @@ colorNameForSpoolColor()'s convention.
 **`describeTag(metadata)`**
 
 Short human readable summary of a detected tag, for the popup text.
+
+</details>
+
+### `octoprint_SpoolManagerExtended/static/js/settings_help.js`
+
+"?" help icons in the settings. This file and css/settings_help.css are the same in
+all of Ajimaru's plugins except for the prefix, which keeps plugins with different
+versions of it from getting in each other's way. The icons come from the help()
+macro at the top of the settings template.
+
+<details>
+<summary>Members (4)</summary>
+
+**`getBubble()`**
+
+Return the bubble that shows the help text, creating it on first use. It sits in
+the body, so neither the dialog's scroll area nor a dimmed section affects it.
+
+**Returns (HTMLElement):** The bubble.
+
+**`placeBubble(icon)`**
+
+Place the bubble above an icon, or below it without enough room above, and keep it
+inside the window.
+
+**Parameters**
+
+- `icon` (HTMLElement): The icon whose help is shown.
+
+**`hideHelp()`**
+
+Hide the bubble.
+
+**`showHelp(icon)`**
+
+Show the help text of an icon.
+
+**Parameters**
+
+- `icon` (HTMLElement): The hovered, focused or tapped icon.
 
 </details>
